@@ -3,14 +3,14 @@
  "excel_status": "NON-CORE",
  "excel_fails": "מאזן;צמיחה",
  "business_quality": "מובילה עולמית בציוד חקלאי עם יתרון בחקלאות מדייקת ורשת דילרים; מרווחי סגמנטים 12-18% גם בשפל",
- "growth": "עובדה (EDGAR): rev_cagr3 -7.9%: TTM 8/2026 47.98B מול TTM 7/2023 61.38B, שהוא שיא המחזור. ירידה של 27.6% בתוך החלון, CAGR ארוך FY20→TTM +5.4% (35.5B→48.0B), ו-TTM YoY +8.0%. לפי תקן (b) זה ארטיפקט מחזורי ולא דעיכה. Q3 FY26: הכנסות 12.61B (+5%), רווח נקי 1.379B (+7%). תחזית רווח נקי FY26: 4.75–5.00B (8-K). | v2 22.10 (EDGAR): Q2 FY26 (5/2026) הכנסות +4.7% YoY, Q3 FY26 (8/2026) +4.9%.",
+ "growth": "עובדה (EDGAR): rev_cagr3 -7.9%: TTM 8/2026 47.98B מול TTM 7/2023 61.38B, שהוא שיא המחזור. ירידה של 27.6% בתוך החלון, CAGR ארוך FY20→TTM +5.4% (35.5B→48.0B), ו-TTM YoY +8.0%. לפי תקן (b) זה ארטיפקט מחזורי ולא דעיכה. Q3 FY26: הכנסות 12.61B (+5%), רווח נקי 1.379B (+7%). תחזית רווח נקי FY26: 4.75–5.00B (8-K). | v2 22.10 (EDGAR): Q2 FY26 (5/2026) הכנסות +4.7% YoY, Q3 FY26 (8/2026) +4.9%. | 29.11 (8-K 25.11.2026): Q4 FY26 הכנסות 12.115B (-2% מול 12.394B), רווח נקי 1.051B (-1% מול 1.065B). FY26: הכנסות 47.70B (+4.4%), רווח נקי 4.86B (-3%), EPS 17.95. תחזית FY27: רווח נקי 4.50–5.25B (כולל חיוב פנסיה חד-פעמי 0.25–0.40B).",
  "profitability": "עובדה (EDGAR): מרווח תפעולי TTM 19.5% (pretax+interest), ROE 17.4%. ה-ROIC במסך (38.7%) מנופח, כי המסך לא מצא נתון חוב וספר חוב 0. לכן לא נשען עליו. מרווחי סגמנטים ב-Q3: C&F 12.1%, Small Ag 18.4%, PPA 13.2% (חברה, סבב 1).",
  "fcf": "עובדה (EDGAR): FCF TTM 6.0B, חיובי ב-5 מתוך 5 שנים.",
  "balance_sheet": "עובדה (EDGAR): כשל המאזן הוא int_cov 3.22. רוב הריבית שייכת לזרוע המימון: ב-9 חודשי FY26 הייתה הוצאת ריבית של 1,973M ב-Financial Services מול 294M ב-Equipment Operations (8-K). בנוסף, המסך ספר חוב 0 (בעיית נתונים, ND/EBITDA -0.76). Equipment Operations לבדה (8-K, 2.8.2026): חוב 9.33B מול מזומן וני\"ע 6.76B, כלומר חוב נטו ~2.6B. הערכה: כיסוי ריבית של הציוד מעל 10x. ריבית של מלווה היא עלות המכר שלו, ולכן המסך פוטר את קבוצת FIN מכלל המאזן.",
  "capital_allocation": "עובדה (EDGAR): share_chg3 -7.3%, SBC 0.3%. רכישות 0.70B ודיבידנד 1.75B ב-TTM.",
- "cyclicality": "no — הרווחים קרובים לשפל ולא לשיא: רווח נקי FY23 10.17B, FY25 5.03B, תחזית FY26 4.75–5.00B.",
+ "cyclicality": "no — הרווחים קרובים לשפל ולא לשיא: רווח נקי FY23 10.17B, FY25 5.03B, תחזית FY26 4.75–5.00B. | 29.11: רווח נקי FY26 4.86B, תחזית FY27 4.50–5.25B — עדיין ליד השפל (FY23 10.17B); D1 לא.",
  "structural_risks": "מחזור חקלאי ומחירי סחורות, מכסים (Q3/26 נרשמו החזרים של 110M), תחרות, רגולציית right-to-repair",
- "valuation": "EXPENSIVE — עובדה (current_state 21.10): מחיר 636.22$, P/E TTM 35.3, FCF yield 3.5%; על רווחי שפל מחזורי (רווח נקי FY23 10.17B מול תחזית FY26 4.75–5.00B). לא UNJUSTIFIABLE.",
+ "valuation": "EXPENSIVE — עובדה (current_state 21.10): מחיר 636.22$, P/E TTM 35.3, FCF yield 3.5%; על רווחי שפל מחזורי (רווח נקי FY23 10.17B מול תחזית FY26 4.75–5.00B). לא UNJUSTIFIABLE. | 29.11: מחיר 609.46$ (current_state 20.11), P/E על EPS FY26 17.95 ≈ 34; עדיין EXPENSIVE, לא UNJUSTIFIABLE.",
  "red_flags": "none",
  "final_quality": "WATCH",
  "override": true,
@@ -45,9 +45,14 @@
    "title": "core/quality_severity.csv + core/screen_sec.csv (graded v2 default)",
    "date": "2026-10-22",
    "url": "file:core/quality_severity.csv"
+  },
+  {
+   "title": "Deere Q4 FY2026 results (8-K Ex.99.1)",
+   "date": "2026-11-25",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000315189/000110465926131741/de-ex99d1.htm"
   }
  ],
- "review_date": "2026-11-22",
+ "review_date": "2026-11-29",
  "review_round": "v2",
  "default_source": "SEC EDGAR screen",
  "previous_final": "CORE",
@@ -67,6 +72,7 @@
   "2026-11-01 weekly: nothing new (no 8-K/guidance change since 2026-10-22; Q4 FY26 report due late Nov)",
   "2026-11-08 weekly: nothing new — no 8-K/guidance change since 01.11; Q4 FY26 report due late Nov; no code",
   "2026-11-15 weekly: nothing new — Q4 FY26 not yet out — Deere announced (11.11.2026) Q4 results on 25.11.2026 (placera.se press release); D2 check to run on that report; no code.",
-  "2026-11-22 weekly: nothing new — Q4 FY26 not out yet (due 25.11.2026); no 8-K/guidance change; no code."
+  "2026-11-22 weekly: nothing new — Q4 FY26 not out yet (due 25.11.2026); no 8-K/guidance change; no code.",
+  "2026-11-29 weekly (Q4 FY26 report 25.11): D2 — Q3+Q4 FY26 combined revenue 12.61+12.115=24.73B vs 12.02+12.394=24.41B (+1.3%); net income 1.379+1.051=2.43B vs ~1.289+1.065=2.35B (+3%; ~0% after removing Q4 FY25 75M after-tax litigation accrual); Q4 pretax+interest 2,094M vs 2,186M (2,281M ex-accrual) = -4%/-8%, margin 17.3% vs 18.4% (-1.1pp) -> no D2. D3: equipment ops debt ~9.32B vs cash 5.18B (net ~4.1B), FCF positive -> no. D4: FY27 NI guide 4.50–5.25B (midpoint ≈ FY26 4.86B) is a new-year guide, not a cut -> no. U3 still holds (peak 61.38B, FY20→FY26 CAGR +5.0%, FY26 YoY +4.4%); int_cov failure (no code) stays -> WATCH. no code."
  ]
 }

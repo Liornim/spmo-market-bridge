@@ -3,7 +3,7 @@
  "excel_status": "WATCH",
  "excel_fails": "תשואה על ההון",
  "business_quality": "מובילה עולמית במכשור רפואי מגוון (לב, נוירו, כירורגיה); יתרון היקף והפצה, אך שנים של ביצוע חלש ואובדן נתחים בסוכרת.",
- "growth": "עבר: הכנסות 31.7→36.4B (FY22-26), EPS GAAP שטוח 3.73→3.73. קדימה: הנחיה FY27 צמיחה אורגנית 7.25-7.75% (כולל שבוע נוסף) ו-EPS מתואם 5.94-6.00.",
+ "growth": "עבר: הכנסות 31.7→36.4B (FY22-26), EPS GAAP שטוח 3.73→3.73. קדימה: הנחיה FY27 צמיחה אורגנית 7.25-7.75% (כולל שבוע נוסף) ו-EPS מתואם 5.94-6.00. | Q2 FY27 (24.11.2026): הכנסות 9.36B (+4.5% מדווח, +6.5% אורגני); EPS מתואם 1.34 מול 1.36; הנחיית FY27 אושרה מחדש.",
  "profitability": "שולי גולמי 67%, תפעולי 18%; ROIC 6.4% ו-ROE 10.6% (TTM) — נמוכים לאורך כל 5 השנים, בעיקר בגלל מוניטין/אי-מוחשי 52.7B מרכישת Covidien.",
  "fcf": "FCF יציב 4.6-6.0B בשנה, 5.4B ב-FY26; איכותי ועולה בהתאם לרווח.",
  "balance_sheet": "חוב 28.0B, מזומן 9.2B, חוב נטו/EBITDA 2.6, כיסוי ריבית 9.4 — סביר אך לא חזק.",
@@ -14,7 +14,7 @@
  "red_flags": "none",
  "final_quality": "WATCH",
  "override": false,
- "reason": "Weekly check: MiniMed split-off completed 15.10 (new fact) but it triggers no code — the ROIC failure (6.4%, sev 2) has no corrected number and D2 is clean — WATCH stands.",
+ "reason": "Weekly check: Q2 FY27 report (24.11) triggers no code — D2 clean after removing the 2.0B MiniMed gain, FCF positive, guidance reiterated; ROIC failure (sev 2) has no corrected number — WATCH stands.",
  "sources": [
   {
    "title": "Medtronic plc: Q1 2027 Earnings Call - Transcript",
@@ -45,12 +45,17 @@
    "title": "MiniMed completes separation from Medtronic (MedTech Dive)",
    "date": "2026-10-15",
    "url": "https://www.medtechdive.com/news/minimed-completes-separation-from-medtronic/833227/"
+  },
+  {
+   "title": "Medtronic Q2 FY27 earnings release (8-K exhibit 99.1)",
+   "date": "2026-11-24",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001613103/000162828026075604/exhibit991-fy27q2earningsr.htm"
   }
  ],
  "previous_final": "WATCH",
  "override_code": [],
- "override_evidence": "none — no code triggered. D2 (EDGAR, last 2 reported quarters combined vs same 2 a year earlier): rev 19.56B vs 17.50B (+11.8%); op income 3.64B vs 2.88B (+26.2%); op margin 18.6% vs 16.5% (+2.1pp) — no D2.",
- "review_date": "2026-11-22",
+ "override_evidence": "none — no code triggered. D2 (Q1+Q2 FY27 vs Q1+Q2 FY26, EDGAR + 8-K 24.11.2026, MiniMed 2.0B gain and 33M litigation removed): rev 19.12B vs 17.54B (+9.0%); op income 3.13B vs 3.13B (~0%); op margin 16.4% vs 17.9% (-1.5pp) — no D2.",
+ "review_date": "2026-11-29",
  "review_round": "v2",
  "protocol": "v2",
  "trigger": "בדיקה שבועית",
@@ -59,6 +64,7 @@
   "2026-11-01 weekly: nothing new — no 8-K/guidance change since 25.10 (MiniMed split-off 15.10 already recorded); Q2 FY27 report due 17.11.2026; no code.",
   "2026-11-08 weekly: nothing new — no 8-K/guidance change since 01.11; Q2 FY27 report due 17.11.2026; no code.",
   "2026-11-15 weekly: nothing new — no 8-K/guidance change since 08.11; Q2 FY27 report due 17.11.2026 (not yet out); no code.",
-  "2026-11-22 weekly: nothing new — Q2 FY27 report is set for 24.11.2026 (Medtronic release 04.11.2026), not 17.11 as earlier checks said; no 8-K/guidance change since 15.11; no code."
+  "2026-11-22 weekly: nothing new — Q2 FY27 report is set for 24.11.2026 (Medtronic release 04.11.2026), not 17.11 as earlier checks said; no 8-K/guidance change since 15.11; no code.",
+  "2026-11-29 weekly: NEW REPORT Q2 FY27 (8-K 24.11.2026): revenue 9.364B vs 8.961B (+4.5% reported, +6.5% organic); GAAP op profit 3.333B includes a 2.0B one-time gain on the MiniMed separation and 33M litigation. D2 (2 quarters combined, Q1+Q2 FY27 vs Q1+Q2 FY26, one-time gain/litigation removed): revenue 19.12B vs 17.54B (+9.0%); op income 1.764+1.366=3.13B vs 1.445+1.686=3.13B (~0%); op margin 16.4% vs 17.9% (-1.5pp) -> no D2. D3: FCF 6M YTD 2.62B (vs 1.04B) positive; diluted shares 1,271M vs 1,288M (down). FY27 guidance reiterated (organic 7.25–7.75%, adj EPS 5.94–6.00) -> no D4. ROIC failure (sev 2) has no corrected number -> no U code. WATCH stands."
  ]
 }

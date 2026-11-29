@@ -1,56 +1,57 @@
 {
-  "ticker": "MS",
-  "excel_status": "CORE",
-  "excel_fails": "-",
-  "business_quality": "בנק השקעות מוביל + פלטפורמת Wealth/Investment Management של ~10T$ נכסי לקוחות — חצי מהעסק עמלות יציבות",
-  "growth": "EPS 8.03 (2021) → 5.18 (2023) → 10.20 (2025). Q3/26 (14.10): הכנסות נטו 20.34B מול 18.22B (+12%), EPS 3.03 מול 2.80. 9M/26: הכנסות 62.27B (+18%), EPS 9.93 מול 7.53 (+32%).",
-  "profitability": "עובדה, Q3/26: ROTCE 22.6% (23.5% שנה קודם), 9M 25.4%. מרווח pretax 31.9%, WM pretax margin 30.4%. הפרשות אשראי 148M (0 שנה קודם), עדיין זניחות.",
-  "fcf": "OCF/FCF של ברוקר-דילר לא משמעותי (תנודות -37B עד +46B); מדד רלוונטי: ROTCE ורווח",
-  "balance_sheet": "CET1 14.9% (Standardized, Q3/26) — מעל הדרישה; מינוף מאזני טבעי לבנק השקעות",
-  "capital_allocation": "מניות 1,814M → 1,593M (2021–2025); buyback של 1.54B ב-Q3/26 (7M מניות במחיר ממוצע 212.74$); דיבידנד עולה",
-  "cyclicality": "partly — ROTCE 26.6% ונכסים/פעילות שוק הון בשיא; ב-2023 EPS ירד ל-5.18. ההנהלה טוענת '2026 is not peak earnings' (טענה, לא עובדה). WM מרכך",
-  "structural_risks": "תלות בשווקים (מסחר/IB) ובזרימות WM; רגולציית הון; תחרות בניהול עושר",
-  "valuation": "FAIR — current_state 20.11.2026: מחיר 165.69$, P/E TTM 12.7, שווי 259B$; ROTCE 22.6% ב-Q3/26.",
-  "red_flags": "none",
-  "final_quality": "CORE",
-  "override": false,
-  "reason": "CORE נשמר: ירידת מחיר של 13% בלבד, ללא עובדה חדשה מאז 15.11.",
-  "sources": [
-    {
-      "title": "Morgan Stanley 2Q26 earnings release (8-K)",
-      "date": "2026-07-15",
-      "url": "https://www.sec.gov/Archives/edgar/data/0000895421/000089542126000207/a2q26msearningsrelease.htm"
-    },
-    {
-      "title": "Hudson Labs: Morgan Stanley Q3 2026 Earnings Preview",
-      "date": "2026-10",
-      "url": "https://www.hudson-labs.com/research/morgan-stanley-q3-2026-earnings-preview-ms-results-preview"
-    },
-    {
-      "title": "Morgan Stanley 3Q26 earnings release (8-K)",
-      "date": "2026-10-14",
-      "url": "https://www.sec.gov/Archives/edgar/data/0000895421/000089542126000288/a3q26msearningsrelease.htm"
-    },
-    {
-      "title": "TIKR: Morgan Stanley -6%, Goldman -6%, Citi -5% as market selloff drags Wall Street banks — no company news",
-      "date": "2026-11-05",
-      "url": "https://www.tikr.com/blog/morgan-stanley-sinks-6-goldman-down-6-citi-down-5-as-market-selloff-drags-wall-street-banks"
-    }
-  ],
-  "previous_final": "CORE",
-  "default_quality": "CORE",
-  "override_code": [],
-  "override_evidence": "אין קוד. הטריגר: תזוזת מחיר בלבד (-13% מאז 15.11); ירידת סקטור ללא חדשות חברה (TIKR 5.11.2026). חיפוש 22.11: אין 8-K מהותי/שינוי הנחיה. D2 (FIN, NI attrib./pretax): Q2+Q3/26 מול Q2+Q3/25 — צמיחה (Q2 pretax +59%, Q3 +7%) — לא חל. D3: מניות מדוללות 1,593M→1,569M. אין.",
-  "review_date": "2026-11-22",
-  "review_round": "v2",
-  "protocol": "v2",
-  "trigger": [
-    "תזוזה -13% מאז הסקירה"
-  ],
-  "checks": [
-    "2026-11-01 weekly: nothing new (Q3/26 report 2026-10-14 already reviewed; no material 8-K found)",
-    "2026-11-08 weekly: nothing new — no material 8-K/guidance change since 01.11; only price moves (do not count); no code.",
-    "2026-11-15 weekly: nothing new — searched 8-K/regulatory news since 08.11: only conference appearances (BMO financials conf); no guidance change; no code",
-    "2026-11-22 move trigger (-13%): sector selloff, no MS-specific 8-K/guidance; codes: none"
-  ]
+ "ticker": "MS",
+ "excel_status": "CORE",
+ "excel_fails": "-",
+ "business_quality": "בנק השקעות מוביל + פלטפורמת Wealth/Investment Management של ~10T$ נכסי לקוחות — חצי מהעסק עמלות יציבות",
+ "growth": "EPS 8.03 (2021) → 5.18 (2023) → 10.20 (2025). Q3/26 (14.10): הכנסות נטו 20.34B מול 18.22B (+12%), EPS 3.03 מול 2.80. 9M/26: הכנסות 62.27B (+18%), EPS 9.93 מול 7.53 (+32%).",
+ "profitability": "עובדה, Q3/26: ROTCE 22.6% (23.5% שנה קודם), 9M 25.4%. מרווח pretax 31.9%, WM pretax margin 30.4%. הפרשות אשראי 148M (0 שנה קודם), עדיין זניחות.",
+ "fcf": "OCF/FCF של ברוקר-דילר לא משמעותי (תנודות -37B עד +46B); מדד רלוונטי: ROTCE ורווח",
+ "balance_sheet": "CET1 14.9% (Standardized, Q3/26) — מעל הדרישה; מינוף מאזני טבעי לבנק השקעות",
+ "capital_allocation": "מניות 1,814M → 1,593M (2021–2025); buyback של 1.54B ב-Q3/26 (7M מניות במחיר ממוצע 212.74$); דיבידנד עולה",
+ "cyclicality": "partly — ROTCE 26.6% ונכסים/פעילות שוק הון בשיא; ב-2023 EPS ירד ל-5.18. ההנהלה טוענת '2026 is not peak earnings' (טענה, לא עובדה). WM מרכך",
+ "structural_risks": "תלות בשווקים (מסחר/IB) ובזרימות WM; רגולציית הון; תחרות בניהול עושר",
+ "valuation": "FAIR — current_state 20.11.2026: מחיר 165.69$, P/E TTM 12.7, שווי 259B$; ROTCE 22.6% ב-Q3/26.",
+ "red_flags": "none",
+ "final_quality": "CORE",
+ "override": false,
+ "reason": "CORE נשמר: ירידת מחיר של 13% בלבד, ללא עובדה חדשה מאז 15.11.",
+ "sources": [
+  {
+   "title": "Morgan Stanley 2Q26 earnings release (8-K)",
+   "date": "2026-07-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000895421/000089542126000207/a2q26msearningsrelease.htm"
+  },
+  {
+   "title": "Hudson Labs: Morgan Stanley Q3 2026 Earnings Preview",
+   "date": "2026-10",
+   "url": "https://www.hudson-labs.com/research/morgan-stanley-q3-2026-earnings-preview-ms-results-preview"
+  },
+  {
+   "title": "Morgan Stanley 3Q26 earnings release (8-K)",
+   "date": "2026-10-14",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000895421/000089542126000288/a3q26msearningsrelease.htm"
+  },
+  {
+   "title": "TIKR: Morgan Stanley -6%, Goldman -6%, Citi -5% as market selloff drags Wall Street banks — no company news",
+   "date": "2026-11-05",
+   "url": "https://www.tikr.com/blog/morgan-stanley-sinks-6-goldman-down-6-citi-down-5-as-market-selloff-drags-wall-street-banks"
+  }
+ ],
+ "previous_final": "CORE",
+ "default_quality": "CORE",
+ "override_code": [],
+ "override_evidence": "אין קוד. הטריגר: תזוזת מחיר בלבד (-13% מאז 15.11); ירידת סקטור ללא חדשות חברה (TIKR 5.11.2026). חיפוש 22.11: אין 8-K מהותי/שינוי הנחיה. D2 (FIN, NI attrib./pretax): Q2+Q3/26 מול Q2+Q3/25 — צמיחה (Q2 pretax +59%, Q3 +7%) — לא חל. D3: מניות מדוללות 1,593M→1,569M. אין.",
+ "review_date": "2026-11-29",
+ "review_round": "v2",
+ "protocol": "v2",
+ "trigger": [
+  "תזוזה -13% מאז הסקירה"
+ ],
+ "checks": [
+  "2026-11-01 weekly: nothing new (Q3/26 report 2026-10-14 already reviewed; no material 8-K found)",
+  "2026-11-08 weekly: nothing new — no material 8-K/guidance change since 01.11; only price moves (do not count); no code.",
+  "2026-11-15 weekly: nothing new — searched 8-K/regulatory news since 08.11: only conference appearances (BMO financials conf); no guidance change; no code",
+  "2026-11-22 move trigger (-13%): sector selloff, no MS-specific 8-K/guidance; codes: none",
+  "2026-11-29 weekly: minor — Bloomberg 27.11.2026 multi-bank bond price-fixing settlement (> $400M shared among many banks; private civil, immaterial) and Raymond James recruiting a $320M advisor team (25.11) — not codes; no 8-K/guidance change; no code."
+ ]
 }

@@ -1,66 +1,67 @@
 {
-  "ticker": "SCHW",
-  "excel_status": "CORE",
-  "excel_fails": "-",
-  "business_quality": "הפלטפורמה הקמעונאית/RIA הגדולה בארה\"ב, 13.1T$ נכסי לקוחות, יתרון עלות וסקייל",
-  "growth": "עובדה (8-K Q3, 15.10.2026): הכנסות נטו Q3 7.171B (+17%), הכנסות ריבית נטו 3.476B (+14%), NIM 3.04%; core NNA 190.4B (שיא, +38%); נכסי לקוחות 13.33T (+15%). EPS GAAP 1.62 (+29%), מתואם 1.69 (+29%). EDGAR: Q1/Q2 2026 הכנסות +15.8%/+20.9%.",
-  "profitability": "עובדה Q3-26: מרווח טרום-מס GAAP 52.7% (מתואם 54.8%), ROE 25%, ROTCE 44% (non-GAAP). EDGAR TTM ROE 20.1%.",
-  "fcf": "FCF של ברוקר-בנק לא משמעותי; הרווח הנקי 8.85B ב-2025 הוא המדד",
-  "balance_sheet": "Tier 1 leverage (CSC, מקדמי) 8.9%, מתואם (כולל AOCI) 7.0%; פיקדונות בנק 244.1B (+2% שנתי, -2% רבעוני); BDA 68.0B (-13% שנתי).",
-  "capital_allocation": "מניות מדוללות 1,822M→1,739M (Q2/25→Q2/26, EDGAR); buyback 0.5B (4.7M מניות) ב-Q3-26; דיבידנד יציב.",
-  "cyclicality": "partly — הכנסות ריבית (3.36B ברבעון) רגישות לריבית ולמזומן לקוחות; נכסי לקוחות בשיא שוק. 2023 הראה ירידת EPS ל-2.54",
-  "structural_risks": "רגישות לריבית וסוויפ מזומן, לחץ רגולטורי על תשואות מזומן, תחרות (Robinhood וכו')",
-  "valuation": "FAIR — 92.55$ (current_state 18.11.2026): P/E TTM 15.1; ~13.7x adjusted EPS run-rate (Q3 1.69x4, estimate).",
-  "red_flags": "none",
-  "final_quality": "CORE",
-  "override": false,
-  "reason": "CORE stays: the trigger headline is a retail-investor anecdote, not a Schwab event; October activity (13.11) was strong (core NNA 66.5B) and D2 does not apply (Q2+Q3 net income +27.3%).",
-  "sources": [
-    {
-      "title": "Schwab 2Q26 earnings release (8-K Ex.99.1)",
-      "date": "2026-07-21",
-      "url": "https://www.sec.gov/Archives/edgar/data/0000316709/000031670926000027/a2q26exhibit991.htm"
-    },
-    {
-      "title": "Tiger Brokers: Schwab Q3 2026 preview",
-      "date": "2026-10-09",
-      "url": "https://www.itiger.com/news/1112439436"
-    },
-    {
-      "title": "Schwab Q3 2026 earnings release (8-K Ex. 99.1)",
-      "date": "2026-10-15",
-      "url": "https://www.sec.gov/Archives/edgar/data/0000316709/000031670926000035/a3q26exhibit991.htm"
-    },
-    {
-      "title": "SEC EDGAR companyfacts SCHW (core/sec/SCHW.json, fetched 2026-10-17) — quarterly series used for D2/D3",
-      "date": "2026-10-17",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000316709.json"
-    },
-    {
-      "title": "Schwab Reports Monthly Activity Highlights (October 2026: core NNA 66.5B, client assets 13.27T, sweep cash 485.8B)",
-      "date": "2026-11-13",
-      "url": "https://www.morningstar.com/news/business-wire/20261113478235/schwab-reports-monthly-activity-highlights"
-    },
-    {
-      "title": "core/sec/SCHW.json (fetched 2026-11-14) + core/quality_severity.csv + core/current_state.json (2026-11-18)",
-      "date": "2026-11-20",
-      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000316709.json"
-    }
-  ],
-  "previous_final": "CORE",
-  "default_label": "CORE",
-  "override_code": [],
-  "override_evidence": "Default CORE (zero failures). 20.11.2026: trigger news is a personal-finance anecdote (a retiree selling Schwab-held investments in a market slide) - not a company event. Only new company fact since 15.11: October 2026 monthly activity (13.11.2026): core NNA 66.5B (+50% YoY, record October), client assets 13.27T (+12% YoY), sweep cash 485.8B (-7.0B m/m, attributed to client buying and seasonal fee payments), margin loans 196.7B - no code. D2 (FIN, net income attributable, Q2+Q3/26 vs Q2+Q3/25, EDGAR): 5,706M vs 4,484M (+27.3%); revenue 14,243M vs 11,986M (+18.8%) -> no. D3: diluted shares 1,811M -> 1,733M (Q3/25->Q3/26), net cash -> no. D1/D4/D5: no.",
-  "trigger": [
-    "חדשות מהותיות רעות: A Retiree With $500,000 in Schwab Investments Tries to Sell During a Market Slid"
-  ],
-  "review_date": "2026-11-20",
-  "review_round": "v2",
-  "protocol": "v2",
-  "checks": [
-    "2026-11-01 weekly: nothing new (Q3 reported 15.10, already in review; October monthly activity not yet released).",
-    "2026-11-08 weekly: nothing new (October monthly activity not yet released)",
-    "2026-11-15 weekly: nothing new — no 8-K/guidance change; October 2026 monthly activity release not found yet; no code",
-    "2026-11-20 v2 re-review (news: retiree anecdote): not a company event; October activity 13.11 strong (core NNA 66.5B); D2 no (Q2+Q3 NI +27.3%); no 8-K/guidance change; final CORE."
-  ]
+ "ticker": "SCHW",
+ "excel_status": "CORE",
+ "excel_fails": "-",
+ "business_quality": "הפלטפורמה הקמעונאית/RIA הגדולה בארה\"ב, 13.1T$ נכסי לקוחות, יתרון עלות וסקייל",
+ "growth": "עובדה (8-K Q3, 15.10.2026): הכנסות נטו Q3 7.171B (+17%), הכנסות ריבית נטו 3.476B (+14%), NIM 3.04%; core NNA 190.4B (שיא, +38%); נכסי לקוחות 13.33T (+15%). EPS GAAP 1.62 (+29%), מתואם 1.69 (+29%). EDGAR: Q1/Q2 2026 הכנסות +15.8%/+20.9%.",
+ "profitability": "עובדה Q3-26: מרווח טרום-מס GAAP 52.7% (מתואם 54.8%), ROE 25%, ROTCE 44% (non-GAAP). EDGAR TTM ROE 20.1%.",
+ "fcf": "FCF של ברוקר-בנק לא משמעותי; הרווח הנקי 8.85B ב-2025 הוא המדד",
+ "balance_sheet": "Tier 1 leverage (CSC, מקדמי) 8.9%, מתואם (כולל AOCI) 7.0%; פיקדונות בנק 244.1B (+2% שנתי, -2% רבעוני); BDA 68.0B (-13% שנתי).",
+ "capital_allocation": "מניות מדוללות 1,822M→1,739M (Q2/25→Q2/26, EDGAR); buyback 0.5B (4.7M מניות) ב-Q3-26; דיבידנד יציב.",
+ "cyclicality": "partly — הכנסות ריבית (3.36B ברבעון) רגישות לריבית ולמזומן לקוחות; נכסי לקוחות בשיא שוק. 2023 הראה ירידת EPS ל-2.54",
+ "structural_risks": "רגישות לריבית וסוויפ מזומן, לחץ רגולטורי על תשואות מזומן, תחרות (Robinhood וכו')",
+ "valuation": "FAIR — 92.55$ (current_state 18.11.2026): P/E TTM 15.1; ~13.7x adjusted EPS run-rate (Q3 1.69x4, estimate).",
+ "red_flags": "none",
+ "final_quality": "CORE",
+ "override": false,
+ "reason": "CORE stays: the trigger headline is a retail-investor anecdote, not a Schwab event; October activity (13.11) was strong (core NNA 66.5B) and D2 does not apply (Q2+Q3 net income +27.3%).",
+ "sources": [
+  {
+   "title": "Schwab 2Q26 earnings release (8-K Ex.99.1)",
+   "date": "2026-07-21",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000316709/000031670926000027/a2q26exhibit991.htm"
+  },
+  {
+   "title": "Tiger Brokers: Schwab Q3 2026 preview",
+   "date": "2026-10-09",
+   "url": "https://www.itiger.com/news/1112439436"
+  },
+  {
+   "title": "Schwab Q3 2026 earnings release (8-K Ex. 99.1)",
+   "date": "2026-10-15",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000316709/000031670926000035/a3q26exhibit991.htm"
+  },
+  {
+   "title": "SEC EDGAR companyfacts SCHW (core/sec/SCHW.json, fetched 2026-10-17) — quarterly series used for D2/D3",
+   "date": "2026-10-17",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000316709.json"
+  },
+  {
+   "title": "Schwab Reports Monthly Activity Highlights (October 2026: core NNA 66.5B, client assets 13.27T, sweep cash 485.8B)",
+   "date": "2026-11-13",
+   "url": "https://www.morningstar.com/news/business-wire/20261113478235/schwab-reports-monthly-activity-highlights"
+  },
+  {
+   "title": "core/sec/SCHW.json (fetched 2026-11-14) + core/quality_severity.csv + core/current_state.json (2026-11-18)",
+   "date": "2026-11-20",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000316709.json"
+  }
+ ],
+ "previous_final": "CORE",
+ "default_label": "CORE",
+ "override_code": [],
+ "override_evidence": "Default CORE (zero failures). 20.11.2026: trigger news is a personal-finance anecdote (a retiree selling Schwab-held investments in a market slide) - not a company event. Only new company fact since 15.11: October 2026 monthly activity (13.11.2026): core NNA 66.5B (+50% YoY, record October), client assets 13.27T (+12% YoY), sweep cash 485.8B (-7.0B m/m, attributed to client buying and seasonal fee payments), margin loans 196.7B - no code. D2 (FIN, net income attributable, Q2+Q3/26 vs Q2+Q3/25, EDGAR): 5,706M vs 4,484M (+27.3%); revenue 14,243M vs 11,986M (+18.8%) -> no. D3: diluted shares 1,811M -> 1,733M (Q3/25->Q3/26), net cash -> no. D1/D4/D5: no.",
+ "trigger": [
+  "חדשות מהותיות רעות: A Retiree With $500,000 in Schwab Investments Tries to Sell During a Market Slid"
+ ],
+ "review_date": "2026-11-29",
+ "review_round": "v2",
+ "protocol": "v2",
+ "checks": [
+  "2026-11-01 weekly: nothing new (Q3 reported 15.10, already in review; October monthly activity not yet released).",
+  "2026-11-08 weekly: nothing new (October monthly activity not yet released)",
+  "2026-11-15 weekly: nothing new — no 8-K/guidance change; October 2026 monthly activity release not found yet; no code",
+  "2026-11-20 v2 re-review (news: retiree anecdote): not a company event; October activity 13.11 strong (core NNA 66.5B); D2 no (Q2+Q3 NI +27.3%); no 8-K/guidance change; final CORE.",
+  "2026-11-29 weekly: nothing new — no 8-K/guidance change since 20.11 (Oct activity 13.11 already noted); no code."
+ ]
 }
