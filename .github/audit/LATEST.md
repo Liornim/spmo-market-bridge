@@ -1,4 +1,4 @@
-# Nightly 2026-11-28: FAIL
+# Nightly 2026-11-29: FAIL
 
 - archive sync with Alpaca: no verdict — 
 - main table: no verdict
