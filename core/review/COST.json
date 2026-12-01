@@ -14,7 +14,7 @@
  "red_flags": "none",
  "final_quality": "CORE",
  "override": false,
- "reason": "התזוזה +7% אינה סיבה לשינוי; מכירות ספטמבר +13% (comps 7.6% ללא דלק/מט\"ח) ו-D2/D3 נקיים; ברירת המחדל CORE (near miss יחיד ברווחיות) — נשאר CORE, תמחור יקר אך לא בלתי מוצדק.",
+ "reason": "חדשות 01.12: תביעה של כ-9M$ (ללא פסיקה) זניחה מול הכנסות 303.2B — אין D4, אין עובדה חדשה מהותית; CORE נשאר.",
  "sources": [
   {
    "title": "Costco Q4 2026 Earnings Call - Report/10-K (Quartr Reports)",
@@ -40,16 +40,28 @@
    "url": "https://s201.q4cdn.com/287523651/files/doc_news/Costco-Wholesale-Corporation-Reports-October-Sales-Results-2026.pdf",
    "date": "2026-11-04",
    "what": "October 2026 sales results"
+  },
+  {
+   "title": "Top Class Actions — Costco class action (tariff costs)",
+   "date": "2026-11-11",
+   "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/costco-class-action-lawsuit-claims-retailer-overcharged-customers-for-tariff-costs/"
+  },
+  {
+   "title": "CFO Dive — Costco fights customers' tariff suit as refunds flow",
+   "date": "2026-11",
+   "url": "https://www.cfodive.com/news/costco-fights-customers-tariff-suit-refunds-flow/828644/"
   }
  ],
  "previous_final": "CORE",
  "default_label": "CORE",
  "override_code": [],
  "override_evidence": [],
- "review_date": "2026-11-29",
+ "review_date": "2026-12-01",
  "review_round": "v2",
  "protocol": "v2",
- "trigger": "בדיקה שבועית",
+ "trigger": [
+  "חדשות מהותיות רעות: Costco (COST) Hit With $9 Million Lawsuit Over Return Policy Impact"
+ ],
  "checks": [
   "2026-10-23 default: quality_severity new_label CORE-ELIGIBLE (severity 1, near miss on profit: op margin 3.85%) -> default CORE; final = default, no override needed now",
   "2026-10-23 D2: last 2 quarters (Q3+Q4 FY26) revenue 166.25B vs 149.36B = +11.3%; operating income 6.62B vs 5.87B = +12.7%; op margin 3.98% vs 3.93% — EDGAR core/sec/COST.json — no D2",
@@ -59,6 +71,7 @@
   "2026-11-08 weekly: nothing new — October sales release 04.11.2026: net sales $24.50B (+12.6% YoY), total comps +11.1% (+7.3% ex gas/FX) — positive, triggers no code; no 8-K/guidance change",
   "2026-11-15 weekly: nothing new — only 8-K/news is 10.11.2026 $30 special dividend (~$13.3B, payable 04.12) + new $4B buyback (finviz 10.11.2026); vs net cash ~17.4B -> still net cash, no D3; no guidance change; no code.",
   "2026-11-22 weekly: nothing new — no new 8-K/guidance change since 15.11 (special dividend/buyback 10.11 already assessed); Q1 FY27 report not yet out; no code",
-  "2026-11-29 weekly: nothing new — no new 8-K/guidance change; November sales (early Dec) and Q1 FY27 report not yet out; special dividend/buyback 10.11 already assessed; no code."
+  "2026-11-29 weekly: nothing new — no new 8-K/guidance change; November sales (early Dec) and Q1 FY27 report not yet out; special dividend/buyback 10.11 already assessed; no code.",
+  "2026-12-01 news re-review: trigger 'Costco hit with $9M lawsuit over return policy' — a filed civil suit (no ruling), ~$9M claim vs FY26 revenue 303.2B (<0.01%) and net income ~9B; tariff-refund class actions (since 03.2026) also unresolved; not a court ruling/enacted regulation hitting a core segment -> no D4; no 8-K/guidance change -> no code; final stays CORE."
  ]
 }
