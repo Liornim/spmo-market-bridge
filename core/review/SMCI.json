@@ -14,7 +14,7 @@
  "red_flags": "FCF שלילי כרוני; דילול מתמשך (מניות + בכורה + המירות); בעיות ממשל/ציות יצוא; רווח בשיא מחזורי",
  "final_quality": "NON-CORE",
  "override": false,
- "reason": "אין עובדה חדשה מאז 13.11: הירידות הן המשך תגובת מחיר לחקירת ציות היצוא של DOJ (לא חשבונאית); FCF שלילי 3/4 ודילול +13% נשארים — NON-CORE.",
+ "reason": "אין עובדה חדשה מאז 29.11: הטריגר הוא פרשנות על חקירת SEC ב-Nvidia, לא אירוע ב-SMCI; FCF שלילי 3/4 ודילול +13% נשארים — NON-CORE.",
  "sources": [
   {
    "title": "Supermicro Q4 & FY2026 results press release",
@@ -60,6 +60,16 @@
    "title": "Super Micro Falls 5% as Reported DOJ Smuggling Probe Weighs for a Third Session (24/7 Wall St.)",
    "date": "2026-11-16",
    "url": "https://247wallst.com/investing/2026/11/16/super-micro-falls-5-as-reported-doj-smuggling-probe-weighs-for-a-third-session-dell-and-hewlett-packard-enterprise-drop-4/"
+  },
+  {
+   "title": "Fortune: Megaspeed / Supermicro / Nvidia DOJ smuggling probe (background, already reviewed)",
+   "date": "2026-11-12",
+   "url": "https://fortune.com/2026/11/12/jensen-huang-affair-megaspeed-supermicro-nvidia-smuggling-doj/"
+  },
+  {
+   "title": "TweakTown: SEC opens investigation into Nvidia (context of trigger article; concerns NVDA not SMCI)",
+   "date": "2026-12-02",
+   "url": "https://www.tweaktown.com/news/114760/sec-opens-investigation-into-nvidia-over-whether-investors-were-misled-to-boost-earnings/index.html"
   }
  ],
  "previous_final": "NON-CORE",
@@ -67,13 +77,14 @@
  "override_code": [],
  "override_evidence": {
   "D-checks": "אין קוד. ברירת מחדל NON-CORE (רווחיות 1, תזרים 3, דילול 3), אין U. D3 מאשר: FCF שלילי 3/4 (-45/-6,696/+719/-476M); מניות מדוללות 749M מול 663M (+13%). D2 (Q4 FY26+Q1 FY27 מול Q4 FY25+Q1 FY26): הכנסות 31.07B מול 10.78B, רווח תפעולי 3.55B מול 0.41B — לא חל. D1: שרתים אינם ברשימה. כתבת Raymond James בטריגר היא דעת אנליסט — אסורה כנימוק.",
-  "D-checks-2026-11-13": "חדשות 12.11.2026 (Yahoo Finance/Bloomberg; Semafor): פרקליטות מנהטן (DOJ) בודקת אם גורמים הקשורים ל-Alice Huang ול-Megaspeed הסיטו שרתי Supermicro לסין — חקירת ציות יצוא, לא חשבונאות; אף אחד לא הואשם, החברה משתפת פעולה. לכן אינו D3 (רגולטור לחשבונאות) ואינו D4 (לא פסק דין/רגולציה/אובדן לקוח/קיצוץ הנחיה). המניה ‎-11.3% ל-26.99$ — מחיר לבדו אינו קוד. הכשלים הקיימים (FCF שלילי 3/4, מניות +13%) נשארים בלי U."
+  "D-checks-2026-11-13": "חדשות 12.11.2026 (Yahoo Finance/Bloomberg; Semafor): פרקליטות מנהטן (DOJ) בודקת אם גורמים הקשורים ל-Alice Huang ול-Megaspeed הסיטו שרתי Supermicro לסין — חקירת ציות יצוא, לא חשבונאות; אף אחד לא הואשם, החברה משתפת פעולה. לכן אינו D3 (רגולטור לחשבונאות) ואינו D4 (לא פסק דין/רגולציה/אובדן לקוח/קיצוץ הנחיה). המניה ‎-11.3% ל-26.99$ — מחיר לבדו אינו קוד. הכשלים הקיימים (FCF שלילי 3/4, מניות +13%) נשארים בלי U.",
+  "D-checks-2026-12-02": "כתבת הטריגר היא פרשנות על חקירת SEC ב-Nvidia (לא ב-SMCI) ומשתמשת ב-SMCI כדוגמה היסטורית — אין עובדה חדשה על SMCI. אין 8-K/שינוי הנחיה/התפתחות בחקירת ה-DOJ מאז 29.11; עדכון חקירת הדירקטורים העצמאיים הוא מ-7.4.2026 וכבר מוכר. הכשלים (FCF שלילי 3/4, מניות +13%) נשארים בלי U — NON-CORE."
  },
- "review_date": "2026-11-29",
+ "review_date": "2026-12-02",
  "review_round": "v2",
  "protocol": "v2",
  "trigger": [
-  "חדשות מהותיות רעות: Super Micro Falls 5% as Reported DOJ Smuggling Probe Weighs for a Third Session;"
+  "חדשות מהותיות רעות: Nvidia’s Next Risk Is a “Second Shock,” Not the SEC Probe. Super Micro Shows Why"
  ],
  "checks": [
   "2026-10-25 weekly + initial-v2: new 8-K/PR 2026-10-20 (Q1 FY27 preliminary revenue 18.5-19.5B, GM 12.0-12.5%, above guidance) — no U-code fixes any failure; D2/D3 checked — no change",
@@ -81,6 +92,7 @@
   "2026-11-05 דוח 2026-11-03; חדשות מהותיות רעות: Super Micro Stock Has Disappointed for a Year: Why Raymond James Sees 107% Upsid: אין קוד. ברירת מחדל NON-CORE (רווחיות 1, תזרים 3, דילול 3), אין U. D3 מאשר: FCF שלילי 3/4 (-45/-6,696/+719/-476M); מניות מדוללות 749M מול 663M (+13%). D2 (Q4 FY26+Q1 FY27 מול Q4 FY25+Q1 FY26): הכנסות 31.07B מול 10.78B, רווח תפעולי 3.55B מול 0.41B — לא חל. D1: שרתים אינם ברשימה. כתבת Raymond James בטריגר היא דעת אנליסט — אסורה כנימוק.",
   "2026-11-13 news: 12.11.2026 DOJ (SDNY) export-control probe into diversion of SMCI servers to China via Alice Huang/Megaspeed-linked entities — not an accounting investigation, no charges -> not D3/D4; label already NON-CORE; no code.",
   "2026-11-17 news re-review: -5%/-6.8% on 13-16.11 is continued price reaction to the 12.11.2026 DOJ (SDNY) export-diversion probe already reviewed; no charges, no accounting probe, no 8-K/guidance change -> no new fact, no code. NON-CORE stays.",
-  "2026-11-29 weekly: nothing new — only product releases (AMD EPYC 9006 servers, PCIe Gen6 storage) and investor-event participation; no new development in the 12.11 DOJ export probe, no 8-K/guidance change; NON-CORE stays, no code."
+  "2026-11-29 weekly: nothing new — only product releases (AMD EPYC 9006 servers, PCIe Gen6 storage) and investor-event participation; no new development in the 12.11 DOJ export probe, no 8-K/guidance change; NON-CORE stays, no code.",
+  "2026-12-02 news re-review: trigger article = commentary on an SEC probe into Nvidia citing SMCI as an example; no new SMCI 8-K, guidance change or DOJ-probe development since 2026-11-29 -> no new fact, no code. NON-CORE stays."
  ]
 }
