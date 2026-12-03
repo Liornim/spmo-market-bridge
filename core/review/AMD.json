@@ -80,23 +80,34 @@
    "title": "Stock Market Midday, Nov. 20: AMD and Micron lead semiconductor sell-off (Yahoo/Motley Fool)",
    "date": "2026-11-20",
    "url": "https://finance.yahoo.com/markets/stocks/articles/stock-market-midday-nov-20-172002057.html"
+  },
+  {
+   "url": "https://qz.com/doj-subpoenas-nvidia-witness-china-chip-smuggling-probe-120226",
+   "date": "2026-12-02",
+   "note": "DOJ subpoena to NVIDIA as witness"
+  },
+  {
+   "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-amd-mu-smci-slide-075411911.html",
+   "date": "2026-12",
+   "note": "sector slide incl. AMD"
   }
  ],
  "previous_final": "CORE",
  "default_quality": "CORE",
  "override_code": [],
- "override_evidence": "אין קוד. ברירת מחדל מדורגת CORE-ELIGIBLE (ROIC near miss, sev 1). D2 (Q2+Q3/26 מול Q2+Q3/25): הכנסות 24.91B מול 16.93B (+47%), רווח תפעולי 4.82B מול 1.14B, מרווח 19.4% מול 6.7%. D3: FCF חיובי ב-4/4 (Q3 554M); מניות מדוללות 1,661M מול 1,641M (+1.2%); net cash. D1: שבבי לוגיקה fabless אינם ברשימה הסגורה (semicap/memory) — לא הופעל. D5: יקר, לא UNJUSTIFIABLE. | 2026-11-11: אין קוד חדש. תזוזת מחיר בלבד (+28% מאז 5.11) — אין 8-K/שינוי הנחיה/אירוע מהותי חדש מאז הסקירה אחרי דוח Q3/26 (3.11). D2/D3 כמו בסקירה 5.11 (הכנסות Q2+Q3/26 +47%, FCF חיובי 4/4). מחיר לבד לא משנה תווית. | 2026-11-22: אין קוד. טריגר: תזוזה -23% (מחיר). עובדה חדשה: דוח short של Hunterbrook (19.11.2026) טוען ש-IEIT Systems (Inspur, ברשימת Entity List מ-3/2025) משתמשת בקושחת AMD; Hunterbrook מודה שאינה יכולה להראות הפרת יצוא; משרד המסחר לא הגיב, אין חקירה/פעולה רשמית; AMD מכחישה. דוח short אינו אירוע רגולטורי -> לא D3/D4. כלל BIS remote-access (בתוקף 19.11) — אין קיצוץ הנחיה/נתון השפעה -> לא D4. D2 ללא שינוי (Q2+Q3/26 הכנסות 24.91B מול 16.93B, +47%; רווח תפעולי 4.82B מול 1.14B); D3 ללא שינוי (FCF חיובי 4/4, Q3 554M; net cash). D5 לא.",
- "review_date": "2026-11-29",
+ "override_evidence": "אין קוד. ברירת מחדל מדורגת CORE-ELIGIBLE (ROIC near miss, sev 1). D2 (Q2+Q3/26 מול Q2+Q3/25): הכנסות 24.91B מול 16.93B (+47%), רווח תפעולי 4.82B מול 1.14B, מרווח 19.4% מול 6.7%. D3: FCF חיובי ב-4/4 (Q3 554M); מניות מדוללות 1,661M מול 1,641M (+1.2%); net cash. D1: שבבי לוגיקה fabless אינם ברשימה הסגורה (semicap/memory) — לא הופעל. D5: יקר, לא UNJUSTIFIABLE. | 2026-11-11: אין קוד חדש. תזוזת מחיר בלבד (+28% מאז 5.11) — אין 8-K/שינוי הנחיה/אירוע מהותי חדש מאז הסקירה אחרי דוח Q3/26 (3.11). D2/D3 כמו בסקירה 5.11 (הכנסות Q2+Q3/26 +47%, FCF חיובי 4/4). מחיר לבד לא משנה תווית. | 2026-11-22: אין קוד. טריגר: תזוזה -23% (מחיר). עובדה חדשה: דוח short של Hunterbrook (19.11.2026) טוען ש-IEIT Systems (Inspur, ברשימת Entity List מ-3/2025) משתמשת בקושחת AMD; Hunterbrook מודה שאינה יכולה להראות הפרת יצוא; משרד המסחר לא הגיב, אין חקירה/פעולה רשמית; AMD מכחישה. דוח short אינו אירוע רגולטורי -> לא D3/D4. כלל BIS remote-access (בתוקף 19.11) — אין קיצוץ הנחיה/נתון השפעה -> לא D4. D2 ללא שינוי (Q2+Q3/26 הכנסות 24.91B מול 16.93B, +47%; רווח תפעולי 4.82B מול 1.14B); D3 ללא שינוי (FCF חיובי 4/4, Q3 554M; net cash). D5 לא. | 2026-12-03: DOJ subpoenaed NVIDIA (as witness) in China chip-smuggling probes (~02.12.2026) — targets NVDA, not AMD; AMD move is sector sympathy only. No AMD 8-K/guidance change/regulator action since 29.11; D2/D3 unchanged (Q2+Q3/26 rev +47%, FCF 4/4). No code, CORE stays.",
+ "review_date": "2026-12-03",
  "review_round": "v2",
  "protocol": "v2",
  "trigger": [
-  "תזוזה -23% מאז הסקירה"
+  "חדשות מהותיות רעות: NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips "
  ],
  "checks": [
   "2026-11-01 weekly: nothing new — Q3/26 report scheduled 3.11.2026 (after today); no 8-K/guidance change/material news found since 22.10 -> no code",
   "2026-11-05 דוח 2026-11-03: אין קוד. ברירת מחדל מדורגת CORE-ELIGIBLE (ROIC near miss, sev 1). D2 (Q2+Q3/26 מול Q2+Q3/25): הכנסות 24.91B מול 16.93B (+47%), רווח תפעולי 4.82B מול 1.14B, מרווח 19.4% מול 6.7%. D3: FCF חיובי ב-4/4 (Q3 554M); מניות מדוללות 1,661M מול 1,641M (+1.2%); net cash. D1: שבבי לוגיקה fabless אינם ברשימה הסגורה (semicap/memory) — לא הופעל. D5: יקר, לא UNJUSTIFIABLE.",
   "2026-11-11 תזוזה +28% מאז הסקירה: אין קוד חדש. תזוזת מחיר בלבד (+28% מאז 5.11) — אין 8-K/שינוי הנחיה/אירוע מהותי חדש מאז הסקירה אחרי דוח Q3/26 (3.11). D2/D3 כמו בסקירה 5.11 (הכנסות Q2+Q3/26 +47%, FCF חיובי 4/4). מחיר לבד לא משנה תווית.",
   "2026-11-22 move -23%: price only; Hunterbrook short report 19.11 (IEIT/Inspur firmware) — no government action, AMD denies -> not D3/D4; BIS remote-access IFR 19.11 no quantified impact; D2/D3 unchanged -> no code.",
-  "2026-11-29 weekly: nothing new — no 8-K/guidance change since 22.11; Hunterbrook IEIT firmware claims (19.11) still without any government action; no code."
+  "2026-11-29 weekly: nothing new — no 8-K/guidance change since 22.11; Hunterbrook IEIT firmware claims (19.11) still without any government action; no code.",
+  "2026-12-03 news re-review: DOJ subpoenaed NVIDIA (as witness) in China chip-smuggling probes (~02.12.2026) — targets NVDA, not AMD; AMD move is sector sympathy only. No AMD 8-K/guidance change/regulator action since 29.11; D2/D3 unchanged (Q2+Q3/26 rev +47%, FCF 4/4). No code, CORE stays."
  ]
 }
