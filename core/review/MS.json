@@ -14,7 +14,7 @@
  "red_flags": "none",
  "final_quality": "CORE",
  "override": false,
- "reason": "CORE נשמר: ירידת מחיר של 13% בלבד, ללא עובדה חדשה מאז 15.11.",
+ "reason": "CORE נשמר: תביעת עובדת בודדת אינה עובדה כמותית או אירוע מבני.",
  "sources": [
   {
    "title": "Morgan Stanley 2Q26 earnings release (8-K)",
@@ -40,18 +40,19 @@
  "previous_final": "CORE",
  "default_quality": "CORE",
  "override_code": [],
- "override_evidence": "אין קוד. הטריגר: תזוזת מחיר בלבד (-13% מאז 15.11); ירידת סקטור ללא חדשות חברה (TIKR 5.11.2026). חיפוש 22.11: אין 8-K מהותי/שינוי הנחיה. D2 (FIN, NI attrib./pretax): Q2+Q3/26 מול Q2+Q3/25 — צמיחה (Q2 pretax +59%, Q3 +7%) — לא חל. D3: מניות מדוללות 1,593M→1,569M. אין.",
- "review_date": "2026-11-29",
+ "override_evidence": "אין קוד. תביעת עבודה פרטנית של עובדת לשעבר (סביבת עבודה עוינת) — אינה רגולטור, אינה חשבונאית, אינה פוגעת בסגמנט ליבה: לא D3/D4. אין 8-K/שינוי הנחיה מאז 29.11. D2 (FIN): Q2+Q3/26 צמיחה ברווח — לא חל. D3: מניות מדוללות 1,593M→1,569M.",
+ "review_date": "2026-12-04",
  "review_round": "v2",
  "protocol": "v2",
  "trigger": [
-  "תזוזה -13% מאז הסקירה"
+  "חדשות מהותיות רעות: Ex-Morgan Stanley Advisors' Risk Officer Sues Over 'Hostile Workplace'"
  ],
  "checks": [
   "2026-11-01 weekly: nothing new (Q3/26 report 2026-10-14 already reviewed; no material 8-K found)",
   "2026-11-08 weekly: nothing new — no material 8-K/guidance change since 01.11; only price moves (do not count); no code.",
   "2026-11-15 weekly: nothing new — searched 8-K/regulatory news since 08.11: only conference appearances (BMO financials conf); no guidance change; no code",
   "2026-11-22 move trigger (-13%): sector selloff, no MS-specific 8-K/guidance; codes: none",
-  "2026-11-29 weekly: minor — Bloomberg 27.11.2026 multi-bank bond price-fixing settlement (> $400M shared among many banks; private civil, immaterial) and Raymond James recruiting a $320M advisor team (25.11) — not codes; no 8-K/guidance change; no code."
+  "2026-11-29 weekly: minor — Bloomberg 27.11.2026 multi-bank bond price-fixing settlement (> $400M shared among many banks; private civil, immaterial) and Raymond James recruiting a $320M advisor team (25.11) — not codes; no 8-K/guidance change; no code.",
+  "2026-12-04 news re-review: אין קוד. תביעת עבודה פרטנית של עובדת לשעבר (סביבת עבודה עוינת) — אינה רגולטור, אינה חשבונאית, אינה פוגעת בסגמנט ליבה: לא D3/D4. אין 8-K/שינוי הנחיה מאז 29.11. D2 (FIN): Q2+Q3/26 צמיחה ברווח — לא חל. D3: מניות מדוללות 1,593M→1,569M."
  ]
 }

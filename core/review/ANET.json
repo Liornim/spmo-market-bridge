@@ -14,7 +14,7 @@
  "red_flags": "none — אבל הצירוף ריכוז לקוחות + שיא capex + מכפיל ~50x הוא סיכון drawdown חמור (תואם Tier EXTREME).",
  "final_quality": "CORE",
  "override": false,
- "reason": "דוח Q3/26 (+58.5%, מרווח 44.9%) לא מפעיל שום קוד הורדה — נשאר CORE.",
+ "reason": "CORE נשמר: הטריגר הוא כתבת שוק כללית ללא עובדה חדשה על החברה.",
  "sources": [
   {
    "title": "Arista Q2 2026 Earnings Call Transcript (Quartr) – 2026 guide $12.6B",
@@ -70,6 +70,11 @@
    "url": "https://simplywall.st/stocks/us/tech/nyse-anet/arista-networks/news/arista-networks-anet-is-up-104-after-boosting-2026-outlook-a",
    "date": "2026-11",
    "note": "עלייה אחרי העלאת תחזית 2026 (כבר בסקירה 5.11)"
+  },
+  {
+   "title": "Arista Grew 58.5% Last Quarter (TIKR) — no new company event",
+   "date": "2026-11",
+   "url": "https://www.tikr.com/blog/arista-grew-58-5-last-quarter-does-nvidias-ceo-exit-make-it-a-buy-or-a-risk"
   }
  ],
  "previous_final": "CORE",
@@ -77,13 +82,14 @@
  "override_code": [],
  "override_evidence": {
   "D-checks": "אין קוד. D2 (Q2+Q3/26 מול Q2+Q3/25): הכנסות 6.69B מול 4.51B (+48%), רווח תפעולי 3.02B מול 1.96B (+54%), מרווח 45.1% מול 43.5%. D3: FCF חיובי, מזומן נטו 14.4B, מניות 1,278M מול 1,277M. D1: ציוד רשת אינו ברשימה הסגורה — לא הופעל. D5: יקר, לא UNJUSTIFIABLE.",
-  "2026-11-11": "אין קוד חדש. תזוזת מחיר בלבד (+16% מאז 5.11) אחרי דוח Q3/26 והעלאת תחזית 2026 שכבר נבדקו ב-5.11; אין 8-K/אירוע מהותי חדש. D2/D3 כמו בסקירה 5.11."
+  "2026-11-11": "אין קוד חדש. תזוזת מחיר בלבד (+16% מאז 5.11) אחרי דוח Q3/26 והעלאת תחזית 2026 שכבר נבדקו ב-5.11; אין 8-K/אירוע מהותי חדש. D2/D3 כמו בסקירה 5.11.",
+  "2026-12-04": "אין קוד. הטריגר: כתבת דעה על ירידת שוק (לא אירוע חברה). חיפוש 4.12: אין 8-K חדש מאז דוח Q3 (3.11), אין שינוי הנחיה. D2: Q2+Q3/26 הכנסות 6.69B מול 4.51B (+48%), רווח תפעולי +54%. D3: מזומן נטו 14.4B, מניות יציבות. מחיר אינו קוד."
  },
- "review_date": "2026-11-29",
+ "review_date": "2026-12-04",
  "review_round": "v2",
  "protocol": "v2",
  "trigger": [
-  "תזוזה +16% מאז הסקירה"
+  "חדשות מהותיות רעות: Market Sell-Off: 1 Reason to Buy Arista Networks Stock"
  ],
  "checks": [
   "2026-10-23 v2 re-review (move trigger): D1/D2/D3/D4/D5 checked; codes: none",
@@ -91,6 +97,7 @@
   "2026-11-05 דוח 2026-11-03: אין קוד. D2 (Q2+Q3/26 מול Q2+Q3/25): הכנסות 6.69B מול 4.51B (+48%), רווח תפעולי 3.02B מול 1.96B (+54%), מרווח 45.1% מול 43.5%. D3: FCF חיובי, מזומן נטו 14.4B, מניות 1,278M מול 1,277M. D1: ציוד רשת אינו ברשימה הסגורה — לא הופעל. D5: יקר, לא UNJUSTIFIABLE.",
   "2026-11-11 תזוזה +16% מאז הסקירה: אין קוד חדש. תזוזת מחיר בלבד (+16% מאז 5.11) אחרי דוח Q3/26 והעלאת תחזית 2026 שכבר נבדקו ב-5.11; אין 8-K/אירוע מהותי חדש. D2/D3 כמו בסקירה 5.11.",
   "2026-11-22 weekly: nothing new — no new 8-K since 03.11 Q3 8-K (already reviewed); only product PR 17.11 (Etherlink distributed inferencing, arista.com); no guidance change; no code",
-  "2026-11-29 weekly: nothing new — no 8-K since Q3 8-K 03.11 (already reviewed); no guidance change; no code"
+  "2026-11-29 weekly: nothing new — no 8-K since Q3 8-K 03.11 (already reviewed); no guidance change; no code",
+  "2026-12-04 news re-review: אין קוד. הטריגר: כתבת דעה על ירידת שוק (לא אירוע חברה). חיפוש 4.12: אין 8-K חדש מאז דוח Q3 (3.11), אין שינוי הנחיה. D2: Q2+Q3/26 הכנסות 6.69B מול 4.51B (+48%), רווח תפעולי +54%. D3: מזומן נטו 14.4B, מניות יציבות. מחיר אינו קוד."
  ]
 }

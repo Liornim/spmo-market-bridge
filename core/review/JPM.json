@@ -14,7 +14,7 @@
  "red_flags": "none",
  "final_quality": "CORE",
  "override": false,
- "reason": "מינוי CFO חדש (8-K 17.11.2026) הוא ירושה מתוכננת ללא מחלוקת, בעיה חשבונאית או שינוי הנחיה — לא D3/D4, ו-CORE נשאר.",
+ "reason": "CORE נשמר: הפסד אפשרי על חוב Qualtrics (~0.5B לכל קבוצת הבנקים) זניח ואינו קוד.",
  "sources": [
   {
    "title": "JPMorgan Chase Q3 2026 Earnings Call Transcript – Quartr",
@@ -95,16 +95,31 @@
    "title": "JPMorgan Chase 8-K Item 5.02 + press release: Bregje de Best to succeed Jeremy Barnum as CFO",
    "date": "2026-11-17",
    "url": "https://www.sec.gov/Archives/edgar/data/0000019617/000001961726000407/jpmcpressrelease11172026.htm"
+  },
+  {
+   "title": "JPMorgan Halts Qualtrics $5.3 Billion Debt on Software Pain (Bloomberg)",
+   "date": "2026-03-17",
+   "url": "https://www.bloomberg.com/news/articles/2026-03-17/jpmorgan-halts-qualtrics-5-3-billion-debt-deal-on-software-pain"
+  },
+  {
+   "title": "JPMorgan May Sell $2 Billion of Qualtrics Debt at About 85 Cents (24/7 Wall St.)",
+   "date": "2026-11-10",
+   "url": "https://247wallst.com/investing/2026/11/10/jpmorgan-may-sell-2-billion-of-qualtrics-debt-at-about-85-cents-on-the-dollar/"
+  },
+  {
+   "title": "JPMorgan-Led Group Eyes $500 Million Loss on Qualtrics Debt (Bloomberg Law)",
+   "date": "2026-11",
+   "url": "https://news.bloomberglaw.com/private-equity/jpmorgan-led-group-eyes-500-million-loss-on-qualtrics-debt"
   }
  ],
  "previous_final": "CORE",
  "override_code": [],
- "override_evidence": "אין קוד. 8-K (Item 5.02) מ-17.11.2026: Bregje de Best תחליף את Jeremy Barnum כ-CFO אחרי דוח Q1 2027; Barnum ביקש לסיים אחרי 6 שנים ויישאר Vice Chairman עד תחילת 2028. ב-8-K אין Item 4.02, אין מחלוקת, הצגה מחדש או שינוי הנחיה — לא D3. חילופי מנהלים אינם D4. ירידת 2.44% ביום ההודעה — מחיר אינו קוד. D2 (FIN, רווח נקי מיוחס) ללא שינוי: Q2+Q3 2026 36.46B מול 29.38B (+24%); אין רבעון חדש. חקירת Epstein בסנאט עדיין מתוכננת בלבד (נבדקה 6.11).",
- "review_date": "2026-11-29",
+ "override_evidence": "אין קוד. Qualtrics: חוב מימון רכישה תקוע מ-3.2026 (Bloomberg 17.3.2026); קבוצת בנקים בהובלת JPM שוקלת מכירה של ~2B ב-~85 סנט (247WallSt 10.11.2026), הפסד משוער לכל הקבוצה ~0.5B (Bloomberg Law) — זניח מול רווח נקי רבעוני 15.3B (Q3/26). לא D3 (אין בעיה חשבונאית), לא D4. D2 (FIN, רווח נקי מיוחס): Q2+Q3/26 36.46B מול 29.38B (+24%), אין רבעון חדש.",
+ "review_date": "2026-12-04",
  "review_round": "v2",
  "protocol": "v2",
  "trigger": [
-  "חדשות מהותיות רעות: JPMorgan Stocks Fall 2.44% on Day It Names Bregje de Best Next CFO"
+  "חדשות מהותיות רעות: Market Chatter: JPMorgan Chase Halts Bond Sale for Qualtrics"
  ],
  "checks": [
   "2026-10-25 weekly: no new report since review 13.10 (Q3 2026, reported 13.10, already in the review). Since 13.10: only routine items (Barclays PT raise, dividend declaration, 13D/G-type holdings filings, price moves) — none is a code event. D2 (FIN, net income attributable): Q2+Q3 2026 = 21.16B (EDGAR 10-Q) + 15.3B (Q3 release 13.10) = 36.46B vs Q2+Q3 2025 14.99B+14.39B = 29.38B (+24%); Q3 alone +6% YoY (15.3B vs 14.39B; ex 0.5B after-tax securities losses 15.8B). No D2. D3: no hard red flag — CET1 13.9%, ROTCE 20% (21% ex securities loss) Q3 2026; diluted shares falling (buybacks); no restatement/regulator accounting probe found. Valuation label unchanged (P/E TTM 13.7, FCF yield None, close 331.57 (current_state)). No code triggered.",
@@ -112,6 +127,7 @@
   "2026-11-06 re-review (news: planned Senate Epstein probe): tested against D3 and D4, neither met; CORE stands. Q3 10-Q (filed 3.11) text not read: sec.gov blocked here.",
   "2026-11-15 weekly: nothing new — no new 8-K/guidance change since 06.11; Senate Finance Epstein probe still only reported as planned (CNBC/US News 05.11), no formal regulator action on accounting -> not D3/D4. No new quarter; no code.",
   "2026-11-19 news re-review: CFO succession (de Best after Q1 2027; Barnum Vice Chairman) — planned, no disagreement/accounting/guidance item -> no code; CORE stays",
-  "2026-11-29 weekly: nothing new — searched 8-Ks/regulatory/litigation since 19.11: no new 8-K (last 17.11 CFO succession), no new regulator action or fine; Epstein inquiry still congressional (no accounting probe); 10% card-rate cap still only a proposal (KUTV 10.11.2026), not enacted -> not D3/D4; CPF Singapore bid (Bloomberg 27.11) is business news; no code."
+  "2026-11-29 weekly: nothing new — searched 8-Ks/regulatory/litigation since 19.11: no new 8-K (last 17.11 CFO succession), no new regulator action or fine; Epstein inquiry still congressional (no accounting probe); 10% card-rate cap still only a proposal (KUTV 10.11.2026), not enacted -> not D3/D4; CPF Singapore bid (Bloomberg 27.11) is business news; no code.",
+  "2026-12-04 news re-review: אין קוד. Qualtrics: חוב מימון רכישה תקוע מ-3.2026 (Bloomberg 17.3.2026); קבוצת בנקים בהובלת JPM שוקלת מכירה של ~2B ב-~85 סנט (247WallSt 10.11.2026), הפסד משוער לכל הקבוצה ~0.5B (Bloomberg Law) — זניח מול רווח נקי רבעוני 15.3B (Q3/26). לא D3 (אין בעיה חשבונאית), לא D4. D2 (FIN, רווח נקי מיוחס): Q2+Q3/26 36.46B מול 29.38B (+24%), אין רבעון חדש."
  ]
 }
