@@ -1,4 +1,22 @@
-qa_count_check crashed: Error: GET HTTP 402 on archive_symbols?select=id,symbol,bars,first_unix,last_unix&order=symbol.asc: {"message":"Service for this project is restricted due to the following violations: exceed_egress_quota. The project owner must upgrade their plan or remove spend caps to restore service."}
-    at Object.getAll (file:///home/runner/work/spmo-market-bridge/spmo-market-bridge/tools/qa_count_check.mjs:182:26)
-    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
-    at async main (file:///home/runner/work/spmo-market-bridge/spmo-market-bridge/tools/qa_count_check.mjs:221:20)
+QA count check — 131 symbols × 5 sessions (2026-11-26 → 2026-12-03), method: exact server-side COUNT per symbol-day
+Requests: 1311 (retries 0), 48.8s. CSV: /home/runner/work/spmo-market-bridge/spmo-market-bridge/.github/audit/qa_count.csv
+
+Symbol-days checked: 655
+  OK    655
+  SHORT 0
+  OVER  0
+  EMPTY 0
+  Bars: session 231870 / expected 231870 (100.00%); outside-session 0
+
+Per date:
+date         OK/total   session bars / expected     outside-session
+2026-11-27   131/131     27510 / 27510   100.00%   0
+2026-11-30   131/131     51090 / 51090   100.00%   0
+2026-12-01   131/131     51090 / 51090   100.00%   0
+2026-12-02   131/131     51090 / 51090   100.00%   0
+2026-12-03   131/131     51090 / 51090   100.00%   0
+
+Non-OK symbol-days: 0
+symbol   date         status  session  day  expected  note
+
+Symbols whose first data day is after 2026-11-27: 0

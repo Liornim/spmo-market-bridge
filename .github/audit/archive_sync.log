@@ -1,10 +1,143 @@
-file:///home/runner/work/spmo-market-bridge/spmo-market-bridge/tools/archive_sync.mjs:50
-    if (a >= 4) throw new Error(`${opts.method || 'GET'} ${path.slice(0, 90)} -> HTTP ${r.status} ${(await r.text()).slice(0, 200)}`);
-                      ^
+archive sync (Alpaca SIP): 131 symbols, 5 trading days 2026-11-26..2026-12-03 (to 2026-12-04T01:34:09.000Z)
+[1/131] AAPL: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[2/131] ABBV: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[3/131] ABNB: 5 days, alpaca 1766 + flat 4, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[4/131] ABT: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[5/131] ADBE: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[6/131] ADI: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[7/131] ADP: 5 days, alpaca 1769 + flat 1, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[8/131] ALAB: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[9/131] AMD: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[10/131] AMGN: 5 days, alpaca 1767 + flat 3, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[11/131] AMT: 5 days, alpaca 1705 + flat 65, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[12/131] AMZN: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[13/131] ANET: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[14/131] APH: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[15/131] APP: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[16/131] ARM: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[17/131] ASML: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[18/131] AVGO: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[19/131] AXP: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[20/131] BAC: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[21/131] BITX: 5 days, alpaca 1761 + flat 9, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[22/131] BKNG: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[23/131] BLK: 5 days, alpaca 1765 + flat 5, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[24/131] BMY: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[25/131] BRK-B: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[26/131] BSX: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[27/131] BX: 5 days, alpaca 1768 + flat 2, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[28/131] C: 5 days, alpaca 1769 + flat 1, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[29/131] CAT: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[30/131] CB: 5 days, alpaca 1758 + flat 12, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[31/131] CME: 5 days, alpaca 1767 + flat 3, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[32/131] COIN: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[33/131] COP: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[34/131] COST: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[35/131] CRDO: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[36/131] CRM: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[37/131] CRWD: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[38/131] CSCO: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[39/131] CVX: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[40/131] DDOG: 5 days, alpaca 1768 + flat 2, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[41/131] DE: 5 days, alpaca 1747 + flat 23, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[42/131] DELL: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[43/131] DIS: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[44/131] DUK: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[45/131] ELV: 5 days, alpaca 1760 + flat 10, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[46/131] ETN: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[47/131] FISV: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[48/131] GE: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[49/131] GILD: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[50/131] GOOGL: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[51/131] GS: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[52/131] HD: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[53/131] HON: 5 days, alpaca 1750 + flat 20, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[54/131] HOOD: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[55/131] IBM: 5 days, alpaca 1769 + flat 1, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[56/131] ICE: 5 days, alpaca 1754 + flat 16, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[57/131] INTC: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[58/131] INTU: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[59/131] ISRG: 5 days, alpaca 1768 + flat 2, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[60/131] JNJ: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[61/131] JPM: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[62/131] KKR: 5 days, alpaca 1759 + flat 11, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[63/131] KLAC: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[64/131] KO: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[65/131] LIN: 5 days, alpaca 1767 + flat 3, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[66/131] LLY: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[67/131] LMT: 5 days, alpaca 1738 + flat 32, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[68/131] LOW: 5 days, alpaca 1753 + flat 17, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[69/131] LRCX: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[70/131] MA: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[71/131] MCD: 5 days, alpaca 1767 + flat 3, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[72/131] MDLZ: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[73/131] MDT: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[74/131] META: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[75/131] MRK: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[76/131] MRSH: 5 days, alpaca 1740 + flat 30, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[77/131] MRVL: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[78/131] MS: 5 days, alpaca 1769 + flat 1, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[79/131] MSFT: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[80/131] MSTR: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[81/131] MU: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[82/131] NEE: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[83/131] NFLX: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[84/131] NOW: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[85/131] NVDA: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[86/131] ORCL: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[87/131] PANW: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[88/131] PEP: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[89/131] PG: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[90/131] PGR: 5 days, alpaca 1758 + flat 12, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[91/131] PLD: 5 days, alpaca 1751 + flat 19, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[92/131] PLTR: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[93/131] PM: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[94/131] QCOM: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[95/131] QQQ: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[96/131] RBLX: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[97/131] RTX: 5 days, alpaca 1764 + flat 6, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[98/131] SBUX: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[99/131] SCHW: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[100/131] SHOP: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[101/131] SMCI: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[102/131] SMH: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[103/131] SNOW: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[104/131] SO: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[105/131] SOFI: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[106/131] SPGI: 5 days, alpaca 1766 + flat 4, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[107/131] SPMO: 5 days, alpaca 1766 + flat 4, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[108/131] SPY: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[109/131] SYK: 5 days, alpaca 1765 + flat 5, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[110/131] T: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[111/131] TJX: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[112/131] TMUS: 5 days, alpaca 1769 + flat 1, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[113/131] TQQQ: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[114/131] TSLA: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[115/131] TSM: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[116/131] TXN: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[117/131] UBER: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[118/131] UNH: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[119/131] UNP: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[120/131] V: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[121/131] VOO: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[122/131] VRTX: 5 days, alpaca 1761 + flat 9, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[123/131] VZ: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[124/131] WFC: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[125/131] WM: 5 days, alpaca 1727 + flat 43, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[126/131] WMT: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[127/131] XLC: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[128/131] XLF: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[129/131] XLK: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[130/131] XLY: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
+[131/131] XOM: 5 days, alpaca 1770 + flat 0, inserted 1770, price-corrected 0, volume-corrected 0, deleted 0
 
-Error: GET archive_symbols?select=id,symbol&order=symbol.asc&limit=10000 -> HTTP 402 {"message":"Service for this project is restricted due to the following violations: exceed_egress_quota. The project owner must upgrade their plan or remove spend caps to restore service."}
-    at rq (file:///home/runner/work/spmo-market-bridge/spmo-market-bridge/tools/archive_sync.mjs:50:23)
-    at process.processTicksAndRejections (node:internal/process/task_queues:95:5)
-    at async file:///home/runner/work/spmo-market-bridge/spmo-market-bridge/tools/archive_sync.mjs:73:19
-
-Node.js v20.20.2
+## archive sync
+source: Alpaca SIP (all US exchanges), 2026-11-26..2026-12-03
+minutes from Alpaca: 231491 (+ 379 no-trade minutes carried flat)
+minutes inserted: 231870
+minutes with prices corrected to Alpaca: 0
+minutes with volume corrected to Alpaca: 0
+rows deleted (not a session minute): 0
+not on Alpaca (archive untouched): none
+symbols failed: 0
+SYNC_VERDICT: PASS

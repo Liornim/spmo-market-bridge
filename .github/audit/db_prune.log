@@ -1,0 +1,8 @@
+db prune: keep 35 days → delete days before 2026-10-29 that match their history file
+
+## database prune
+cutoff: days before 2026-10-29 (keep 35 days)
+symbol-days deleted (identical to their history file): 3406 (1824540 rows)
+kept because the month has no file yet: 0
+kept because the file differs: 0
+PRUNE_VERDICT: PASS
