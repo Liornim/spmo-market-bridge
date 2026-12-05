@@ -1,15 +1,15 @@
-# Nightly 2026-12-04: FAIL
+# Nightly 2026-12-05: FAIL
 
-- archive sync with Alpaca: PASS — source: Alpaca SIP (all US exchanges), 2026-11-26..2026-12-03; minutes from Alpaca: 231491 (+ 379 no-trade minutes carried flat); minutes inserted: 231870; minutes with prices corrected to Alpaca: 0; minutes with volume corrected to Alpaca: 0; rows deleted (not a session minute): 0; not on Alpaca (archive untouched): none; symbols failed: 0
-- archive audit: 786 symbol-sessions, 524 complete, 131 before the symbol's first data day (not gaps), 0 known-unfillable (in the old baseline), 131 NEW problems
-- independent count check: 655 symbol-sessions, 655 OK, 0 before the symbol's first data day, 0 known-unfillable, 0 NEW problems
-- audit vs count-check agreement: 524/655
-- accuracy vs Alpaca: 393 sampled symbol-days, 138098 minutes compared — missing 3382, extra 0, price mismatches 0, volume mismatches 0, no source 0
-- main table: FAIL — sessions 2026-11-24, 2026-11-25, 2026-11-27, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03
-- main table <- archive: PASS — minutes inserted: 231870; minutes corrected to the archive: 0; symbols failed: 0
-- history files (R2): PASS — range: 2021-12..2026-11; files written: 131 (regular minutes 998220, pre/after minutes 442708, 18.1 MB); already there (skipped): 7662; symbol-months without trades (not listed yet): 67; files in the bucket: 8047, 966.6 MB; failed: 0
-- database prune: PASS — cutoff: days before 2026-10-29 (keep 35 days); symbol-days deleted (identical to their history file): 3406 (1824540 rows); kept because the month has no file yet: 0; kept because the file differs: 0
-- pre/after-market: PASS — inserted 99560, prices corrected 0, rows in archive_ext_bars 978299
+- archive sync with Alpaca: PASS — source: Alpaca SIP (all US exchanges), 2026-11-27..2026-12-04; minutes from Alpaca: 282446 (+ 514 no-trade minutes carried flat); minutes inserted: 51090; minutes with prices corrected to Alpaca: 3; minutes with volume corrected to Alpaca: 168; rows deleted (not a session minute): 0; not on Alpaca (archive untouched): none; symbols failed: 0
+- archive audit: 786 symbol-sessions, 655 complete, 0 before the symbol's first data day (not gaps), 0 known-unfillable (in the old baseline), 131 NEW problems
+- independent count check: 786 symbol-sessions, 786 OK, 0 before the symbol's first data day, 0 known-unfillable, 0 NEW problems
+- audit vs count-check agreement: 655/786
+- accuracy vs Alpaca: 393 sampled symbol-days, 152983 minutes compared — missing 0, extra 0, price mismatches 0, volume mismatches 0, no source 0
+- main table: FAIL — sessions 2026-11-25, 2026-11-27, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04
+- main table <- archive: PASS — minutes inserted: 51090; minutes corrected to the archive: 171; symbols failed: 0
+- history files (R2): PASS — range: 2021-12..2026-11; files written: 0 (regular minutes 0, pre/after minutes 0, 0.0 MB); already there (skipped): 7793; symbol-months without trades (not listed yet): 67; files in the bucket: 8047, 966.6 MB; failed: 0
+- database prune: PASS — cutoff: days before 2026-10-30 (keep 35 days); symbol-days deleted (identical to their history file): 131 (75880 rows); kept because the month has no file yet: 0; kept because the file differs: 0
+- pre/after-market: PASS — inserted 22968, prices corrected 3, rows in archive_ext_bars 505067
 - database size: 486 MB of 500 MB (free plan)
 
 ## Failures
@@ -113,56 +113,6 @@
 - audit: SBUX 2026-11-27 SHORT bars=210 missing=180
 - audit: SCHW 2026-11-27 SHORT bars=210 missing=180
 - audit: SHOP 2026-11-27 SHORT bars=210 missing=180
-- accuracy: ABNB 2026-11-27 missing=14 price_mismatch=0
-- accuracy: ADP 2026-11-27 missing=5 price_mismatch=0
-- accuracy: AMGN 2026-11-27 missing=4 price_mismatch=0
-- accuracy: AMT 2026-11-27 missing=2 price_mismatch=0
-- accuracy: ANET 2026-11-27 missing=30 price_mismatch=0
-- accuracy: APH 2026-11-27 missing=7 price_mismatch=0
-- accuracy: APP 2026-11-27 missing=43 price_mismatch=0
-- accuracy: ARM 2026-11-27 missing=69 price_mismatch=0
-- accuracy: ASML 2026-11-27 missing=69 price_mismatch=0
-- accuracy: AXP 2026-11-27 missing=7 price_mismatch=0
-- accuracy: BAC 2026-11-27 missing=39 price_mismatch=0
-- accuracy: BMY 2026-11-27 missing=15 price_mismatch=0
-- accuracy: BRK-B 2026-11-27 missing=33 price_mismatch=0
-- accuracy: BSX 2026-11-27 missing=9 price_mismatch=0
-- accuracy: BX 2026-11-27 missing=3 price_mismatch=0
-- accuracy: C 2026-11-27 missing=19 price_mismatch=0
-- accuracy: CAT 2026-11-27 missing=36 price_mismatch=0
-- accuracy: CB 2026-11-27 missing=5 price_mismatch=0
-- accuracy: CME 2026-11-27 missing=2 price_mismatch=0
-- accuracy: CRDO 2026-11-27 missing=96 price_mismatch=0
-- accuracy: CRWD 2026-11-27 missing=60 price_mismatch=0
-- accuracy: DE 2026-11-27 missing=5 price_mismatch=0
-- accuracy: DELL 2026-11-27 missing=136 price_mismatch=0
-- accuracy: DUK 2026-11-27 missing=3 price_mismatch=0
-- accuracy: ELV 2026-11-27 missing=2 price_mismatch=0
-- accuracy: ETN 2026-11-27 missing=5 price_mismatch=0
-- accuracy: FISV 2026-11-27 missing=7 price_mismatch=0
-- accuracy: GILD 2026-11-27 missing=3 price_mismatch=0
-- accuracy: GS 2026-11-27 missing=19 price_mismatch=0
-- accuracy: HON 2026-11-27 missing=4 price_mismatch=0
-- accuracy: IBM 2026-11-27 missing=14 price_mismatch=0
-- accuracy: ICE 2026-11-27 missing=2 price_mismatch=0
-- accuracy: INTU 2026-11-27 missing=22 price_mismatch=0
-- accuracy: JNJ 2026-11-27 missing=17 price_mismatch=0
-- accuracy: JPM 2026-11-27 missing=30 price_mismatch=0
-- accuracy: KLAC 2026-11-27 missing=20 price_mismatch=0
-- accuracy: KO 2026-11-27 missing=34 price_mismatch=0
-- accuracy: LIN 2026-11-27 missing=3 price_mismatch=0
-- accuracy: LLY 2026-11-27 missing=54 price_mismatch=0
-- accuracy: LMT 2026-11-27 missing=3 price_mismatch=0
-- accuracy: LRCX 2026-11-27 missing=61 price_mismatch=0
-- accuracy: MA 2026-11-27 missing=6 price_mismatch=0
-- accuracy: MCD 2026-11-27 missing=13 price_mismatch=0
-- accuracy: MDT 2026-11-27 missing=10 price_mismatch=0
-- accuracy: MRK 2026-11-27 missing=6 price_mismatch=0
-- accuracy: MRSH 2026-11-27 missing=1 price_mismatch=0
-- accuracy: MRVL 2026-11-27 missing=147 price_mismatch=0
-- accuracy: MS 2026-11-27 missing=8 price_mismatch=0
-- accuracy: MSFT 2026-11-27 missing=118 price_mismatch=0
-- accuracy: MSTR 2026-11-27 missing=133 price_mismatch=0
 - main table check: FAIL (see bars_trim.log)
 - database size 486 MB — over the 400 MB alarm; at 500 MB Supabase turns read-only
 
