@@ -3,18 +3,18 @@
  "excel_status": "NON-CORE",
  "excel_fails": "רווחיות;תשואה על ההון;מאזן;דילול",
  "business_quality": "פלטפורמת Data Cloud מובילה עם NRR 126% ובסיס enterprise חזק; תחרות ישירה וחזקה מ-Databricks ומהיפרסקיילרים.",
- "growth": "עובדה: הכנסות 1.2→4.7 מיליארד FY22–FY26. Q2 FY27 product revenue +37%, NRR 126%. הנחיה FY27: product revenue 6.07 מיליארד (+36%). RPO צמח רק 30%.",
- "profitability": "הפסד GAAP בכל השנים (FY26 -1.33 מיליארד; Q2 FY27 הפסד תפעולי 263 מיליון). Non-GAAP op margin מונחה 14.5%. רווחיות GAAP מתוכננת רק ב-Q4 FY28 (יעד הנהלה).",
- "fcf": "FCF FY26 1.12 מיליארד (~24%) אבל SBC 1.60 מיליארד — FCF מנוכה SBC שלילי. SBC ירד ל-29% מההכנסות ב-Q2 FY27 (מ-38%).",
+ "growth": "עובדה: הכנסות 1.2→4.7 מיליארד FY22–FY26. Q2 FY27 product revenue +37%, NRR 126%. הנחיה FY27: product revenue 6.07 מיליארד (+36%). RPO צמח רק 30%. | [Q3 FY27, 8-K 02.12.2026] הכנסות 1,735.4M מול 1,212.9M (+43%), product revenue 1,681.7M (+45%), NRR 129%, RPO 9.57B (+21%). הנחיה FY27 הועלתה: product revenue 6,232M (+39%, מ-6,070M); Q4: 1,719–1,724M (+40–41%).",
+ "profitability": "הפסד GAAP בכל השנים (FY26 -1.33 מיליארד; Q2 FY27 הפסד תפעולי 263 מיליון). Non-GAAP op margin מונחה 14.5%. רווחיות GAAP מתוכננת רק ב-Q4 FY28 (יעד הנהלה). | [Q3 FY27] הפסד תפעולי GAAP -224.5M (-12.9%) מול -329.5M (-27.2%); non-GAAP op margin 16.6%; הנחיית non-GAAP op margin FY27 הועלתה ל-15.0%.",
+ "fcf": "FCF FY26 1.12 מיליארד (~24%) אבל SBC 1.60 מיליארד — FCF מנוכה SBC שלילי. SBC ירד ל-29% מההכנסות ב-Q2 FY27 (מ-38%). | [Q3 FY27] OCF 170.1M, FCF 165.8M (9.6%), adj FCF 181.8M; SBC 439.2M ברבעון (25% מההכנסות) — FCF מנוכה SBC עדיין שלילי. הנחיית adj FCF margin FY27: 23%.",
  "balance_sheet": "מזומן 4.0 מיליארד מול חוב (בעיקר המירות) 2.7 מיליארד — מזומן נטו. כשל המאזן נובע מהון עצמי שנשחק ע\"י קניות, לא מסיכון אשראי.",
- "capital_allocation": "קניות עצמיות 3.4 מיליארד ב-FY24–FY26, ובכל זאת מניות מדוללות עלו 300M→337M — הקניות רק מנטרלות חלק מה-SBC.",
+ "capital_allocation": "קניות עצמיות 3.4 מיליארד ב-FY24–FY26, ובכל זאת מניות מדוללות עלו 300M→337M — הקניות רק מנטרלות חלק מה-SBC. | [Q3 FY27] מניות משוקללות 353.5M מול 339.6M (+4.1% YoY) — הדילול נמשך.",
  "cyclicality": "partly — מודל צריכה (consumption) רגיש לתקציבי IT, אך הצמיחה הנוכחית מונעת ע\"י עומסי AI ולא נראית שיא מחזורי; מרווח גולמי נלחץ מ-AI.",
  "structural_risks": "תחרות Databricks/hyperscalers, לחץ מרווח גולמי מעומסי AI, ריכוזיות (~6% מהלקוחות ~68% מה-product revenue), SBC כבד.",
- "valuation": "EXPENSIVE — מחיר 325.43$, אין P/E (הפסד), FCF yield 1.05%, שווי 113.7B (current_state 24.10).",
+ "valuation": "EXPENSIVE — current_state (לפני הדוח): מחיר 254.79$, אין P/E (הפסד GAAP), FCF yield 1.34%, שווי 89.0B; לא UNJUSTIFIABLE מול צמיחה +43%. לא משפיע (NON-CORE).",
  "red_flags": "דילול מתמשך (מניות עולות כל שנה למרות קניות); הפסדי GAAP כרוניים; FCF בפועל ממומן ב-SBC",
  "final_quality": "NON-CORE",
  "override": false,
- "reason": "ברירת המחדל NON-CORE נשארת: הפסדי GAAP ודילול כרוני ללא U-קוד; אין עובדה חדשה מאז 13.10.",
+ "reason": "דוח Q3 FY27 (02.12) חזק — הכנסות +43%, הפסד תפעולי הצטמצם, הנחיה הועלתה — אך אין U-קוד לכשלי הרווחיות/הדילול ואין D-קוד; NON-CORE נשאר.",
  "sources": [
   {
    "title": "Snowflake Q2 FY2027 results (Pulse 2.0 summary of release)",
@@ -30,24 +30,39 @@
    "title": "SEC EDGAR companyfacts SNOW (core/sec/SNOW.json, fetched 2026-10-24) — quarterly series used for D1/D2/D3",
    "date": "2026-10-24",
    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001640147.json"
+  },
+  {
+   "title": "Snowflake Q3 FY2027 results (8-K ex99.1)",
+   "date": "2026-12-02",
+   "url": "https://www.sec.gov/Archives/edgar/data/0001640147/000164014726000046/fy2027q3earnings.htm"
+  },
+  {
+   "title": "SEC EDGAR companyfacts SNOW (core/sec/SNOW.json, 10-Q filed 2026-12-04)",
+   "date": "2026-12-04",
+   "url": "core/sec/SNOW.json"
   }
  ],
  "previous_final": "NON-CORE",
  "default_v2": "NON-CORE",
  "override_code": [],
  "override_evidence": {
-  "D-checks": "אין קוד; ברירת המחדל NON-CORE (חומרה 10: רווחיות 3, תשואה 3, מאזן 1, דילול 3) — אין U-קוד (U1 לא מאפשר החלפת מדד ל-SaaS). D2 (EDGAR, Q1+Q2 FY27 מול Q1+Q2 FY26): הכנסות 2,938M מול 2,187M (+34.3%), הפסד תפעולי -589M מול -788M — לא חל. D3: FCF חיובי 4/4 (114/765/233/84M); דילול כבר בכשל. אין 8-K/הנחיה חדשים מאז 13.10 (הדוח הבא 2.12.2026)."
+  "D-checks": "אין קוד; ברירת המחדל NON-CORE (חומרה 10: רווחיות 3, תשואה 3, מאזן 1, דילול 3) — אין U-קוד (U1 לא מאפשר החלפת מדד ל-SaaS). D2 (EDGAR, Q1+Q2 FY27 מול Q1+Q2 FY26): הכנסות 2,938M מול 2,187M (+34.3%), הפסד תפעולי -589M מול -788M — לא חל. D3: FCF חיובי 4/4 (114/765/233/84M); דילול כבר בכשל. אין 8-K/הנחיה חדשים מאז 13.10 (הדוח הבא 2.12.2026).",
+  "2026-12-06 report Q3 FY27": "אין קוד. ברירת מחדל NON-CORE (חומרה 10) ללא U-קוד. D2 (EDGAR 10-Q 04.12.2026, Q2+Q3 FY27 מול Q2+Q3 FY26): הכנסות 3,282.2M מול 2,357.9M (+39.2%); הפסד תפעולי -487.5M מול -669.7M (השתפר); מרווח -14.9% מול -28.4% (+13.5 נק') — לא חל. D3: FCF חיובי 4/4 (765/233/84/166M); מניות +4.1% YoY (<5%, וממילא כשל דילול בסקרין); אין קוד."
  },
- "review_date": "2026-11-29",
+ "review_date": "2026-12-06",
  "review_round": "v2",
  "protocol": "v2",
- "trigger": "בדיקה שבועית",
+ "trigger": [
+  "בדיקה שבועית",
+  "דוח 2026-12-02 (Q3 FY27)"
+ ],
  "checks": [
   "2026-10-25 weekly + initial-v2: no new report/8-K/guidance since 2026-10-13; D2/D3 checked — no code",
   "2026-11-01 weekly: nothing new — Q3 FY27 report not yet out; no 8-K/guidance change since 2026-10-25; no code",
   "2026-11-08 weekly: nothing new — no report/8-K/guidance change since 2026-11-01; Q3 FY27 report scheduled 2026-12-02 (snowflake.com IR); $3.75B convert of 28.09 predates prior reviews; no code",
   "2026-11-15 weekly: nothing new — searched 8-K/news since 08.11: only product releases and conference schedule; Q3 FY27 report 02.12.2026; no code",
   "2026-11-22 weekly: nothing new — only product releases (CoCo/CoWork, autonomous data engineering) and conference schedule; Q3 FY27 report 02.12.2026; no code",
-  "2026-11-29 weekly: nothing new — no new 8-K; Q3 FY27 report scheduled 02.12.2026 (not yet out), D2 not re-run; no code."
+  "2026-11-29 weekly: nothing new — no new 8-K; Q3 FY27 report scheduled 02.12.2026 (not yet out), D2 not re-run; no code.",
+  "2026-12-06 weekly + report re-review (Q3 FY27, 02.12): rev +43%, op loss -224.5M vs -329.5M; D2 Q2+Q3 rev +39.2%, op loss improved; D3 none; FY27 product rev guide raised to 6,232M; no code; NON-CORE stands."
  ]
 }

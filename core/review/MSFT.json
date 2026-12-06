@@ -10,11 +10,11 @@
  "capital_allocation": "דיבידנד 26.4B + buyback 22.3B ב-FY26 (> SBC 12.4B); מניות 7,540M→7,453M (FY22–FY26). ההקצאה העיקרית היא capex ל-AI.",
  "cyclicality": "no — הכנסות חוזיות/מנויים; RPO 678B. סיכון ה-capex הוא החזר על ההשקעה, לא מחזוריות של רווחים.",
  "structural_risks": "חלק גדול מה-backlog מגיע מ-OpenAI (התחייבות Azure של 250B) – סיכון צד נגדי; שיבוש מודל per-seat ע\"י AI; תלות ב-Nvidia (Maia רק ב-2027); capex עולה כל רבעון.",
- "valuation": "FAIR — close 530.43, P/E TTM 29.6, FCF yield TTM 1.69% (current_state 30.10); ~19-21% revenue/op-income growth justifies ~30x.",
+ "valuation": "FAIR — close 485.15, P/E TTM 25.3, FCF yield TTM 1.66% (current_state 20.11); ~18-20% revenue/op-income growth justifies ~25x.",
  "red_flags": "none",
  "final_quality": "CORE",
  "override": false,
- "reason": "Q1 FY27 revenue +19%, operating income +21%, Azure +48% — no code triggered, CORE stands.",
+ "reason": "CORE stands: a nuisance suit over a third-party data center with no quantified damages or ruling triggers no code.",
  "sources": [
   {
    "title": "Microsoft Q4 FY2026 earnings call transcript",
@@ -60,16 +60,26 @@
    "title": "Microsoft stock jumps 4% as cloud growth drives earnings and revenue beat (CNBC)",
    "date": "2026-10-28",
    "url": "https://www.cnbc.com/2026/10/28/microsoft-msft-q1-earnings-report-2027.html"
+  },
+  {
+   "title": "Noise from Vineland data center is 'pervasive and inescapable,' new lawsuit says (New Jersey Monitor)",
+   "date": "2026-12-03",
+   "url": "https://newjerseymonitor.com/2026/12/03/vineland-data-center-lawsuit/"
+  },
+  {
+   "title": "DataOne, Microsoft, Nebius sued over Vineland AI data center (Philadelphia Inquirer)",
+   "date": "2026-12-02",
+   "url": "https://www.inquirer.com/south-jersey/dataone-microsoft-nebius-vineland-data-center-ai-lawsuit-20261202.html"
   }
  ],
  "previous_final": "CORE",
  "override_code": [],
- "override_evidence": "No code. Trigger: Q1 FY27 report 28.10.2026. D2 (Q4 FY26 + Q1 FY27 vs Q4 FY25 + Q1 FY26, combined): revenue 182.3B vs 154.1B (+18.3%); operating income 86.5B vs 72.3B (+19.7%); op margin 47.4% vs 46.9% (+0.5pp) — no D2. D3: FCF positive every quarter (Q1 FY27 +18.6B), diluted shares ~flat (7,445M Q3 FY26 vs 7,461M), net cash — none. D1/D4/D5: none. Sources: Q1 FY27 figures from Vested Finance summary of Microsoft release (29.10.2026); MSFT 8-K Ex.99.1 (28.10.2026) not directly readable here.",
- "review_date": "2026-11-29",
+ "override_evidence": "No code. Vineland NJ class action (federal court, filed ~02.12.2026; plaintiffs: 3 homeowners; defendants DataOne (owner), Nebius (operator), Microsoft (customer via ~$17B Nebius capacity deal)): nuisance/noise/unpermitted gas engines; seeks injunction + property-value damages, no dollar amount (NJ Monitor 03.12, Inquirer 02.12). No quantified material liability, no ruling -> not D4; no accounting issue -> not D3. D2 unchanged (Q4 FY26+Q1 FY27 vs year earlier: revenue +18.3%, op income +19.7%, margin +0.5pp); no new 8-K since 05.11.",
+ "review_date": "2026-12-06",
  "review_round": "v2",
  "protocol": "v2",
  "trigger": [
-  "דוח 2026-10-28"
+  "חדשות מהותיות רעות: Vineland Residents Sued Over “62 Gas Generators.” Nebius Has a $17.4 Billion Mic"
  ],
  "checks": [
   "2026-10-25 weekly: no new report since review 13.10 (Q1 FY27 due 28.10.2026). Since 13.10: no 8-K, guidance change or OpenAI-contract change found (the Oct 2025 OpenAI recapitalisation deal is old); only price/preview commentary. D2 (EDGAR, last 2 reported quarters combined vs same 2 a year earlier): rev 172.89B vs 146.51B (+18.0%); op income 79.00B vs 66.32B (+19.1%); op margin 45.7% vs 45.3% (+0.4pp) — no D2. Valuation label unchanged (P/E TTM 29.2, FCF yield 0.0171, close 524.525 (current_state)). No code triggered.",
@@ -77,6 +87,7 @@
   "2026-11-08 weekly: nothing new — 8-K 05.11.2026 Item 5.02 (director Emma Walmsley not standing for re-election, no disagreement) and 8-K with debt-note exhibits (4.1/5.2) — routine, net cash, no D3; no guidance change; no code.",
   "2026-11-15 weekly: nothing new — no new 8-K since 05.11 director/notes filings; 10.11 -2.2% move on a competitor product launch is price only; no code.",
   "2026-11-22 weekly: nothing new — no new 8-K since 05.11; Ignite 17-18.11 product/partnership announcements (Intel, Salesforce) — no acquisition, ruling or guidance change (news.microsoft.com/source/2026/11); no code",
-  "2026-11-29 weekly: nothing new — no new 8-K since 05.11; no acquisition, ruling or guidance change found; no code"
+  "2026-11-29 weekly: nothing new — no new 8-K since 05.11; no acquisition, ruling or guidance change found; no code",
+  "2026-12-06 news re-review (Vineland gas generators / Nebius): class action vs DataOne, Nebius, Microsoft (filed ~02.12.2026) seeks injunction + unquantified property damages; MSFT is a capacity customer (~$17B Nebius deal); no ruling, no quantified liability -> not D3/D4; no new 8-K/quarter; CORE stays."
  ]
 }
