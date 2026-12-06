@@ -1,118 +1,133 @@
-# Nightly 2026-12-05: FAIL
+# Nightly 2026-12-06: FAIL
 
-- archive sync with Alpaca: PASS — source: Alpaca SIP (all US exchanges), 2026-11-27..2026-12-04; minutes from Alpaca: 282446 (+ 514 no-trade minutes carried flat); minutes inserted: 51090; minutes with prices corrected to Alpaca: 3; minutes with volume corrected to Alpaca: 168; rows deleted (not a session minute): 0; not on Alpaca (archive untouched): none; symbols failed: 0
-- archive audit: 786 symbol-sessions, 655 complete, 0 before the symbol's first data day (not gaps), 0 known-unfillable (in the old baseline), 131 NEW problems
-- independent count check: 786 symbol-sessions, 786 OK, 0 before the symbol's first data day, 0 known-unfillable, 0 NEW problems
-- audit vs count-check agreement: 655/786
-- accuracy vs Alpaca: 393 sampled symbol-days, 152983 minutes compared — missing 0, extra 0, price mismatches 0, volume mismatches 0, no source 0
+- archive sync with Alpaca: PASS — source: Alpaca SIP (all US exchanges), 2026-11-05..2026-12-05; minutes from Alpaca: 1047276 (+ 2034 no-trade minutes carried flat); minutes inserted: 153270; minutes with prices corrected to Alpaca: 7; minutes with volume corrected to Alpaca: 425; rows deleted (not a session minute): 0; not on Alpaca (archive untouched): none; symbols failed: 0
+- archive audit: 2882 symbol-sessions, 2620 complete, 0 before the symbol's first data day (not gaps), 0 known-unfillable (in the old baseline), 262 NEW problems
+- independent count check: 2751 symbol-sessions, 2751 OK, 0 before the symbol's first data day, 0 known-unfillable, 0 NEW problems
+- audit vs count-check agreement: 2620/2751
+- accuracy vs Alpaca: 393 sampled symbol-days, 150236 minutes compared — missing 592, extra 0, price mismatches 0, volume mismatches 0, no source 0
 - main table: FAIL — sessions 2026-11-25, 2026-11-27, 2026-11-30, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04
-- main table <- archive: PASS — minutes inserted: 51090; minutes corrected to the archive: 171; symbols failed: 0
+- main table <- archive: PASS — minutes inserted: 51090; minutes corrected to the archive: 202; symbols failed: 0
 - history files (R2): PASS — range: 2021-12..2026-11; files written: 0 (regular minutes 0, pre/after minutes 0, 0.0 MB); already there (skipped): 7793; symbol-months without trades (not listed yet): 67; files in the bucket: 8047, 966.6 MB; failed: 0
-- database prune: PASS — cutoff: days before 2026-10-30 (keep 35 days); symbol-days deleted (identical to their history file): 131 (75880 rows); kept because the month has no file yet: 0; kept because the file differs: 0
-- pre/after-market: PASS — inserted 22968, prices corrected 3, rows in archive_ext_bars 505067
+- database prune: PASS — cutoff: days before 2026-10-31 (keep 35 days); symbol-days deleted (identical to their history file): 131 (73774 rows); kept because the month has no file yet: 0; kept because the file differs: 0
+- pre/after-market: PASS — inserted 66743, prices corrected 35, rows in archive_ext_bars 547001
 - database size: 486 MB of 500 MB (free plan)
 
 ## Failures
+- audit: AAPL 2026-11-26 EMPTY bars=0 missing=390
 - audit: AAPL 2026-11-27 SHORT bars=210 missing=180
+- audit: ABBV 2026-11-26 EMPTY bars=0 missing=390
 - audit: ABBV 2026-11-27 SHORT bars=210 missing=180
+- audit: ABNB 2026-11-26 EMPTY bars=0 missing=390
 - audit: ABNB 2026-11-27 SHORT bars=210 missing=180
+- audit: ABT 2026-11-26 EMPTY bars=0 missing=390
 - audit: ABT 2026-11-27 SHORT bars=210 missing=180
+- audit: ADBE 2026-11-26 EMPTY bars=0 missing=390
 - audit: ADBE 2026-11-27 SHORT bars=210 missing=180
+- audit: ADI 2026-11-26 EMPTY bars=0 missing=390
 - audit: ADI 2026-11-27 SHORT bars=210 missing=180
+- audit: ADP 2026-11-26 EMPTY bars=0 missing=390
 - audit: ADP 2026-11-27 SHORT bars=210 missing=180
+- audit: ALAB 2026-11-26 EMPTY bars=0 missing=390
 - audit: ALAB 2026-11-27 SHORT bars=210 missing=180
+- audit: AMD 2026-11-26 EMPTY bars=0 missing=390
 - audit: AMD 2026-11-27 SHORT bars=210 missing=180
+- audit: AMGN 2026-11-26 EMPTY bars=0 missing=390
 - audit: AMGN 2026-11-27 SHORT bars=210 missing=180
+- audit: AMT 2026-11-26 EMPTY bars=0 missing=390
 - audit: AMT 2026-11-27 SHORT bars=210 missing=180
+- audit: AMZN 2026-11-26 EMPTY bars=0 missing=390
 - audit: AMZN 2026-11-27 SHORT bars=210 missing=180
+- audit: ANET 2026-11-26 EMPTY bars=0 missing=390
 - audit: ANET 2026-11-27 SHORT bars=210 missing=180
+- audit: APH 2026-11-26 EMPTY bars=0 missing=390
 - audit: APH 2026-11-27 SHORT bars=210 missing=180
+- audit: APP 2026-11-26 EMPTY bars=0 missing=390
 - audit: APP 2026-11-27 SHORT bars=210 missing=180
+- audit: ARM 2026-11-26 EMPTY bars=0 missing=390
 - audit: ARM 2026-11-27 SHORT bars=210 missing=180
+- audit: ASML 2026-11-26 EMPTY bars=0 missing=390
 - audit: ASML 2026-11-27 SHORT bars=210 missing=180
+- audit: AVGO 2026-11-26 EMPTY bars=0 missing=390
 - audit: AVGO 2026-11-27 SHORT bars=210 missing=180
+- audit: AXP 2026-11-26 EMPTY bars=0 missing=390
 - audit: AXP 2026-11-27 SHORT bars=210 missing=180
+- audit: BAC 2026-11-26 EMPTY bars=0 missing=390
 - audit: BAC 2026-11-27 SHORT bars=210 missing=180
+- audit: BITX 2026-11-26 EMPTY bars=0 missing=390
 - audit: BITX 2026-11-27 SHORT bars=210 missing=180
+- audit: BKNG 2026-11-26 EMPTY bars=0 missing=390
 - audit: BKNG 2026-11-27 SHORT bars=210 missing=180
+- audit: BLK 2026-11-26 EMPTY bars=0 missing=390
 - audit: BLK 2026-11-27 SHORT bars=210 missing=180
+- audit: BMY 2026-11-26 EMPTY bars=0 missing=390
 - audit: BMY 2026-11-27 SHORT bars=210 missing=180
+- audit: BRK-B 2026-11-26 EMPTY bars=0 missing=390
 - audit: BRK-B 2026-11-27 SHORT bars=210 missing=180
+- audit: BSX 2026-11-26 EMPTY bars=0 missing=390
 - audit: BSX 2026-11-27 SHORT bars=210 missing=180
+- audit: BX 2026-11-26 EMPTY bars=0 missing=390
 - audit: BX 2026-11-27 SHORT bars=210 missing=180
+- audit: C 2026-11-26 EMPTY bars=0 missing=390
 - audit: C 2026-11-27 SHORT bars=210 missing=180
+- audit: CAT 2026-11-26 EMPTY bars=0 missing=390
 - audit: CAT 2026-11-27 SHORT bars=210 missing=180
+- audit: CB 2026-11-26 EMPTY bars=0 missing=390
 - audit: CB 2026-11-27 SHORT bars=210 missing=180
+- audit: CME 2026-11-26 EMPTY bars=0 missing=390
 - audit: CME 2026-11-27 SHORT bars=210 missing=180
+- audit: COIN 2026-11-26 EMPTY bars=0 missing=390
 - audit: COIN 2026-11-27 SHORT bars=210 missing=180
+- audit: COP 2026-11-26 EMPTY bars=0 missing=390
 - audit: COP 2026-11-27 SHORT bars=210 missing=180
+- audit: COST 2026-11-26 EMPTY bars=0 missing=390
 - audit: COST 2026-11-27 SHORT bars=210 missing=180
+- audit: CRDO 2026-11-26 EMPTY bars=0 missing=390
 - audit: CRDO 2026-11-27 SHORT bars=210 missing=180
+- audit: CRM 2026-11-26 EMPTY bars=0 missing=390
 - audit: CRM 2026-11-27 SHORT bars=210 missing=180
+- audit: CRWD 2026-11-26 EMPTY bars=0 missing=390
 - audit: CRWD 2026-11-27 SHORT bars=210 missing=180
+- audit: CSCO 2026-11-26 EMPTY bars=0 missing=390
 - audit: CSCO 2026-11-27 SHORT bars=210 missing=180
+- audit: CVX 2026-11-26 EMPTY bars=0 missing=390
 - audit: CVX 2026-11-27 SHORT bars=210 missing=180
+- audit: DDOG 2026-11-26 EMPTY bars=0 missing=390
 - audit: DDOG 2026-11-27 SHORT bars=210 missing=180
+- audit: DE 2026-11-26 EMPTY bars=0 missing=390
 - audit: DE 2026-11-27 SHORT bars=210 missing=180
+- audit: DELL 2026-11-26 EMPTY bars=0 missing=390
 - audit: DELL 2026-11-27 SHORT bars=210 missing=180
+- audit: DIS 2026-11-26 EMPTY bars=0 missing=390
 - audit: DIS 2026-11-27 SHORT bars=210 missing=180
+- audit: DUK 2026-11-26 EMPTY bars=0 missing=390
 - audit: DUK 2026-11-27 SHORT bars=210 missing=180
+- audit: ELV 2026-11-26 EMPTY bars=0 missing=390
 - audit: ELV 2026-11-27 SHORT bars=210 missing=180
+- audit: ETN 2026-11-26 EMPTY bars=0 missing=390
 - audit: ETN 2026-11-27 SHORT bars=210 missing=180
+- audit: FISV 2026-11-26 EMPTY bars=0 missing=390
 - audit: FISV 2026-11-27 SHORT bars=210 missing=180
+- audit: GE 2026-11-26 EMPTY bars=0 missing=390
 - audit: GE 2026-11-27 SHORT bars=210 missing=180
+- audit: GILD 2026-11-26 EMPTY bars=0 missing=390
 - audit: GILD 2026-11-27 SHORT bars=210 missing=180
+- audit: GOOGL 2026-11-26 EMPTY bars=0 missing=390
 - audit: GOOGL 2026-11-27 SHORT bars=210 missing=180
-- audit: GS 2026-11-27 SHORT bars=210 missing=180
-- audit: HD 2026-11-27 SHORT bars=210 missing=180
-- audit: HON 2026-11-27 SHORT bars=210 missing=180
-- audit: HOOD 2026-11-27 SHORT bars=210 missing=180
-- audit: IBM 2026-11-27 SHORT bars=210 missing=180
-- audit: ICE 2026-11-27 SHORT bars=210 missing=180
-- audit: INTC 2026-11-27 SHORT bars=210 missing=180
-- audit: INTU 2026-11-27 SHORT bars=210 missing=180
-- audit: ISRG 2026-11-27 SHORT bars=210 missing=180
-- audit: JNJ 2026-11-27 SHORT bars=210 missing=180
-- audit: JPM 2026-11-27 SHORT bars=210 missing=180
-- audit: KKR 2026-11-27 SHORT bars=210 missing=180
-- audit: KLAC 2026-11-27 SHORT bars=210 missing=180
-- audit: KO 2026-11-27 SHORT bars=210 missing=180
-- audit: LIN 2026-11-27 SHORT bars=210 missing=180
-- audit: LLY 2026-11-27 SHORT bars=210 missing=180
-- audit: LMT 2026-11-27 SHORT bars=210 missing=180
-- audit: LOW 2026-11-27 SHORT bars=210 missing=180
-- audit: LRCX 2026-11-27 SHORT bars=210 missing=180
-- audit: MA 2026-11-27 SHORT bars=210 missing=180
-- audit: MCD 2026-11-27 SHORT bars=210 missing=180
-- audit: MDLZ 2026-11-27 SHORT bars=210 missing=180
-- audit: MDT 2026-11-27 SHORT bars=210 missing=180
-- audit: META 2026-11-27 SHORT bars=210 missing=180
-- audit: MRK 2026-11-27 SHORT bars=210 missing=180
-- audit: MRSH 2026-11-27 SHORT bars=210 missing=180
-- audit: MRVL 2026-11-27 SHORT bars=210 missing=180
-- audit: MS 2026-11-27 SHORT bars=210 missing=180
-- audit: MSFT 2026-11-27 SHORT bars=210 missing=180
-- audit: MSTR 2026-11-27 SHORT bars=210 missing=180
-- audit: MU 2026-11-27 SHORT bars=210 missing=180
-- audit: NEE 2026-11-27 SHORT bars=210 missing=180
-- audit: NFLX 2026-11-27 SHORT bars=210 missing=180
-- audit: NOW 2026-11-27 SHORT bars=210 missing=180
-- audit: NVDA 2026-11-27 SHORT bars=210 missing=180
-- audit: ORCL 2026-11-27 SHORT bars=210 missing=180
-- audit: PANW 2026-11-27 SHORT bars=210 missing=180
-- audit: PEP 2026-11-27 SHORT bars=210 missing=180
-- audit: PG 2026-11-27 SHORT bars=210 missing=180
-- audit: PGR 2026-11-27 SHORT bars=210 missing=180
-- audit: PLD 2026-11-27 SHORT bars=210 missing=180
-- audit: PLTR 2026-11-27 SHORT bars=210 missing=180
-- audit: PM 2026-11-27 SHORT bars=210 missing=180
-- audit: QCOM 2026-11-27 SHORT bars=210 missing=180
-- audit: QQQ 2026-11-27 SHORT bars=210 missing=180
-- audit: RBLX 2026-11-27 SHORT bars=210 missing=180
-- audit: RTX 2026-11-27 SHORT bars=210 missing=180
-- audit: SBUX 2026-11-27 SHORT bars=210 missing=180
-- audit: SCHW 2026-11-27 SHORT bars=210 missing=180
-- audit: SHOP 2026-11-27 SHORT bars=210 missing=180
+- accuracy: AMD 2026-11-27 missing=171 price_mismatch=0
+- accuracy: BAC 2026-11-27 missing=39 price_mismatch=0
+- accuracy: CRDO 2026-11-27 missing=96 price_mismatch=0
+- accuracy: CRWD 2026-11-27 missing=60 price_mismatch=0
+- accuracy: CSCO 2026-11-27 missing=29 price_mismatch=0
+- accuracy: DE 2026-11-27 missing=5 price_mismatch=0
+- accuracy: GE 2026-11-27 missing=10 price_mismatch=0
+- accuracy: INTU 2026-11-27 missing=22 price_mismatch=0
+- accuracy: JPM 2026-11-27 missing=30 price_mismatch=0
+- accuracy: MA 2026-11-27 missing=6 price_mismatch=0
+- accuracy: MCD 2026-11-27 missing=13 price_mismatch=0
+- accuracy: SNOW 2026-11-27 missing=28 price_mismatch=0
+- accuracy: SPMO 2026-11-27 missing=22 price_mismatch=0
+- accuracy: T 2026-11-27 missing=34 price_mismatch=0
+- accuracy: VZ 2026-11-27 missing=27 price_mismatch=0
 - main table check: FAIL (see bars_trim.log)
 - database size 486 MB — over the 400 MB alarm; at 500 MB Supabase turns read-only
 
