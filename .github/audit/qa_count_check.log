@@ -1,5 +1,5 @@
-QA count check — 131 symbols × 5 sessions (2026-11-29 → 2026-12-04), method: exact server-side COUNT per symbol-day
-Requests: 1311 (retries 0), 34.2s. CSV: /home/runner/work/spmo-market-bridge/spmo-market-bridge/.github/audit/qa_count.csv
+QA count check — 131 symbols × 5 sessions (2026-12-01 → 2026-12-07), method: exact server-side COUNT per symbol-day
+Requests: 1311 (retries 0), 31.6s. CSV: /home/runner/work/spmo-market-bridge/spmo-market-bridge/.github/audit/qa_count.csv
 
 Symbol-days checked: 655
   OK    655
@@ -10,13 +10,13 @@ Symbol-days checked: 655
 
 Per date:
 date         OK/total   session bars / expected     outside-session
-2026-11-30   131/131     51090 / 51090   100.00%   0
 2026-12-01   131/131     51090 / 51090   100.00%   0
 2026-12-02   131/131     51090 / 51090   100.00%   0
 2026-12-03   131/131     51090 / 51090   100.00%   0
 2026-12-04   131/131     51090 / 51090   100.00%   0
+2026-12-07   131/131     51090 / 51090   100.00%   0
 
 Non-OK symbol-days: 0
 symbol   date         status  session  day  expected  note
 
-Symbols whose first data day is after 2026-11-30: 0
+Symbols whose first data day is after 2026-12-01: 0
