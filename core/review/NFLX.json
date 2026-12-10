@@ -14,7 +14,7 @@
   "red_flags": "none",
   "final_quality": "CORE",
   "override": false,
-  "reason": "CORE stays: the trigger (Radford studio lot purchase) is a deal disclosed since 4.2026 and already in the FCF guide; D2/D3 clean (Q2+Q3 op. income +23.2%).",
+  "reason": "CORE stays: the trigger article recaps old events (WBD termination, June 2026 chair change, October layoffs) — no new fact, no code; D2/D3 clean.",
   "sources": [
     {
       "title": "Netflix Q2 2026 Earnings Call Transcript – Quartr",
@@ -65,6 +65,16 @@
       "title": "Netflix Is Under Contract to Buy LA Studio Lot Taken by Goldman (Bloomberg Law)",
       "date": "2026",
       "url": "https://news.bloomberglaw.com/mergers-and-acquisitions/netflix-is-under-contract-to-buy-la-studio-lot-seized-by-goldman"
+    },
+    {
+      "url": "https://finance.yahoo.com/media-advertising/articles/netflix-nflx-loses-deal-replaces-151011557.html",
+      "date": "2026-12-09",
+      "note": "trigger — AI recap"
+    },
+    {
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/06/06/netflix-names-longtime-director-jay-hoag-as-chairman-succeeding-reed-hastings",
+      "date": "2026-06-06",
+      "note": "chair change"
     }
   ],
   "previous_final": "CORE",
@@ -73,13 +83,14 @@
   "override_evidence": {
     "D-checks": "D2: Q2-26 הכנסות +13%, רווח תפעולי +11%; Q3-26 הכנסות +12%, רווח תפעולי +37% — לא. D4: קיצוץ הנחיה קטן (הכנסות ‎-0.2% מאמצע, פרסום 3B→2.7B) שהחברה מייחסת לקצב השקת מוצרי פרסום — לא סיבה מתמשכת ולא אירוע מבני. D3: מניות ‎-5.6% ב-3 שנים; חוב נטו 7.1B. הורדות אנליסטים אינן קוד מותר.",
     "2026-11-20": "Default CORE-ELIGIBLE (zero failures, quality_severity.csv). Trigger news = Disney CEO commentary on Disney's own licensing of titles to Netflix (deal announced 2.10.2026: Percy Jackson, Ice Age, Will Trent, Pixar titles from early 2027) - a supplier's remark, no Netflix fact, no 8-K, no guidance change since 8-K 20.10.2026 -> no code. D2 (Q2+Q3/26 vs Q2+Q3/25, EDGAR): revenue 25,434M vs 22,589M (+12.6%); op. income 8,651M vs 7,023M (+23.2%); margin 34.0% vs 31.1% -> no. D3: ND/EBITDA 0.43x, diluted shares 4,340M -> 4,195M (Q3/25->Q3/26), FCF positive -> no. D5: no.",
-    "2026-11-25": "Default CORE-ELIGIBLE (zero failures). Trigger news = Netflix buying the Radford Studio Center (Studio City lot where Seinfeld was shot), a deal under contract since 4.2026 (The Real Deal 22.4.2026; Bloomberg Law) and already referenced in the 8-K 20.10.2026 FCF guide (~12.0B, 'real-estate deal timing') — a disclosed capex item, not a code. No new 8-K/guidance change since 20.10. D2 (EDGAR, Q2+Q3/26 vs Q2+Q3/25): revenue 25,434M vs 22,589M (+12.6%); op. income 8,652M vs 7,023M (+23.2%); margin 34.0% vs 31.1% -> no. D3: FCF positive in all last 4 quarters (Q4/25 1,873M, Q1/26 5,094M, Q2/26 1,525M, Q3/26 2,883M, EDGAR OCF-capex); ND/EBITDA 0.43x; shares -6.8% in 3y -> no. D5: FAIR."
+    "2026-11-25": "Default CORE-ELIGIBLE (zero failures). Trigger news = Netflix buying the Radford Studio Center (Studio City lot where Seinfeld was shot), a deal under contract since 4.2026 (The Real Deal 22.4.2026; Bloomberg Law) and already referenced in the 8-K 20.10.2026 FCF guide (~12.0B, 'real-estate deal timing') — a disclosed capex item, not a code. No new 8-K/guidance change since 20.10. D2 (EDGAR, Q2+Q3/26 vs Q2+Q3/25): revenue 25,434M vs 22,589M (+12.6%); op. income 8,652M vs 7,023M (+23.2%); margin 34.0% vs 31.1% -> no. D3: FCF positive in all last 4 quarters (Q4/25 1,873M, Q1/26 5,094M, Q2/26 1,525M, Q3/26 2,883M, EDGAR OCF-capex); ND/EBITDA 0.43x; shares -6.8% in 3y -> no. D5: FAIR.",
+    "news-2026-12-10": "אין קוד. הטריגר (Simply Wall St/Yahoo 9.12.2026) הוא סיכום של אירועים ידועים: אובדן עסקת WBD ודמי שבירה 2.8B (כבר ב-balance_sheet), החלפת היו\"ר הייסטינגס->הואג (הוכרזה 6.6.2026, thestar.com.my), קיצוץ ~1,000 משרות (~6%, אוקטובר 2026, כבר בהנחיית מרווח Q4). אין 8-K/שינוי הנחיה חדש. D2: Q2+Q3/26 רווח תפעולי 8,651M מול 7,023M (+23.2%) — לא. D3 לא. D5 לא (P/E TTM 16.1)."
   },
-  "review_date": "2026-12-06",
+  "review_date": "2026-12-10",
   "review_round": "v2",
   "protocol": "v2",
   "trigger": [
-    "חדשות מהותיות רעות: NFLX Stock Edges Lower Overnight: Streaming Giant Buys Historic ‘Seinfeld’ Studi"
+    "חדשות מהותיות רעות: Netflix (NFLX) Loses Deal, Replaces Chair And Cuts 1,000 Jobs"
   ],
   "checks": [
     "2026-11-01 weekly: nothing new — Q3/26 (20.10) already reflected; no further 8-K/guidance change/material news found since 22.10 -> no code",
@@ -87,6 +98,7 @@
     "2026-11-15 weekly: nothing new — no 8-K, guidance change or material news since 08.11 (content slate only); no code",
     "2026-11-20 v2 re-review (news: Disney CEO on Netflix licensing deal): commentary only, no 8-K/guidance change since 20.10; D2 no (rev +12.6%, OI +23.2%), D3 no; final CORE.",
     "2026-11-25 v2 re-review (news: Radford 'Seinfeld' studio purchase): known real-estate deal, in FCF guide; no 8-K/guidance change; D2 no (OI +23.2%), D3 no; CORE.",
-    "2026-12-06 weekly: nothing new — only price headlines (journalarta 01-02.12.2026); no 8-K/guidance change; D2/D3 not triggered; CORE."
+    "2026-12-06 weekly: nothing new — only price headlines (journalarta 01-02.12.2026); no 8-K/guidance change; D2/D3 not triggered; CORE.",
+    "2026-12-10 v2 re-review (news: 'Loses Deal, Replaces Chair, Cuts 1,000 Jobs', Simply Wall St 9.12.2026): AI recap of known events — WBD deal lost + $2.8B fee (already in balance_sheet), Hastings->Hoag chair (announced 6.6.2026), ~1,000 jobs/6% cut (Oct 2026, ~120bp in Q4 margin guide). No new 8-K/guidance change; D2 no (Q2+Q3 OI +23.2%), D3 no; CORE."
   ]
 }

@@ -1,125 +1,133 @@
 {
- "ticker": "TSLA",
- "excel_status": "NON-CORE",
- "excel_fails": "רווחיות;תשואה על ההון",
- "business_quality": "מותג חזק, יתרון עלות בייצור EV ועסק אגירת אנרגיה צומח (13.5GWh ב-Q2'26, +41%); אבל עסק הרכב מאבד מרווחים מול תחרות סינית",
- "growth": "עובדה: הכנסות 2023-2025 ירדו (96.8→94.8B$); Q2'26 הכנסות +26% ו-Q3'26 מסירות 486,532 מעל הקונצנזוס. הערכה: קונצנזוס 2026 107B$, 2027 121B$ | עדכון 21.10.2026 (Q3/26): הכנסות 28.05B (‎-0.2% מול 28.10B); EPS GAAP ‏0.22$ (מול 0.39$), non-GAAP ‏0.48$. אין הנחיה מספרית.",
- "profitability": "עובדה: רווח תפעולי ירד 13.7B$ (2022)→4.4B$ (2025); מרווח תפעולי Q2'26 רק 1.4%; ROIC TTM 3.0%, ROE 4.6%. הירידה אמיתית ומתמשכת, לא מדד לא מתאים | Q3/26: רווח תפעולי 0.718B (‎-56%), מרווח ~2.6% (מול 5.8%).",
- "fcf": "FCF 2025 6.2B$, אבל Q2'26 FCF שלילי (-1.09B$) כי capex קפץ 142% ל-5.79B$ (רובוטקסי/Optimus/AI) | Q3/26: OCF ‏6.26B, capex ‏4.73B (פי 2.1), FCF ‏1.53B (מול 3.99B). מזומן והשקעות 45.4B, חוב 9.5B.",
- "balance_sheet": "חזק: מזומן והשקעות 43.5B$ (Q2'26) מול חוב 8.4B$ (FY25); חוב נטו שלילי",
- "capital_allocation": "אין דיבידנד/רכישות; SBC 2.8B$ ב-2025; הון מושקע בהימורים עתידיים; חבילת תגמול למאסק מ-2025 מהווה סיכון דילול",
- "cyclicality": "partly — ביקוש לרכב מחזורי, אך הרווחים כעת בשפל מרווחים, לא בשיא; הבעיה היא מבנית (מחיר/תחרות), לא שיא מחזורי",
- "structural_risks": "תחרות סינית במחירים, תלות במאסק (key-person וממשל תאגידי), רגולציית נהיגה אוטונומית, סיכון ביצוע ב-Cybercab/Optimus | 20.10.2026: ועדות מיוחדות לבחינת מיזוג עם SpaceX (אין תנאים) — סיכון ממשל/ניגוד עניינים (מאסק בשני הצדדים) לעקוב אם יוגש הסכם. | 30.10.2026: BofA (ניתוח אנליסט) מזהיר שמיזוג עם SpaceX עלול להיתקל בסיכון רגולטורי בסין (מפעל שנגחאי, כמחצית מהייצור, תחת קבלן ביטחוני אמריקאי). אין הסכם חתום, אין 8-K ואין פעולה של רגולטור. | עדכון 6.11.2026: אחרי הבחירות (11.2026): סיכון פוליטי לזימונים/חקירות על מאסק — כוונות בלבד כרגע. AOL מ-5.11: בדוח נרשמה אחזקת SpaceX בשווי 2.87B ליום 30.9 וחוב SpaceX לטסלה 729M. | 7.12.2026: טסלה הגישה ל-SEC (tsla-20261207) הודעה שהוועדות המיוחדות לא הגיעו להסכמה על התנאים (כולל שווי), השיחות על מיזוג עם SpaceX הופסקו והוועדות פורקו. המניה ירדה כ-8%–12% באותו יום. 3.12.2026 (אסיפה שנתית): היו\"ר דנהולם — \"we have not yet reached an agreement\". סיכון הממשל/ניגוד העניינים של המיזוג ירד מהשולחן.",
- "valuation": "UNJUSTIFIABLE — מחיר 345.99 (current_state): P/E TTM ‏381, FCF yield ‏0.27%, שווי 1.23T$; P/E קדימה כ-195–199 (TIKR/NeoTeo 4.12.2026) מול ROIC ‏5.2% ומרווח תפעולי 2.6% ב-Q3/26.",
- "red_flags": "שחיקה מבנית ברווחיות עסק הליבה; שווי תלוי כמעט כולו באירועים ספקולטיביים (רובוטקסי/Optimus); FCF רבעוני שלילי",
- "final_quality": "NON-CORE",
- "override": false,
- "reason": "הפסקת שיחות המיזוג עם SpaceX (7.12.2026) היא אירוע עסקה שלא התממש, לא קוד שדרוג/הורדה; ירידת המחיר לא משנה תווית — NON-CORE נשאר.",
- "sources": [
-  {
-   "title": "Tesla Q2 2026 earnings results (EVwire recap of shareholder update)",
-   "date": "2026-07-22",
-   "url": "https://evwire.com/p/tesla-q2-2026-earnings-results"
+  "ticker": "TSLA",
+  "excel_status": "NON-CORE",
+  "excel_fails": "רווחיות;תשואה על ההון",
+  "business_quality": "מותג חזק, יתרון עלות בייצור EV ועסק אגירת אנרגיה צומח (13.5GWh ב-Q2'26, +41%); אבל עסק הרכב מאבד מרווחים מול תחרות סינית",
+  "growth": "עובדה: הכנסות 2023-2025 ירדו (96.8→94.8B$); Q2'26 הכנסות +26% ו-Q3'26 מסירות 486,532 מעל הקונצנזוס. הערכה: קונצנזוס 2026 107B$, 2027 121B$ | עדכון 21.10.2026 (Q3/26): הכנסות 28.05B (‎-0.2% מול 28.10B); EPS GAAP ‏0.22$ (מול 0.39$), non-GAAP ‏0.48$. אין הנחיה מספרית.",
+  "profitability": "עובדה: רווח תפעולי ירד 13.7B$ (2022)→4.4B$ (2025); מרווח תפעולי Q2'26 רק 1.4%; ROIC TTM 3.0%, ROE 4.6%. הירידה אמיתית ומתמשכת, לא מדד לא מתאים | Q3/26: רווח תפעולי 0.718B (‎-56%), מרווח ~2.6% (מול 5.8%).",
+  "fcf": "FCF 2025 6.2B$, אבל Q2'26 FCF שלילי (-1.09B$) כי capex קפץ 142% ל-5.79B$ (רובוטקסי/Optimus/AI) | Q3/26: OCF ‏6.26B, capex ‏4.73B (פי 2.1), FCF ‏1.53B (מול 3.99B). מזומן והשקעות 45.4B, חוב 9.5B.",
+  "balance_sheet": "חזק: מזומן והשקעות 43.5B$ (Q2'26) מול חוב 8.4B$ (FY25); חוב נטו שלילי",
+  "capital_allocation": "אין דיבידנד/רכישות; SBC 2.8B$ ב-2025; הון מושקע בהימורים עתידיים; חבילת תגמול למאסק מ-2025 מהווה סיכון דילול",
+  "cyclicality": "partly — ביקוש לרכב מחזורי, אך הרווחים כעת בשפל מרווחים, לא בשיא; הבעיה היא מבנית (מחיר/תחרות), לא שיא מחזורי",
+  "structural_risks": "תחרות סינית במחירים, תלות במאסק (key-person וממשל תאגידי), רגולציית נהיגה אוטונומית, סיכון ביצוע ב-Cybercab/Optimus | 20.10.2026: ועדות מיוחדות לבחינת מיזוג עם SpaceX (אין תנאים) — סיכון ממשל/ניגוד עניינים (מאסק בשני הצדדים) לעקוב אם יוגש הסכם. | 30.10.2026: BofA (ניתוח אנליסט) מזהיר שמיזוג עם SpaceX עלול להיתקל בסיכון רגולטורי בסין (מפעל שנגחאי, כמחצית מהייצור, תחת קבלן ביטחוני אמריקאי). אין הסכם חתום, אין 8-K ואין פעולה של רגולטור. | עדכון 6.11.2026: אחרי הבחירות (11.2026): סיכון פוליטי לזימונים/חקירות על מאסק — כוונות בלבד כרגע. AOL מ-5.11: בדוח נרשמה אחזקת SpaceX בשווי 2.87B ליום 30.9 וחוב SpaceX לטסלה 729M. | 7.12.2026: טסלה הגישה ל-SEC (tsla-20261207) הודעה שהוועדות המיוחדות לא הגיעו להסכמה על התנאים (כולל שווי), השיחות על מיזוג עם SpaceX הופסקו והוועדות פורקו. המניה ירדה כ-8%–12% באותו יום. 3.12.2026 (אסיפה שנתית): היו\"ר דנהולם — \"we have not yet reached an agreement\". סיכון הממשל/ניגוד העניינים של המיזוג ירד מהשולחן.",
+  "valuation": "UNJUSTIFIABLE — מחיר 345.99 (current_state): P/E TTM ‏381, FCF yield ‏0.27%, שווי 1.23T$; P/E קדימה כ-195–199 (TIKR/NeoTeo 4.12.2026) מול ROIC ‏5.2% ומרווח תפעולי 2.6% ב-Q3/26.",
+  "red_flags": "שחיקה מבנית ברווחיות עסק הליבה; שווי תלוי כמעט כולו באירועים ספקולטיביים (רובוטקסי/Optimus); FCF רבעוני שלילי",
+  "final_quality": "NON-CORE",
+  "override": false,
+  "reason": "NON-CORE stays: the trigger is an analyst note (Morgan Stanley) on a possible merger revival — not an allowed code; no new 8-K or guidance.",
+  "sources": [
+    {
+      "title": "Tesla Q2 2026 earnings results (EVwire recap of shareholder update)",
+      "date": "2026-07-22",
+      "url": "https://evwire.com/p/tesla-q2-2026-earnings-results"
+    },
+    {
+      "title": "Tesla Q3 2026 deliveries 486,532",
+      "date": "2026-10-02",
+      "url": "https://electrek.co/2026/10/02/tesla-q3-2026-deliveries-486532/"
+    },
+    {
+      "title": "Tesla Q2 Earnings: Capex Jumped 142%",
+      "date": "2026-07",
+      "url": "https://vestedfinance.com/blog/us-stocks/tesla-q2-earnings-capex-jumped-142-is-the-ai-bet-costing-too-much/"
+    },
+    {
+      "title": "Tesla Q3 2026 update (8-K Ex.99.1)",
+      "date": "2026-10-21",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm"
+    },
+    {
+      "title": "core/sec/TSLA.json quarterly series (SEC EDGAR companyfacts, fetched 2026-10-17) + core/screen_sec.csv + core/quality_severity.csv",
+      "date": "2026-10-17",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json"
+    },
+    {
+      "title": "core/current_state.json (close, pe_ttm, fcf_yield_ttm)",
+      "date": "2026-10-21",
+      "url": "file:core/current_state.json"
+    },
+    {
+      "title": "SpaceX and Tesla boards form special committees to review merger (TechCrunch)",
+      "date": "2026-10-20",
+      "url": "https://techcrunch.com/2026/10/20/spacex-and-tesla-boards-form-special-committees-to-review-merger/"
+    },
+    {
+      "title": "SpaceX, Tesla form independent committees to explore merger; Musk says deal 'not a certainty' (Stocktwits)",
+      "date": "2026-10-21",
+      "url": "https://stocktwits.com/news-articles/markets/equity/space-x-tesla-form-independent-committees-to-explore-merger-elon-musk-says-deal-not-a-certainty/cZxABS0RBHQ"
+    },
+    {
+      "title": "Tesla-SpaceX Merger Could Face The Biggest Regulatory Risk In China, BofA Warns (Stocktwits)",
+      "date": "2026-10-30",
+      "url": "https://stocktwits.com/news-articles/markets/equity/tesla-spacex-merger-could-face-the-biggest-regulatory-risk-in-china-bof-a-warns/cZULbGrR9cb"
+    },
+    {
+      "title": "Tesla-SpaceX Merger Could Face The Biggest Regulatory Risk In China, BofA Warns (Yahoo Finance)",
+      "date": "2026-10-30",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-merger-could-face-175859489.html"
+    },
+    {
+      "title": "SpaceX and Tesla Stock Plunges Have Wiped About $450 Billion in Value Since the Midterms (AOL)",
+      "date": "2026-11-05",
+      "url": "https://www.aol.com/articles/spacex-tesla-stock-plunges-wiped-210335000.html"
+    },
+    {
+      "title": "Tesla and SpaceX stocks fall after Elon Musk’s election spending fails to stop Democratic sweep (Beinsure)",
+      "date": "2026-11-04",
+      "url": "https://beinsure.com/news/tesla-spacex-stocks-fall-after-elon-musks-election-spending-fails/"
+    },
+    {
+      "title": "Tesla SEC filing 07.12.2026: termination of SpaceX combination discussions (via Yahoo Finance)",
+      "date": "2026-12-07",
+      "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-call-off-merger-talks-121204937.html"
+    },
+    {
+      "title": "Tesla filing tsla-20261207 (SEC EDGAR)",
+      "date": "2026-12-07",
+      "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm"
+    },
+    {
+      "title": "SpaceX and Tesla walk away from $3.4 trillion merger (Euronews)",
+      "date": "2026-12-07",
+      "url": "https://www.euronews.com/2026/12/07/spacex-and-tesla-walk-away-from-34-trillion-merger"
+    },
+    {
+      "title": "Tesla's Chair Just Threw Cold Water on a Tesla-SpaceX Merger by Christmas (247wallst)",
+      "date": "2026-12-04",
+      "url": "https://247wallst.com/investing/2026/12/04/teslas-chair-just-threw-cold-water-on-a-tesla-spacex-merger-by-christmas/"
+    },
+    {
+      "title": "Tesla Falls 3% as Chair Says No SpaceX Merger Yet (TIKR)",
+      "date": "2026-12-04",
+      "url": "https://www.tikr.com/blog/tesla-falls-3-as-chair-says-no-spacex-merger-yet-we-cannot-guarantee-that-we-will"
+    },
+    {
+      "url": "https://www.tikr.com/blog/tesla-falls-4-as-morgan-stanley-says-spacex-merger-revival-may-need-a-1t-market-cap-gap",
+      "date": "2026-12-09"
+    }
+  ],
+  "previous_final": "NON-CORE",
+  "default_v2": "NON-CORE",
+  "override_code": [],
+  "override_evidence": {
+    "previous": "ברירת מחדל NON-CORE (חומרה 7: רווחיות 3, תשואה 3, צמיחה 1) ואין קוד שדרוג. העובדה החדשה: 8-K/הגשה ל-SEC מ-7.12.2026 — הפסקת שיחות המיזוג עם SpaceX על רקע מחלוקת שווי. זה לא D4 (אין פגיעה בפעילות ליבה, אין לקוח שאבד, אין קיצוץ הנחיה) ולא D3; אין הצהרת CFO או שינוי הנחיה שנמצאו. ירידת המחיר לבדה אינה קוד. קיים ממילא: D2 (Q2+Q3/26 רווח תפעולי 1.116B מול 2.547B, ‎-56%) ו-D5 (P/E TTM ‏381, FCF yield ‏0.27%).",
+    "news-2026-12-10": "אין קוד חדש. הטריגר: ניתוח Morgan Stanley (TIKR/Yahoo 9–10.12.2026) שחידוש מיזוג SpaceX עשוי לדרוש פער שווי של ~1T$ — דעת אנליסט, אין הסכם/8-K/שינוי הנחיה; ירידה של 4% היא מחיר בלבד. ברירת מחדל NON-CORE (חומרה 7) ללא קוד שדרוג; D2 (OI Q2+Q3/26 ‏‎-56%) ו-D5 (P/E TTM 381) נשארים לתיעוד."
   },
-  {
-   "title": "Tesla Q3 2026 deliveries 486,532",
-   "date": "2026-10-02",
-   "url": "https://electrek.co/2026/10/02/tesla-q3-2026-deliveries-486532/"
-  },
-  {
-   "title": "Tesla Q2 Earnings: Capex Jumped 142%",
-   "date": "2026-07",
-   "url": "https://vestedfinance.com/blog/us-stocks/tesla-q2-earnings-capex-jumped-142-is-the-ai-bet-costing-too-much/"
-  },
-  {
-   "title": "Tesla Q3 2026 update (8-K Ex.99.1)",
-   "date": "2026-10-21",
-   "url": "https://www.sec.gov/Archives/edgar/data/0001318605/000162828026066738/exhibit9914.htm"
-  },
-  {
-   "title": "core/sec/TSLA.json quarterly series (SEC EDGAR companyfacts, fetched 2026-10-17) + core/screen_sec.csv + core/quality_severity.csv",
-   "date": "2026-10-17",
-   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json"
-  },
-  {
-   "title": "core/current_state.json (close, pe_ttm, fcf_yield_ttm)",
-   "date": "2026-10-21",
-   "url": "file:core/current_state.json"
-  },
-  {
-   "title": "SpaceX and Tesla boards form special committees to review merger (TechCrunch)",
-   "date": "2026-10-20",
-   "url": "https://techcrunch.com/2026/10/20/spacex-and-tesla-boards-form-special-committees-to-review-merger/"
-  },
-  {
-   "title": "SpaceX, Tesla form independent committees to explore merger; Musk says deal 'not a certainty' (Stocktwits)",
-   "date": "2026-10-21",
-   "url": "https://stocktwits.com/news-articles/markets/equity/space-x-tesla-form-independent-committees-to-explore-merger-elon-musk-says-deal-not-a-certainty/cZxABS0RBHQ"
-  },
-  {
-   "title": "Tesla-SpaceX Merger Could Face The Biggest Regulatory Risk In China, BofA Warns (Stocktwits)",
-   "date": "2026-10-30",
-   "url": "https://stocktwits.com/news-articles/markets/equity/tesla-spacex-merger-could-face-the-biggest-regulatory-risk-in-china-bof-a-warns/cZULbGrR9cb"
-  },
-  {
-   "title": "Tesla-SpaceX Merger Could Face The Biggest Regulatory Risk In China, BofA Warns (Yahoo Finance)",
-   "date": "2026-10-30",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-merger-could-face-175859489.html"
-  },
-  {
-   "title": "SpaceX and Tesla Stock Plunges Have Wiped About $450 Billion in Value Since the Midterms (AOL)",
-   "date": "2026-11-05",
-   "url": "https://www.aol.com/articles/spacex-tesla-stock-plunges-wiped-210335000.html"
-  },
-  {
-   "title": "Tesla and SpaceX stocks fall after Elon Musk’s election spending fails to stop Democratic sweep (Beinsure)",
-   "date": "2026-11-04",
-   "url": "https://beinsure.com/news/tesla-spacex-stocks-fall-after-elon-musks-election-spending-fails/"
-  },
-  {
-   "title": "Tesla SEC filing 07.12.2026: termination of SpaceX combination discussions (via Yahoo Finance)",
-   "date": "2026-12-07",
-   "url": "https://finance.yahoo.com/markets/stocks/article/tesla-and-spacex-call-off-merger-talks-121204937.html"
-  },
-  {
-   "title": "Tesla filing tsla-20261207 (SEC EDGAR)",
-   "date": "2026-12-07",
-   "url": "https://www.sec.gov/ix?doc=/Archives/edgar/data/0001318605/000162828026077532/tsla-20261207.htm"
-  },
-  {
-   "title": "SpaceX and Tesla walk away from $3.4 trillion merger (Euronews)",
-   "date": "2026-12-07",
-   "url": "https://www.euronews.com/2026/12/07/spacex-and-tesla-walk-away-from-34-trillion-merger"
-  },
-  {
-   "title": "Tesla's Chair Just Threw Cold Water on a Tesla-SpaceX Merger by Christmas (247wallst)",
-   "date": "2026-12-04",
-   "url": "https://247wallst.com/investing/2026/12/04/teslas-chair-just-threw-cold-water-on-a-tesla-spacex-merger-by-christmas/"
-  },
-  {
-   "title": "Tesla Falls 3% as Chair Says No SpaceX Merger Yet (TIKR)",
-   "date": "2026-12-04",
-   "url": "https://www.tikr.com/blog/tesla-falls-3-as-chair-says-no-spacex-merger-yet-we-cannot-guarantee-that-we-will"
-  }
- ],
- "previous_final": "NON-CORE",
- "default_v2": "NON-CORE",
- "override_code": [],
- "override_evidence": "ברירת מחדל NON-CORE (חומרה 7: רווחיות 3, תשואה 3, צמיחה 1) ואין קוד שדרוג. העובדה החדשה: 8-K/הגשה ל-SEC מ-7.12.2026 — הפסקת שיחות המיזוג עם SpaceX על רקע מחלוקת שווי. זה לא D4 (אין פגיעה בפעילות ליבה, אין לקוח שאבד, אין קיצוץ הנחיה) ולא D3; אין הצהרת CFO או שינוי הנחיה שנמצאו. ירידת המחיר לבדה אינה קוד. קיים ממילא: D2 (Q2+Q3/26 רווח תפעולי 1.116B מול 2.547B, ‎-56%) ו-D5 (P/E TTM ‏381, FCF yield ‏0.27%).",
- "trigger": [
-  "חדשות מהותיות רעות: TSLA Stock ‘Definitely Moving Lower’ Without SpaceX Deal, Analyst Warns — CFO Pl"
- ],
- "review_date": "2026-12-08",
- "review_round": "v2",
- "protocol": "v2",
- "checks": [
-  "2026-10-25 v2 re-review (news trigger: SpaceX merger committees): exploration only, no terms/8-K; Q3 D2 already recorded — no new code",
-  "2026-10-31 v2 re-review (news trigger: BofA on China regulatory risk of SpaceX merger): analyst view, no agreement/8-K/regulator action — no new code",
-  "2026-11-06 v2 re-review (news: post-election plunge, investigation pledges): pledges only, no opened probe/8-K found; no new code; stays NON-CORE.",
-  "2026-11-15 weekly: nothing new — no 8-K/opened probe since 06.11; 09.11 San Antonio robotaxi and 06.11 Cybertruck wind-down mid-2027 remarks (Trefis 10.11.2026) are not codes; NHTSA FSD probe dates from 10.2025; no code.",
-  "2026-11-22 weekly: nothing new — SpaceX merger still only talks (reports say it may be announced in Dec; Motley Fool 20.11.2026), no agreement/8-K; no code.",
-  "2026-11-29 weekly: nothing new — SpaceX merger still only talks (no agreement/8-K); November US sales-weakness estimates are third-party, no new quarter; no code.",
-  "2026-12-06 weekly: nothing new — SpaceX merger still in negotiation, \"no terms announced\", no SEC filing (StockAnalysis/CNBC 03.12.2026); no code",
-  "2026-12-08 v2 re-review (news trigger: SpaceX deal / analyst warning): 07.12 SEC filing — merger talks terminated over valuation; no guidance change, no accounting/regulator event; no new code; stays NON-CORE."
- ]
+  "trigger": [
+    "חדשות מהותיות רעות: Tesla Falls 4% as Morgan Stanley Says SpaceX Merger Revival May Need a “$1T Mark"
+  ],
+  "review_date": "2026-12-10",
+  "review_round": "v2",
+  "protocol": "v2",
+  "checks": [
+    "2026-10-25 v2 re-review (news trigger: SpaceX merger committees): exploration only, no terms/8-K; Q3 D2 already recorded — no new code",
+    "2026-10-31 v2 re-review (news trigger: BofA on China regulatory risk of SpaceX merger): analyst view, no agreement/8-K/regulator action — no new code",
+    "2026-11-06 v2 re-review (news: post-election plunge, investigation pledges): pledges only, no opened probe/8-K found; no new code; stays NON-CORE.",
+    "2026-11-15 weekly: nothing new — no 8-K/opened probe since 06.11; 09.11 San Antonio robotaxi and 06.11 Cybertruck wind-down mid-2027 remarks (Trefis 10.11.2026) are not codes; NHTSA FSD probe dates from 10.2025; no code.",
+    "2026-11-22 weekly: nothing new — SpaceX merger still only talks (reports say it may be announced in Dec; Motley Fool 20.11.2026), no agreement/8-K; no code.",
+    "2026-11-29 weekly: nothing new — SpaceX merger still only talks (no agreement/8-K); November US sales-weakness estimates are third-party, no new quarter; no code.",
+    "2026-12-06 weekly: nothing new — SpaceX merger still in negotiation, \"no terms announced\", no SEC filing (StockAnalysis/CNBC 03.12.2026); no code",
+    "2026-12-08 v2 re-review (news trigger: SpaceX deal / analyst warning): 07.12 SEC filing — merger talks terminated over valuation; no guidance change, no accounting/regulator event; no new code; stays NON-CORE.",
+    "2026-12-10 v2 re-review (news: Morgan Stanley on SpaceX merger revival needing a ~$1T market-cap gap, 9-10.12.2026): analyst view after the 7.12 termination; no new 8-K/agreement/guidance; price drop -4% is not a code; stays NON-CORE (default, D2/D5 on record)."
+  ]
 }

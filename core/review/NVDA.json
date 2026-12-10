@@ -1,212 +1,227 @@
 {
- "ticker": "NVDA",
- "excel_status": "CORE",
- "excel_fails": "none",
- "business_quality": "מובילה דומיננטית במאיצי AI עם פלטפורמה מלאה (GPU+CPU+NVLink+רשת+CUDA); Data Center = $89.0B מתוך $96.2B ב-Q2 FY27. חפיר תוכנה ומערכת אקולוגית חזק.",
- "growth": "עבר: הכנסות $26.9B (FY22) → $215.9B (FY26). Q2 FY27 +106% שנתי. קדימה: הנחיית Q3 $108B ±2%; הנהלה צופה FY28 ~+70%; קונצנזוס FY27E $410B, FY28E $695B. | [Q3 FY27, 17.11.2026] הכנסות 115.8B$ מול 57.0B$ (+103%); הנחיית Q4 FY27 ‏130B$ ±3% (כולל שבוע נוסף, ללא הכנסות מחשוב DC מסין).",
- "profitability": "TTM: מרווח גולמי 74.7%, תפעולי 65.2%, נקי 63.7%, ROIC 59.5%. לחץ: עלויות זיכרון — מרווח גולמי צפוי לרדת ל-71-72% ב-Q4 ולהתייצב 72-73% ב-FY28 (הנחיה). | [Q3 FY27] מרווח גולמי GAAP 74.8% (73.4%), רווח תפעולי 77.5B$ מול 36.0B$ (מרווח 66.9%), נקי 65.3B$; הנחיית מרווח גולמי Q4 ‏71–72%.",
- "fcf": "FCF $96.7B ב-FY26 (מ-$60.9B), capex זניח ($6.0B). איכות גבוהה, אבל OCF ($102.7B) נמוך מהרווח הנקי ($120.1B) — הון חוזר/מלאי גדלים. | [Q3 FY27] OCF ‏48.3B$ מול 23.8B$.",
- "balance_sheet": "מזומן $62.6B מול חוב $11.4B, net debt/EBITDA 0.07. אבל: התחייבויות אספקה וקיבולת קפצו ל-$279B (מ-$119B) — מינוף תפעולי מסוכן אם הביקוש ייעצר.",
- "capital_allocation": "מניות מדוללות 25.35B → 24.51B; באיבק $40.1B ב-FY26, הרשאה חדשה של $150B; החזירה 60% מה-FCF השנה. SBC $6.4B — נמוך יחסית להכנסות.",
- "cyclicality": "yes — מוליכים למחצה מחזוריים (FY23: רווח נקי $4.4B מול $9.8B שנה קודם). הרווחים כיום בשיא מונע capex של hyperscalers (~$800B ב-2026); ה-P/E הקדימה הזול נשען על רווחי שיא.",
- "structural_risks": "ריכוזיות: לקוח ישיר אחד = 16% מהכנסות Q2; תלות ב-capex של hyperscalers ובשבבים מותאמים (TPU/Trainium/Maia); הגבלות ייצוא לסין; תלות ב-TSMC/זיכרון; ביקורת IMF על בועת AI.",
- "valuation": "ATTRACTIVE — current_state עדיין מ-20.11 (סגירה 125.81$, P/E TTM 15.8, FCF yield 4.2%); הסגירה האחרונה שאומתה 155.38$ (24.11) => P/E TTM כ-19.5. מול צמיחת הכנסות +103% — לא UNJUSTIFIABLE גם ברווחי שיא.",
- "red_flags": "D3 (5.12.2026): material weaknesses ב-ICFR שהחברה עצמה הודיעה עליהן (NT 10-Q, 4.12.2026); אין להסתמך על חוות דעת ה-ICFR של FY26 ועל בקרות הגילוי של Q1–Q2 FY27; 10-Q של Q3 באיחור. ברקע: חקירת SEC שדווחה כעוסקת בחשבונאות (Reuters 20.11), חקירת ועדה בלתי תלויה, בדיקת משלוחים מפוקחים בטייוואן. דגלים צהובים: רווחי שיא, התחייבויות אספקה, ריכוזיות לקוחות.",
- "final_quality": "WATCH",
- "override": true,
- "reason": "עובדה חדשה מחזקת את D3: ב-NT 10-Q מ-4.12.2026 NVIDIA הודיעה על material weaknesses ב-ICFR (tone at the top, קשרים שלא דווחו) ועל כך שאין להסתמך על חוות דעת ה-ICFR של FY26; אין restatement -> נשאר WATCH (D3).",
- "sources": [
-  {
-   "title": "NVIDIA Q2 FY2027 Earnings Call Transcript",
-   "date": "2026-08-26",
-   "url": "https://app.bigdata.com/documents/51AC2B171CD01000EEBC6B1842CFB481"
+  "ticker": "NVDA",
+  "excel_status": "CORE",
+  "excel_fails": "none",
+  "business_quality": "מובילה דומיננטית במאיצי AI עם פלטפורמה מלאה (GPU+CPU+NVLink+רשת+CUDA); Data Center = $89.0B מתוך $96.2B ב-Q2 FY27. חפיר תוכנה ומערכת אקולוגית חזק.",
+  "growth": "עבר: הכנסות $26.9B (FY22) → $215.9B (FY26). Q2 FY27 +106% שנתי. קדימה: הנחיית Q3 $108B ±2%; הנהלה צופה FY28 ~+70%; קונצנזוס FY27E $410B, FY28E $695B. | [Q3 FY27, 17.11.2026] הכנסות 115.8B$ מול 57.0B$ (+103%); הנחיית Q4 FY27 ‏130B$ ±3% (כולל שבוע נוסף, ללא הכנסות מחשוב DC מסין).",
+  "profitability": "TTM: מרווח גולמי 74.7%, תפעולי 65.2%, נקי 63.7%, ROIC 59.5%. לחץ: עלויות זיכרון — מרווח גולמי צפוי לרדת ל-71-72% ב-Q4 ולהתייצב 72-73% ב-FY28 (הנחיה). | [Q3 FY27] מרווח גולמי GAAP 74.8% (73.4%), רווח תפעולי 77.5B$ מול 36.0B$ (מרווח 66.9%), נקי 65.3B$; הנחיית מרווח גולמי Q4 ‏71–72%.",
+  "fcf": "FCF $96.7B ב-FY26 (מ-$60.9B), capex זניח ($6.0B). איכות גבוהה, אבל OCF ($102.7B) נמוך מהרווח הנקי ($120.1B) — הון חוזר/מלאי גדלים. | [Q3 FY27] OCF ‏48.3B$ מול 23.8B$.",
+  "balance_sheet": "מזומן $62.6B מול חוב $11.4B, net debt/EBITDA 0.07. אבל: התחייבויות אספקה וקיבולת קפצו ל-$279B (מ-$119B) — מינוף תפעולי מסוכן אם הביקוש ייעצר.",
+  "capital_allocation": "מניות מדוללות 25.35B → 24.51B; באיבק $40.1B ב-FY26, הרשאה חדשה של $150B; החזירה 60% מה-FCF השנה. SBC $6.4B — נמוך יחסית להכנסות.",
+  "cyclicality": "yes — מוליכים למחצה מחזוריים (FY23: רווח נקי $4.4B מול $9.8B שנה קודם). הרווחים כיום בשיא מונע capex של hyperscalers (~$800B ב-2026); ה-P/E הקדימה הזול נשען על רווחי שיא.",
+  "structural_risks": "ריכוזיות: לקוח ישיר אחד = 16% מהכנסות Q2; תלות ב-capex של hyperscalers ובשבבים מותאמים (TPU/Trainium/Maia); הגבלות ייצוא לסין; תלות ב-TSMC/זיכרון; ביקורת IMF על בועת AI.",
+  "valuation": "ATTRACTIVE — current_state עדיין מ-20.11 (סגירה 125.81$, P/E TTM 15.8, FCF yield 4.2%); הסגירה האחרונה שאומתה 155.38$ (24.11) => P/E TTM כ-19.5. מול צמיחת הכנסות +103% — לא UNJUSTIFIABLE גם ברווחי שיא.",
+  "red_flags": "D3 (5.12.2026): material weaknesses ב-ICFR שהחברה עצמה הודיעה עליהן (NT 10-Q, 4.12.2026); אין להסתמך על חוות דעת ה-ICFR של FY26 ועל בקרות הגילוי של Q1–Q2 FY27; 10-Q של Q3 באיחור. ברקע: חקירת SEC שדווחה כעוסקת בחשבונאות (Reuters 20.11), חקירת ועדה בלתי תלויה, בדיקת משלוחים מפוקחים בטייוואן. דגלים צהובים: רווחי שיא, התחייבויות אספקה, ריכוזיות לקוחות. | 9.12.2026: 10-Q של Q3 FY27 הוגש (במועד ההארכה) — ללא restatement, הכנסות 115.8B כפי שדווח; material weaknesses אושרו (tone at the top, קשרי ניגוד עניינים לא מדווחים, דיווחי whistleblower שלא הוסלמו); בקרות הגילוי לא אפקטיביות ל-25.10.2026; 8 תביעות בעלי מניות; חקירות SEC/DOJ/Commerce; קנסות ייצוא 'reasonably possible and could be material'. משכורת הואנג הוקטנה ל-1$ עד FY28 (8-K, 7.12).",
+  "final_quality": "WATCH",
+  "override": true,
+  "reason": "WATCH stays (D3): the delayed 10-Q (9.12.2026) confirmed the ICFR material weaknesses with no restatement and no change to reported numbers or guidance; the $1 salary is a pay decision, not a code.",
+  "sources": [
+    {
+      "title": "NVIDIA Q2 FY2027 Earnings Call Transcript",
+      "date": "2026-08-26",
+      "url": "https://app.bigdata.com/documents/51AC2B171CD01000EEBC6B1842CFB481"
+    },
+    {
+      "title": "NVIDIA 10-Q Q2 FY2027",
+      "date": "2026-08-26",
+      "url": "https://app.bigdata.com/documents/4734F692B2C7B74F70FF221E891A31C6"
+    },
+    {
+      "title": "NVIDIA Q2 FY2027 press release",
+      "date": "2026-08-26",
+      "url": "https://app.bigdata.com/documents/A02E7F9F785D2A2ABE493DDE9483AE6A"
+    },
+    {
+      "title": "Globe and Mail: one direct customer 16% of Q2 revenue",
+      "date": "2026-10-13",
+      "url": "https://app.bigdata.com/documents/541F29B0FE3175253F33D0EE65014096"
+    },
+    {
+      "title": "Benzinga: $150B buyback, valuation",
+      "date": "2026-10-02",
+      "url": "https://app.bigdata.com/documents/8ED8C9A7B13A3F3189C29BCEFC9C5E1C"
+    },
+    {
+      "title": "Morningstar: Tech Q3 — semis lack capex cushion",
+      "date": "2026-10-12",
+      "url": "https://app.bigdata.com/documents/05D8775B7F4D2D1EACE3A65EDB1F52E4"
+    },
+    {
+      "title": "SEC EDGAR companyfacts NVDA (core/sec/NVDA.json, fetched 2026-10-24) — quarterly series used for D1/D2/D3",
+      "date": "2026-10-24",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json"
+    },
+    {
+      "title": "Nvidia Stock News (Oct 21, 2026) — Reuters report on $35B Chinese orders for RTX PRO 5500, export-control status",
+      "date": "2026-10-21",
+      "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-october-21-2026/"
+    },
+    {
+      "title": "Nvidia's China AI-Chip Share Falls as Huawei Closes Gap (US News/Reuters)",
+      "date": "2026-10-12",
+      "url": "https://money.usnews.com/investing/news/articles/2026-10-12/nvidias-china-ai-chip-share-falls-as-huawei-closes-gap-report-finds"
+    },
+    {
+      "title": "Nvidia Just Had Its Worst Day Since DeepSeek (24/7 Wall St.) — sector selloff, guide $108B unchanged, report 17.11",
+      "date": "2026-11-06",
+      "url": "https://247wallst.com/investing/2026/11/06/nvidia-just-had-its-worst-day-since-deepseek-losing-about-450-billion/"
+    },
+    {
+      "title": "NVIDIA rebounds as lawmakers call Jensen Huang to closed-door briefing (Yahoo Finance)",
+      "date": "2026-11-06",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stocks-rebound-6-78-165211819.html"
+    },
+    {
+      "title": "Nvidia faces certified class action over crypto revenue disclosures (The Block)",
+      "date": "2026-03-26",
+      "url": "https://www.theblock.co/news/regulation/2026-03-26-nvidia-faces-certified-class-action-over-crypto-revenue-disclosures-395248"
+    },
+    {
+      "title": "Senators Seek Probe of Huang's AI Chip Remarks After Super Micro Smuggling Charges (Rallies)",
+      "date": "2026-03-24",
+      "url": "https://rallies.ai/news/senators-seek-probe-of-huangs-2-ton-ai-chip-remarks-after-super-micro-smuggling-charges"
+    },
+    {
+      "title": "NVIDIA Announces CEO Transition (8-K exhibit, GlobeNewswire)",
+      "date": "2026-11-12",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm"
+    },
+    {
+      "title": "Al Jazeera: Nvidia CEO Jensen Huang resigns amid spy scandal and market loss",
+      "date": "2026-11-12",
+      "url": "https://www.aljazeera.com/news/2026/11/12/ai-titan-jensen-huang-out-as-nvidia-ceo"
+    },
+    {
+      "title": "NBC News: Nvidia CEO Jensen Huang resigns",
+      "date": "2026-11-12",
+      "url": "https://www.nbcnews.com/tech/tech-news/nvidia-ceo-jensen-huang-resigns-reports-extramarital-relationships-rcna608402"
+    },
+    {
+      "title": "Nvidia cut its Intel stake by a quarter and sold more than half its Nokia shares, 13F shows (MLQ)",
+      "date": "2026-11",
+      "url": "https://mlq.ai/news/nvidia-cut-its-intel-stake-by-a-quarter-and-sold-more-than-half-its-nokia-shares-while-adding-spacex-13f-shows/"
+    },
+    {
+      "title": "NOK Slides After-Hours: Nvidia Dumps More Than Half Its Nokia Stake (Yahoo/Stocktwits)",
+      "date": "2026-11",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nok-slides-hours-nvidia-dumps-020414079.html"
+    },
+    {
+      "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
+      "date": "2026-11-17",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
+    },
+    {
+      "title": "SEC reportedly investigating Nvidia amid Huang exit (TechCrunch, citing WSJ)",
+      "date": "2026-11-17",
+      "url": "https://techcrunch.com/2026/11/17/sec-reportedly-investigating-nvidia-amid-huang-exit/"
+    },
+    {
+      "title": "Reuters exclusive: US SEC's Nvidia probe is examining potential accounting issues, sources say (via Investing.com)",
+      "date": "2026-11-20",
+      "url": "https://www.investing.com/news/economy-news/exclusiveus-secs-nvidia-probe-is-examining-potential-accounting-issues-sources-say-5042460"
+    },
+    {
+      "title": "Bloomberg: Wall Street Regulator Probes Nvidia Accounting, Reuters Says",
+      "date": "2026-11-20",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-20/wall-street-regulator-probing-nvidia-s-accounting-reuters-says"
+    },
+    {
+      "title": "Motley Fool: After its worst week in 18 years, Nvidia now faces an SEC investigation",
+      "date": "2026-11-21",
+      "url": "https://www.fool.com/investing/2026/11/21/after-its-worst-week-in-18-years-nvidia-now-faces-an-sec-investigation-what-it-means-for-investors/"
+    },
+    {
+      "title": "EDGAR submissions NVDA (8-K 12.11 item 5.02, 8-K 17.11 item 2.02; no 10-Q Q3 yet), checked",
+      "date": "2026-11-22",
+      "url": "https://data.sec.gov/submissions/CIK0001045810.json"
+    },
+    {
+      "title": "Morgan Lewis: Commerce targets remote access to advanced semiconductors (BIS IFR, effective 19.11.2026)",
+      "date": "2026-11-18",
+      "url": "https://www.morganlewis.com/pubs/2026/11/commerce-targets-remote-access-to-advanced-semiconductors-in-new-interim-final-rule"
+    },
+    {
+      "title": "NVIDIA 8-K: Board Reinstates Jensen Huang as President and CEO (press release ex.99)",
+      "date": "2026-11-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm"
+    },
+    {
+      "title": "Chip Dispatch: Trump floats Nvidia stake ('probably not too late') and Huang pardon",
+      "date": "2026-11-25",
+      "url": "https://chipdispatch.com/articles/trump-floats-nvidia-stake-and-huang-pardon-as-senate-hearing-nears"
+    },
+    {
+      "title": "FourWeekMBA: Nvidia holds its 10-Q after 9 same-day filings; due Dec. 4 (UBS: delay related to investigation)",
+      "date": "2026-11-18",
+      "url": "https://fourweekmba.com/ai-nvidia-holds-its-10-q-after-9-same-day-filings-due-dec-4/"
+    },
+    {
+      "title": "Digital Today: Nvidia delays quarterly report filing (updated 25.11)",
+      "date": "2026-11-25",
+      "url": "https://www.digitaltoday.co.kr/en/view/127763/nvidia-delays-quarterly-report-filing-sparking-wall-street-focus-on-risk-disclosures"
+    },
+    {
+      "title": "Motley Fool: Stock market today Nov 24 — NVDA -5.86% to $155.38 after +31.5%",
+      "date": "2026-11-24",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/24/stock-market-today-nov-24-nvidia-gives-back-usd240-billion-in-market-value-despite-wall-street-upgrade-signaling-29-upside/"
+    },
+    {
+      "title": "Yahoo Finance: Scott Bessent says acquiring stake in Nvidia 'not on the table'",
+      "date": "2025",
+      "url": "https://finance.yahoo.com/news/scott-bessent-says-acquiring-stake-233157635.html"
+    },
+    {
+      "title": "NVIDIA Form 12b-25 (NT 10-Q) for quarter ended 25.10.2026 — material weaknesses in ICFR, FY26 ICFR opinion no longer to be relied upon",
+      "date": "2026-12-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
+    },
+    {
+      "url": "https://www.benzinga.com/markets/tech/26/12/64020513/nvidias-delayed-10-q-is-in-control-lapses-eight-lawsuits-1-ceo-salary-and-more",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://stockanalysis.com/news/nvidia-cuts-jensen-huang-salary-to-1/",
+      "date": "2026-12-09"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+      "date": "2026-12-09",
+      "note": "10-Q Q3 FY27"
+    }
+  ],
+  "previous_final": "WATCH",
+  "default_v2": "CORE",
+  "override_code": [
+    "D3"
+  ],
+  "override_evidence": {
+    "D-checks": "אין קוד. D2 (EDGAR, Q1+Q2 FY27 מול Q1+Q2 FY26): הכנסות 177,836M מול 90,805M (+95.8%), רווח תפעולי 117,270M מול 50,078M (+134%), מרווח 65.9% מול 55.1% (+10.8pp) — לא חל. D3: FCF רבעוני חיובי 4/4 (22.1/34.9/48.6/21.4B), ND/EBITDA 0.05, מניות מדוללות 25,070M→24,514M FY23–FY26 (-0.7%/שנה) — לא חל. D1: מאיצי AI/GPU אינם ברשימה הסגורה (semicap/memory) — לא הופעל, עקבי עם AMD/AVGO/TSM; לתיעוד: מרווח תפעולי FY26 60.4% מול ממוצע FY21–FY25 39.3% = 1.54x — אם נועם יחליט שמוליכים למחצה (לא רק semicap/memory) נחשבים מחזוריים, D1 יתקיים ו-NVDA תעבור ל-WATCH (אותה שאלה פתוחה כמו TSM). D4: חדשות 20.10.2026 (Reuters: הזמנות סיניות של ~35B$ ל-RTX PRO 5500; מגבלות ייצוא קיימות על B300/H200) — אין רגולציה חדשה שנחקקה בתאריך מוגדר ואין קיצוץ הנחיה; לא חל. D5: לא (P/E TTM 26.6 מול צמיחת הכנסות +96%).",
+    "news-2026-11-13": "אין קוד. 12.11.2026 (הודעת NVIDIA/8-K, GlobeNewswire): ג'נסן הואנג התפטר מתפקידי נשיא, מנכ\"ל וחבר דירקטוריון בתוקף מיידי בעקבות פרשה אישית (רומן עם Alice Huang הקשורה ל-Megaspeed, חשד ריגול); Colette Kress (CFO) מנכ\"לית זמנית, Harvey Jones יו\"ר. החקירות (FBI, קונגרס, חקירה פנימית) עוסקות בהתנהלות האישית של הואנג ולא בדיווח הכספי — אין חקירת רגולטור בחשבונאות, אין restatement, אין material weakness -> לא D3. אין קיצוץ הנחיה (הדירקטוריון: הפעילות, התחייבויות ללקוחות ומפת הדרכים ממשיכות; דוח Q3 FY27 כמתוכנן 17.11.2026), אין אובדן לקוח ואין רגולציה חדשה -> לא D4. עזיבת מנכ\"ל = 'איכות הנהלה', שאינה קוד מותר; ירידת מחיר (~-10% ב-12.11) ו-9 הורדות המלצה אינן קוד. D2/D3 הכמותיים ללא שינוי מ-10.11 (אין דוח חדש).",
+    "D3-2026-11-22": "D3 חל: 'regulator investigation into accounting'. עובדות: (1) WSJ, 17.11.2026 (דרך TechCrunch/Reuters): ה-SEC פתחה חקירה אזרחית האם הגילויים של Nvidia הטעו משקיעים; ה-SEC סירבה להגיב. (2) Reuters exclusive, 20.11.2026 (Prentice/Alper, שני מקורות שתודרכו): צוות האכיפה של ה-SEC בוחן 'potential accounting issues' בחברה; הנושאים המדויקים ומועד הפתיחה לא ידועים; SEC סירבה להגיב, Nvidia לא הגיבה. (3) EDGAR עד 22.11: 8-K רק 12.11 (פריט 5.02) ו-17.11 (פריט 2.02, דוח Q3); אין 8-K על חקירה; 10-Q של Q3 FY27 טרם הוגש. הודעת Q3 מזכירה 'ongoing investigation by an independent committee' של הדירקטוריון בלי פירוט. זו אינה ירידת מחיר (-14% ב-20.11, -23% בשבוע) ולא הורדות אנליסטים — זה אירוע מתוארך ממקור (Reuters) שמכוסה ברשימת D3. הסתייגות: החקירה לא מאושרת רשמית; אם ה-10-Q/החברה יפריכו שהחקירה נוגעת לחשבונאות, או שה-SEC תסגור אותה — הקוד יבוטל (re-review). אחרי D3: WATCH.",
+    "D-checks-2026-11-22": "D2 לא (Q2+Q3 FY27 מול Q2+Q3 FY26): הכנסות 212.0B מול 103.7B (+104%), רווח תפעולי 141.2B מול 64.5B (+119%), מרווח 66.6% מול 62.1% (+4.5pp). מקור: EDGAR (Q2) + הודעת Q3 17.11.2026. D3-FCF/חוב/דילול לא (OCF Q3 48.3B; net cash). D4: כלל ה-IFR של BIS על remote access (בתוקף 19.11.2026) — רגולציה שנחקקה, אבל אין קיצוץ הנחיה או נתון השפעה (הנחיית Q4 130B כבר ללא סין) -> לא D4 כעת. D1: עדיין לא ברשימה הסגורה (1.54x, שאלה פתוחה). D5 לא (P/E TTM 15.8).",
+    "D3-2026-11-25": "D3 נשאר (אין עובדה חדשה שמבטלת): חקירת ה-SEC שמדווחת כעוסקת בחשבונאות (WSJ 17.11, Reuters 20.11.2026) לא אושרה, לא הופרכה ולא נסגרה. 8-K מ-23.11.2026 (השבת ג'נסן הואנג לתפקיד נשיא ומנכ\"ל, החלטת דירקטוריון פה אחד) לא מזכיר את ה-SEC: 'NVIDIA will continue to cooperate with ongoing government investigations and inquiries', וחקירת הוועדה הבלתי תלויה 'will proceed to conclusion' בלי ממצאים. ה-10-Q של Q3 FY27 עדיין לא הוגש (המועד האחרון 4.12.2026; לפי UBS ההנהלה קשרה את העיכוב לחקירה), כך שאין גילוי שמבטל את החשש. חזרת המנכ\"ל = איכות הנהלה, שאינה קוד. דברי טראמפ (NY Post, דיווח 25.11.2026) ש'probably not too late' לממשלה לקחת חלק בבעלות: הרהור בלבד, בלי הצעה, הסכם או 8-K, ובסנט אמר בעבר 'not on the table' -> אינו D3 (דילול) ואינו D4. התזוזה (+31% ב-23.11, -5.9% ב-24.11) היא מחיר בלבד.",
+    "D-checks-2026-11-25": "D2 לא חל (Q2+Q3 FY27 מול Q2+Q3 FY26; Q2 מ-EDGAR, Q3 מהודעת התוצאות 17.11, כי ה-10-Q טרם הוגש): הכנסות 212.0B מול 103.7B (+104%), רווח תפעולי 141.2B מול 64.5B (+119%), מרווח 66.6% מול 62.1%. D3 כמותי לא חל: FCF רבעוני חיובי (Q2 FY27 ‏24.1-2.7=21.4B; OCF Q3 ‏48.3B), net cash, מניות מדוללות יורדות. D1: n/a ברשימה הסגורה (1.54x, שאלה פתוחה). D4: אין קיצוץ הנחיה (Q4 ‏130B$ ±3%). D5 לא.",
+    "D3-2026-12-05": "D3 מתחזק ועכשיו מאושר בדיווח רשמי: NT 10-Q (טופס 12b-25) שהוגש ל-SEC ב-4.12.2026 — NVIDIA זיהתה material weaknesses בבקרה הפנימית על הדיווח הכספי (ICFR): (1) סביבת בקרה לא אפקטיבית — 'senior management failed to set an appropriate tone at the top'; (2) הנהלה בכירה לא דיווחה על קשרים לפי מדיניות ניגוד העניינים, ולכן מידע לא הגיע לאנשי הדיווח הכספי/ועדת הגילוי (כולל לגבי גילוי צד קשור); (3) דיווחים לקו ה-Speak Up לא הוסלמו. ב-3.12.2026, אחרי דיון עם ועדת הביקורת: אסור עוד להסתמך על מסקנת ההנהלה לגבי אפקטיביות ה-ICFR ב-10-K של FY26 (25.1.2026), על חוות הדעת של PwC לגבי ה-ICFR, ועל מסקנות בקרות הגילוי ב-10-Q של Q1 ו-Q2 FY27. החברה מציינת שאין misstatement בדוחות שפורסמו (אין restatement של המספרים). בנוסף: בדיקה מחודשת של משלוחי מוצרים מפוקחים בטייוואן לעמידה בכללי ייצוא 'and any associated accounting' ובחינה מחודשת של גילויים אחרי שימועים בקונגרס; ה-10-Q יוגש בתוך תקופת ההארכה (עד 5 ימים, ~9.12). material weakness מופיע במפורש ברשימת D3 -> D3 נשאר (ראיה ישירה, לא רק דיווח עיתונאי). קוד אחד (D3) -> WATCH; אין D2/D4/D5 נוספים שיורידו ל-NON-CORE.",
+    "D-checks-2026-12-05": "D2 לא חל (אין רבעון חדש; Q2+Q3 FY27 מול Q2+Q3 FY26: הכנסות +104%, רווח תפעולי +119%). D3 כמותי לא חל (FCF חיובי, net cash, מניות יורדות). D4: הבדיקה בטייוואן עלולה להוביל לקנסות ייצוא, אבל אין עדיין החלטה/קנס/קיצוץ הנחיה מתוארך -> לא D4 כעת. D5 לא.",
+    "news-2026-12-10": "D3 נשאר: 10-Q של Q3 FY27 הוגש 9.12.2026 (Benzinga/StockAnalysis 9.12) — material weaknesses ב-ICFR מאושרים, חוות דעת PwC על ICFR של FY26 לא להסתמכות, בקרות גילוי לא אפקטיביות ל-25.10.2026; אין restatement, הכנסות Q3 ‏115.8B ללא שינוי, אין שינוי הנחיה (Q4 ‏130B ±3%). משכורת 1$ (8-K 7.12) — לא קוד. D2 לא (הכנסות +103%). D4: קנסות ייצוא אפשריים — טרם נקבעו, לא אירוע מוגדר. D5 לא."
   },
-  {
-   "title": "NVIDIA 10-Q Q2 FY2027",
-   "date": "2026-08-26",
-   "url": "https://app.bigdata.com/documents/4734F692B2C7B74F70FF221E891A31C6"
-  },
-  {
-   "title": "NVIDIA Q2 FY2027 press release",
-   "date": "2026-08-26",
-   "url": "https://app.bigdata.com/documents/A02E7F9F785D2A2ABE493DDE9483AE6A"
-  },
-  {
-   "title": "Globe and Mail: one direct customer 16% of Q2 revenue",
-   "date": "2026-10-13",
-   "url": "https://app.bigdata.com/documents/541F29B0FE3175253F33D0EE65014096"
-  },
-  {
-   "title": "Benzinga: $150B buyback, valuation",
-   "date": "2026-10-02",
-   "url": "https://app.bigdata.com/documents/8ED8C9A7B13A3F3189C29BCEFC9C5E1C"
-  },
-  {
-   "title": "Morningstar: Tech Q3 — semis lack capex cushion",
-   "date": "2026-10-12",
-   "url": "https://app.bigdata.com/documents/05D8775B7F4D2D1EACE3A65EDB1F52E4"
-  },
-  {
-   "title": "SEC EDGAR companyfacts NVDA (core/sec/NVDA.json, fetched 2026-10-24) — quarterly series used for D1/D2/D3",
-   "date": "2026-10-24",
-   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json"
-  },
-  {
-   "title": "Nvidia Stock News (Oct 21, 2026) — Reuters report on $35B Chinese orders for RTX PRO 5500, export-control status",
-   "date": "2026-10-21",
-   "url": "https://www.heygotrade.com/en/news/nvidia-nvda-stock-news-october-21-2026/"
-  },
-  {
-   "title": "Nvidia's China AI-Chip Share Falls as Huawei Closes Gap (US News/Reuters)",
-   "date": "2026-10-12",
-   "url": "https://money.usnews.com/investing/news/articles/2026-10-12/nvidias-china-ai-chip-share-falls-as-huawei-closes-gap-report-finds"
-  },
-  {
-   "title": "Nvidia Just Had Its Worst Day Since DeepSeek (24/7 Wall St.) — sector selloff, guide $108B unchanged, report 17.11",
-   "date": "2026-11-06",
-   "url": "https://247wallst.com/investing/2026/11/06/nvidia-just-had-its-worst-day-since-deepseek-losing-about-450-billion/"
-  },
-  {
-   "title": "NVIDIA rebounds as lawmakers call Jensen Huang to closed-door briefing (Yahoo Finance)",
-   "date": "2026-11-06",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stocks-rebound-6-78-165211819.html"
-  },
-  {
-   "title": "Nvidia faces certified class action over crypto revenue disclosures (The Block)",
-   "date": "2026-03-26",
-   "url": "https://www.theblock.co/news/regulation/2026-03-26-nvidia-faces-certified-class-action-over-crypto-revenue-disclosures-395248"
-  },
-  {
-   "title": "Senators Seek Probe of Huang's AI Chip Remarks After Super Micro Smuggling Charges (Rallies)",
-   "date": "2026-03-24",
-   "url": "https://rallies.ai/news/senators-seek-probe-of-huangs-2-ton-ai-chip-remarks-after-super-micro-smuggling-charges"
-  },
-  {
-   "title": "NVIDIA Announces CEO Transition (8-K exhibit, GlobeNewswire)",
-   "date": "2026-11-12",
-   "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm"
-  },
-  {
-   "title": "Al Jazeera: Nvidia CEO Jensen Huang resigns amid spy scandal and market loss",
-   "date": "2026-11-12",
-   "url": "https://www.aljazeera.com/news/2026/11/12/ai-titan-jensen-huang-out-as-nvidia-ceo"
-  },
-  {
-   "title": "NBC News: Nvidia CEO Jensen Huang resigns",
-   "date": "2026-11-12",
-   "url": "https://www.nbcnews.com/tech/tech-news/nvidia-ceo-jensen-huang-resigns-reports-extramarital-relationships-rcna608402"
-  },
-  {
-   "title": "Nvidia cut its Intel stake by a quarter and sold more than half its Nokia shares, 13F shows (MLQ)",
-   "date": "2026-11",
-   "url": "https://mlq.ai/news/nvidia-cut-its-intel-stake-by-a-quarter-and-sold-more-than-half-its-nokia-shares-while-adding-spacex-13f-shows/"
-  },
-  {
-   "title": "NOK Slides After-Hours: Nvidia Dumps More Than Half Its Nokia Stake (Yahoo/Stocktwits)",
-   "date": "2026-11",
-   "url": "https://finance.yahoo.com/markets/stocks/articles/nok-slides-hours-nvidia-dumps-020414079.html"
-  },
-  {
-   "title": "NVIDIA Announces Financial Results for Third Quarter Fiscal 2027",
-   "date": "2026-11-17",
-   "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/"
-  },
-  {
-   "title": "SEC reportedly investigating Nvidia amid Huang exit (TechCrunch, citing WSJ)",
-   "date": "2026-11-17",
-   "url": "https://techcrunch.com/2026/11/17/sec-reportedly-investigating-nvidia-amid-huang-exit/"
-  },
-  {
-   "title": "Reuters exclusive: US SEC's Nvidia probe is examining potential accounting issues, sources say (via Investing.com)",
-   "date": "2026-11-20",
-   "url": "https://www.investing.com/news/economy-news/exclusiveus-secs-nvidia-probe-is-examining-potential-accounting-issues-sources-say-5042460"
-  },
-  {
-   "title": "Bloomberg: Wall Street Regulator Probes Nvidia Accounting, Reuters Says",
-   "date": "2026-11-20",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-20/wall-street-regulator-probing-nvidia-s-accounting-reuters-says"
-  },
-  {
-   "title": "Motley Fool: After its worst week in 18 years, Nvidia now faces an SEC investigation",
-   "date": "2026-11-21",
-   "url": "https://www.fool.com/investing/2026/11/21/after-its-worst-week-in-18-years-nvidia-now-faces-an-sec-investigation-what-it-means-for-investors/"
-  },
-  {
-   "title": "EDGAR submissions NVDA (8-K 12.11 item 5.02, 8-K 17.11 item 2.02; no 10-Q Q3 yet), checked",
-   "date": "2026-11-22",
-   "url": "https://data.sec.gov/submissions/CIK0001045810.json"
-  },
-  {
-   "title": "Morgan Lewis: Commerce targets remote access to advanced semiconductors (BIS IFR, effective 19.11.2026)",
-   "date": "2026-11-18",
-   "url": "https://www.morganlewis.com/pubs/2026/11/commerce-targets-remote-access-to-advanced-semiconductors-in-new-interim-final-rule"
-  },
-  {
-   "title": "NVIDIA 8-K: Board Reinstates Jensen Huang as President and CEO (press release ex.99)",
-   "date": "2026-11-23",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nov23pressrelease.htm"
-  },
-  {
-   "title": "Chip Dispatch: Trump floats Nvidia stake ('probably not too late') and Huang pardon",
-   "date": "2026-11-25",
-   "url": "https://chipdispatch.com/articles/trump-floats-nvidia-stake-and-huang-pardon-as-senate-hearing-nears"
-  },
-  {
-   "title": "FourWeekMBA: Nvidia holds its 10-Q after 9 same-day filings; due Dec. 4 (UBS: delay related to investigation)",
-   "date": "2026-11-18",
-   "url": "https://fourweekmba.com/ai-nvidia-holds-its-10-q-after-9-same-day-filings-due-dec-4/"
-  },
-  {
-   "title": "Digital Today: Nvidia delays quarterly report filing (updated 25.11)",
-   "date": "2026-11-25",
-   "url": "https://www.digitaltoday.co.kr/en/view/127763/nvidia-delays-quarterly-report-filing-sparking-wall-street-focus-on-risk-disclosures"
-  },
-  {
-   "title": "Motley Fool: Stock market today Nov 24 — NVDA -5.86% to $155.38 after +31.5%",
-   "date": "2026-11-24",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/11/24/stock-market-today-nov-24-nvidia-gives-back-usd240-billion-in-market-value-despite-wall-street-upgrade-signaling-29-upside/"
-  },
-  {
-   "title": "Yahoo Finance: Scott Bessent says acquiring stake in Nvidia 'not on the table'",
-   "date": "2025",
-   "url": "https://finance.yahoo.com/news/scott-bessent-says-acquiring-stake-233157635.html"
-  },
-  {
-   "title": "NVIDIA Form 12b-25 (NT 10-Q) for quarter ended 25.10.2026 — material weaknesses in ICFR, FY26 ICFR opinion no longer to be relied upon",
-   "date": "2026-12-04",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm"
-  }
- ],
- "previous_final": "WATCH",
- "default_v2": "CORE",
- "override_code": [
-  "D3"
- ],
- "override_evidence": {
-  "D-checks": "אין קוד. D2 (EDGAR, Q1+Q2 FY27 מול Q1+Q2 FY26): הכנסות 177,836M מול 90,805M (+95.8%), רווח תפעולי 117,270M מול 50,078M (+134%), מרווח 65.9% מול 55.1% (+10.8pp) — לא חל. D3: FCF רבעוני חיובי 4/4 (22.1/34.9/48.6/21.4B), ND/EBITDA 0.05, מניות מדוללות 25,070M→24,514M FY23–FY26 (-0.7%/שנה) — לא חל. D1: מאיצי AI/GPU אינם ברשימה הסגורה (semicap/memory) — לא הופעל, עקבי עם AMD/AVGO/TSM; לתיעוד: מרווח תפעולי FY26 60.4% מול ממוצע FY21–FY25 39.3% = 1.54x — אם נועם יחליט שמוליכים למחצה (לא רק semicap/memory) נחשבים מחזוריים, D1 יתקיים ו-NVDA תעבור ל-WATCH (אותה שאלה פתוחה כמו TSM). D4: חדשות 20.10.2026 (Reuters: הזמנות סיניות של ~35B$ ל-RTX PRO 5500; מגבלות ייצוא קיימות על B300/H200) — אין רגולציה חדשה שנחקקה בתאריך מוגדר ואין קיצוץ הנחיה; לא חל. D5: לא (P/E TTM 26.6 מול צמיחת הכנסות +96%).",
-  "news-2026-11-13": "אין קוד. 12.11.2026 (הודעת NVIDIA/8-K, GlobeNewswire): ג'נסן הואנג התפטר מתפקידי נשיא, מנכ\"ל וחבר דירקטוריון בתוקף מיידי בעקבות פרשה אישית (רומן עם Alice Huang הקשורה ל-Megaspeed, חשד ריגול); Colette Kress (CFO) מנכ\"לית זמנית, Harvey Jones יו\"ר. החקירות (FBI, קונגרס, חקירה פנימית) עוסקות בהתנהלות האישית של הואנג ולא בדיווח הכספי — אין חקירת רגולטור בחשבונאות, אין restatement, אין material weakness -> לא D3. אין קיצוץ הנחיה (הדירקטוריון: הפעילות, התחייבויות ללקוחות ומפת הדרכים ממשיכות; דוח Q3 FY27 כמתוכנן 17.11.2026), אין אובדן לקוח ואין רגולציה חדשה -> לא D4. עזיבת מנכ\"ל = 'איכות הנהלה', שאינה קוד מותר; ירידת מחיר (~-10% ב-12.11) ו-9 הורדות המלצה אינן קוד. D2/D3 הכמותיים ללא שינוי מ-10.11 (אין דוח חדש).",
-  "D3-2026-11-22": "D3 חל: 'regulator investigation into accounting'. עובדות: (1) WSJ, 17.11.2026 (דרך TechCrunch/Reuters): ה-SEC פתחה חקירה אזרחית האם הגילויים של Nvidia הטעו משקיעים; ה-SEC סירבה להגיב. (2) Reuters exclusive, 20.11.2026 (Prentice/Alper, שני מקורות שתודרכו): צוות האכיפה של ה-SEC בוחן 'potential accounting issues' בחברה; הנושאים המדויקים ומועד הפתיחה לא ידועים; SEC סירבה להגיב, Nvidia לא הגיבה. (3) EDGAR עד 22.11: 8-K רק 12.11 (פריט 5.02) ו-17.11 (פריט 2.02, דוח Q3); אין 8-K על חקירה; 10-Q של Q3 FY27 טרם הוגש. הודעת Q3 מזכירה 'ongoing investigation by an independent committee' של הדירקטוריון בלי פירוט. זו אינה ירידת מחיר (-14% ב-20.11, -23% בשבוע) ולא הורדות אנליסטים — זה אירוע מתוארך ממקור (Reuters) שמכוסה ברשימת D3. הסתייגות: החקירה לא מאושרת רשמית; אם ה-10-Q/החברה יפריכו שהחקירה נוגעת לחשבונאות, או שה-SEC תסגור אותה — הקוד יבוטל (re-review). אחרי D3: WATCH.",
-  "D-checks-2026-11-22": "D2 לא (Q2+Q3 FY27 מול Q2+Q3 FY26): הכנסות 212.0B מול 103.7B (+104%), רווח תפעולי 141.2B מול 64.5B (+119%), מרווח 66.6% מול 62.1% (+4.5pp). מקור: EDGAR (Q2) + הודעת Q3 17.11.2026. D3-FCF/חוב/דילול לא (OCF Q3 48.3B; net cash). D4: כלל ה-IFR של BIS על remote access (בתוקף 19.11.2026) — רגולציה שנחקקה, אבל אין קיצוץ הנחיה או נתון השפעה (הנחיית Q4 130B כבר ללא סין) -> לא D4 כעת. D1: עדיין לא ברשימה הסגורה (1.54x, שאלה פתוחה). D5 לא (P/E TTM 15.8).",
-  "D3-2026-11-25": "D3 נשאר (אין עובדה חדשה שמבטלת): חקירת ה-SEC שמדווחת כעוסקת בחשבונאות (WSJ 17.11, Reuters 20.11.2026) לא אושרה, לא הופרכה ולא נסגרה. 8-K מ-23.11.2026 (השבת ג'נסן הואנג לתפקיד נשיא ומנכ\"ל, החלטת דירקטוריון פה אחד) לא מזכיר את ה-SEC: 'NVIDIA will continue to cooperate with ongoing government investigations and inquiries', וחקירת הוועדה הבלתי תלויה 'will proceed to conclusion' בלי ממצאים. ה-10-Q של Q3 FY27 עדיין לא הוגש (המועד האחרון 4.12.2026; לפי UBS ההנהלה קשרה את העיכוב לחקירה), כך שאין גילוי שמבטל את החשש. חזרת המנכ\"ל = איכות הנהלה, שאינה קוד. דברי טראמפ (NY Post, דיווח 25.11.2026) ש'probably not too late' לממשלה לקחת חלק בבעלות: הרהור בלבד, בלי הצעה, הסכם או 8-K, ובסנט אמר בעבר 'not on the table' -> אינו D3 (דילול) ואינו D4. התזוזה (+31% ב-23.11, -5.9% ב-24.11) היא מחיר בלבד.",
-  "D-checks-2026-11-25": "D2 לא חל (Q2+Q3 FY27 מול Q2+Q3 FY26; Q2 מ-EDGAR, Q3 מהודעת התוצאות 17.11, כי ה-10-Q טרם הוגש): הכנסות 212.0B מול 103.7B (+104%), רווח תפעולי 141.2B מול 64.5B (+119%), מרווח 66.6% מול 62.1%. D3 כמותי לא חל: FCF רבעוני חיובי (Q2 FY27 ‏24.1-2.7=21.4B; OCF Q3 ‏48.3B), net cash, מניות מדוללות יורדות. D1: n/a ברשימה הסגורה (1.54x, שאלה פתוחה). D4: אין קיצוץ הנחיה (Q4 ‏130B$ ±3%). D5 לא.",
-  "D3-2026-12-05": "D3 מתחזק ועכשיו מאושר בדיווח רשמי: NT 10-Q (טופס 12b-25) שהוגש ל-SEC ב-4.12.2026 — NVIDIA זיהתה material weaknesses בבקרה הפנימית על הדיווח הכספי (ICFR): (1) סביבת בקרה לא אפקטיבית — 'senior management failed to set an appropriate tone at the top'; (2) הנהלה בכירה לא דיווחה על קשרים לפי מדיניות ניגוד העניינים, ולכן מידע לא הגיע לאנשי הדיווח הכספי/ועדת הגילוי (כולל לגבי גילוי צד קשור); (3) דיווחים לקו ה-Speak Up לא הוסלמו. ב-3.12.2026, אחרי דיון עם ועדת הביקורת: אסור עוד להסתמך על מסקנת ההנהלה לגבי אפקטיביות ה-ICFR ב-10-K של FY26 (25.1.2026), על חוות הדעת של PwC לגבי ה-ICFR, ועל מסקנות בקרות הגילוי ב-10-Q של Q1 ו-Q2 FY27. החברה מציינת שאין misstatement בדוחות שפורסמו (אין restatement של המספרים). בנוסף: בדיקה מחודשת של משלוחי מוצרים מפוקחים בטייוואן לעמידה בכללי ייצוא 'and any associated accounting' ובחינה מחודשת של גילויים אחרי שימועים בקונגרס; ה-10-Q יוגש בתוך תקופת ההארכה (עד 5 ימים, ~9.12). material weakness מופיע במפורש ברשימת D3 -> D3 נשאר (ראיה ישירה, לא רק דיווח עיתונאי). קוד אחד (D3) -> WATCH; אין D2/D4/D5 נוספים שיורידו ל-NON-CORE.",
-  "D-checks-2026-12-05": "D2 לא חל (אין רבעון חדש; Q2+Q3 FY27 מול Q2+Q3 FY26: הכנסות +104%, רווח תפעולי +119%). D3 כמותי לא חל (FCF חיובי, net cash, מניות יורדות). D4: הבדיקה בטייוואן עלולה להוביל לקנסות ייצוא, אבל אין עדיין החלטה/קנס/קיצוץ הנחיה מתוארך -> לא D4 כעת. D5 לא."
- },
- "review_date": "2026-12-05",
- "review_round": "v2",
- "protocol": "v2",
- "trigger": [
-  "חדשות מהותיות רעות: In new SEC filing, Nvidia faults its own bosses as Huang probe continues"
- ],
- "checks": [
-  "2026-10-25 weekly + initial-v2: no new report/8-K/guidance since 2026-10-13 (only news 2026-10-20 on China orders/export controls — not a code); D1 (n/a, not in closed list; 1.54x for record)/D2/D3/D4/D5 checked — no code",
-  "2026-11-01 weekly: nothing new (no report/8-K/guidance change since 25.10; Q3 FY27 due in Nov).",
-  "2026-11-08 weekly: nothing new — no report/8-K/guidance change (Q3 FY27 due 17.11.2026; guide $108B unchanged). Week's -9% day (post-midterm sector selloff) is price only; House chairmen's letter (6.11) requesting a closed-door briefing on a Megaspeed executive is a request, not an enacted rule/regulatory action/accounting probe -> not D3/D4. No code.",
-  "2026-11-10 news re-review: class action over 2018 crypto-mining revenue disclosures (class certified, theblock 2026-03-26) and Warren/Banks letter asking Commerce to check Huang export statements (2026-03-24) — securities litigation on old disclosures and a senators' request, no agency investigation into accounting, no restatement -> not D3/D4; Q3 FY27 report 2026-11-18 not yet out -> no code",
-  "2026-11-13 news re-review: CEO Jensen Huang resigned 12.11.2026 (personal-conduct scandal; Kress interim CEO; Q3 FY27 report 17.11 as scheduled); investigations target Huang's conduct, not accounting; no guidance cut/customer loss/new regulation; 9 analyst downgrades + ~-10% day = not codes -> no code, CORE stays. Re-check after 17.11 report.",
-  "2026-11-17 news re-review: Q3-2026 13F (filed ~14.11) shows Nvidia sold >50% of its Nokia stake and cut its Intel stake ~25% — investment-portfolio moves, not an operating event, guidance cut, customer loss or accounting probe -> not D2-D4; Q3 FY27 report not yet out. No code, CORE stays; re-check after report.",
-  "2026-11-22 re-review (move -19% + news SEC probe): Q3 FY27 (17.11) rev 115.8B +103%, OI 77.5B; D2 not met. NEW FACT: Reuters 20.11.2026 — SEC enforcement probe examining potential accounting issues (WSJ 17.11 first reported probe); unconfirmed by NVDA/SEC, no 8-K -> D3 (regulator investigation into accounting) -> WATCH; revert if 10-Q/company shows probe is not about accounting or SEC closes it.",
-  "2026-11-25 news re-review (Trump 'not too late' for a US stake): no proposal, agreement or 8-K, so not a code. 8-K 23.11: Huang reinstated (management, not a code); the board's committee and government investigations continue, with no findings. SEC accounting probe still open, Q3 10-Q not filed (due 4.12). D2/D3-quant/D4/D5 not met. D3 stays, WATCH. Re-check when the 10-Q is filed.",
-  "2026-12-05 news re-review (new SEC filing faults bosses): NT 10-Q 4.12.2026 discloses ICFR material weaknesses (tone at the top; undisclosed relationships; hotline escalation); FY26 ICFR opinion (mgmt+PwC) and Q1-Q2 FY27 disclosure-control conclusions no longer to be relied upon; no misstatement found; Taiwan controlled-shipments review. Material weakness is on the D3 list -> D3 confirmed by company filing, WATCH stays. Re-check when the 10-Q is filed (~9.12)."
- ]
+  "review_date": "2026-12-10",
+  "review_round": "v2",
+  "protocol": "v2",
+  "trigger": [
+    "חדשות מהותיות רעות: Nvidia cuts Jensen Huang’s salary to $1 and files delayed financial statement wi"
+  ],
+  "checks": [
+    "2026-10-25 weekly + initial-v2: no new report/8-K/guidance since 2026-10-13 (only news 2026-10-20 on China orders/export controls — not a code); D1 (n/a, not in closed list; 1.54x for record)/D2/D3/D4/D5 checked — no code",
+    "2026-11-01 weekly: nothing new (no report/8-K/guidance change since 25.10; Q3 FY27 due in Nov).",
+    "2026-11-08 weekly: nothing new — no report/8-K/guidance change (Q3 FY27 due 17.11.2026; guide $108B unchanged). Week's -9% day (post-midterm sector selloff) is price only; House chairmen's letter (6.11) requesting a closed-door briefing on a Megaspeed executive is a request, not an enacted rule/regulatory action/accounting probe -> not D3/D4. No code.",
+    "2026-11-10 news re-review: class action over 2018 crypto-mining revenue disclosures (class certified, theblock 2026-03-26) and Warren/Banks letter asking Commerce to check Huang export statements (2026-03-24) — securities litigation on old disclosures and a senators' request, no agency investigation into accounting, no restatement -> not D3/D4; Q3 FY27 report 2026-11-18 not yet out -> no code",
+    "2026-11-13 news re-review: CEO Jensen Huang resigned 12.11.2026 (personal-conduct scandal; Kress interim CEO; Q3 FY27 report 17.11 as scheduled); investigations target Huang's conduct, not accounting; no guidance cut/customer loss/new regulation; 9 analyst downgrades + ~-10% day = not codes -> no code, CORE stays. Re-check after 17.11 report.",
+    "2026-11-17 news re-review: Q3-2026 13F (filed ~14.11) shows Nvidia sold >50% of its Nokia stake and cut its Intel stake ~25% — investment-portfolio moves, not an operating event, guidance cut, customer loss or accounting probe -> not D2-D4; Q3 FY27 report not yet out. No code, CORE stays; re-check after report.",
+    "2026-11-22 re-review (move -19% + news SEC probe): Q3 FY27 (17.11) rev 115.8B +103%, OI 77.5B; D2 not met. NEW FACT: Reuters 20.11.2026 — SEC enforcement probe examining potential accounting issues (WSJ 17.11 first reported probe); unconfirmed by NVDA/SEC, no 8-K -> D3 (regulator investigation into accounting) -> WATCH; revert if 10-Q/company shows probe is not about accounting or SEC closes it.",
+    "2026-11-25 news re-review (Trump 'not too late' for a US stake): no proposal, agreement or 8-K, so not a code. 8-K 23.11: Huang reinstated (management, not a code); the board's committee and government investigations continue, with no findings. SEC accounting probe still open, Q3 10-Q not filed (due 4.12). D2/D3-quant/D4/D5 not met. D3 stays, WATCH. Re-check when the 10-Q is filed.",
+    "2026-12-05 news re-review (new SEC filing faults bosses): NT 10-Q 4.12.2026 discloses ICFR material weaknesses (tone at the top; undisclosed relationships; hotline escalation); FY26 ICFR opinion (mgmt+PwC) and Q1-Q2 FY27 disclosure-control conclusions no longer to be relied upon; no misstatement found; Taiwan controlled-shipments review. Material weakness is on the D3 list -> D3 confirmed by company filing, WATCH stays. Re-check when the 10-Q is filed (~9.12).",
+    "2026-12-10 v2 re-review (news: Huang salary $1 + delayed 10-Q filed 9.12.2026): 10-Q confirms the material weaknesses (D3 already applied 5.12), no restatement, Q3 revenue 115.8B unchanged, no guidance change; D2 no; stays WATCH (D3)."
+  ]
 }
