@@ -10,11 +10,11 @@
  "capital_allocation": "דיבידנד (5.4 מיליארד) ורכישות עצמיות (4.1 מיליארד) ב-2025. מניות מדוללות ירדו מ-954 מיליון ל-898 מיליון. M&A אגרסיבי, עם IPR&D של 3.03$ למניה ב-Q2.",
  "cyclicality": "no — הביקוש לתרופות אינו מחזורי. הצמיחה נובעת ממחזור מוצר (GLP-1) ולא ממחזור כלכלי.",
  "structural_risks": "תלות במוצר יחיד: Mounjaro+Zepbound = 65% מההכנסות ב-H1 2026. לחץ מחירים בשיעור mid-teens ב-2026 (הערכת RBC). הסכמי מחיר עם ממשל ארה\"ב. Novo מובילה בגלולה עם 75% (לפי RBC).",
- "valuation": "EXPENSIVE — current_state 29.10: close 1373.0, P/E TTM 45.9, FCF yield 1.5%; ~38.6x midpoint FY26 non-GAAP EPS 35.5 with revenue +39% — expensive, not unjustifiable.",
+ "valuation": "EXPENSIVE — current_state 20.11: close 1347.42$, P/E TTM 43.6, FCF yield 1.6%; ~1370$ ב-10.12; ~38x אמצע הנחיית EPS non-GAAP 2026 עם הכנסות +39% — יקר, לא UNJUSTIFIABLE.",
  "red_flags": "none",
  "final_quality": "CORE",
  "override": false,
- "reason": "Q3-2026 report (29.10): revenue +39% to 24.4B, FY revenue guidance raised to 91-92B; D2/D3 clean after acquired-IPR&D adjustment — default CORE stands.",
+ "reason": "CORE נשמר: מכתב האזהרה של FDA מופנה לחוקרת באתר ניסוי אחד, לא ל-Lilly; אין 8-K, שינוי הנחיה או אירוע מתוארך שמפעיל קוד.",
  "sources": [
   {
    "title": "Eli Lilly Q2 2026 Earnings – Quartr Reports",
@@ -80,6 +80,16 @@
    "title": "core/current_state.json state 2026-10-29",
    "date": "2026-10-29",
    "url": "file:core/current_state.json"
+  },
+  {
+   "title": "Clinical Trials Arena: FDA calls out Lilly trial clinical investigator's research conduct in warning letter",
+   "date": "2026-12-10",
+   "url": "https://www.clinicaltrialsarena.com/news/fda-warning-letter-lilly-clinical-investigator-research-conduct/"
+  },
+  {
+   "title": "The Cerbat Gem: Eli Lilly stock falls 2.7% (no company-wide finding)",
+   "date": "2026-12-10",
+   "url": "https://www.thecerbatgem.com/2026/12/10/eli-lilly-and-company-nyselly-stock-falls-2-7-time-to-sell.html"
   }
  ],
  "previous_final": "CORE",
@@ -92,13 +102,14 @@
   "note": "דוח Q3 נקבע ל-29.10.2026 — לפתוח מחדש אחריו.",
   "news_2026-10-24": "מצגת ESMO (מדריד, 24.10.2026, #1246RO): נתוני Phase 1 ראשונים של Sofetabart mipitecan (ADC נגד FRα) + bevacizumab בסרטן שחלות רגיש לפלטינה; לפי Lilly הנתונים 'תומכים בניסוי Phase 3 המתמשך'. אין תוצאה שלילית מדווחת, אין שינוי הנחיה, אין 8-K — זה מוצר פייפליין שאינו בהכנסות. לא D4 ולא קוד אחר.",
   "D2_check_2026-10-30": "Not met — Q2+Q3 2026 vs Q2+Q3 2025: revenue 22.97+24.40=47.37B vs 15.56+17.60=33.16B (+43%); pretax 9.25+8.41=17.65B vs 6.78+7.23=14.01B (+26%). Pretax margin GAAP 37.3% vs 42.2% (-5.0pp) only because of acquired IPR&D (Q3-26 4.18B vs Q3-25 0.66B; Q2-26 ~2.7B = 3.03/sh); after removing acquired IPR&D (D2 adjustment) margin ~51.8% vs <=49.4% — up. Sources: Lilly Q3 release 29.10.2026; EDGAR.",
-  "D3/D4/D5_2026-10-30": "D3: FCF positive 4/4 through Q2-26 (EDGAR), ND/EBITDA 1.09. D4: FY2026 revenue guidance raised 85-87B -> 91-92B; non-GAAP EPS 35.5-36.5 -> 35.0-36.0 only because of 4.57/sh Q3 acquired IPR&D (company: +4.07 operating raise) — not a lasting-cause cut; realized price -15% (US -7%, ex-US -29% China NRDL) is disclosed but volume-offset, not a D4 event. D5: EXPENSIVE, not UNJUSTIFIABLE."
+  "D3/D4/D5_2026-10-30": "D3: FCF positive 4/4 through Q2-26 (EDGAR), ND/EBITDA 1.09. D4: FY2026 revenue guidance raised 85-87B -> 91-92B; non-GAAP EPS 35.5-36.5 -> 35.0-36.0 only because of 4.57/sh Q3 acquired IPR&D (company: +4.07 operating raise) — not a lasting-cause cut; realized price -15% (US -7%, ex-US -29% China NRDL) is disclosed but volume-offset, not a D4 event. D5: EXPENSIVE, not UNJUSTIFIABLE.",
+  "news_2026-12-11": "מכתב אזהרה של FDA (פורסם 08.12.2026) נשלח לחוקרת קלינית Dr Lan Luo (Central Florida Heart Center) באתר אחד של SURPASS-CVOT (tirzepatide מול dulaglutide) — חריגות פרוטוקול באתר. המכתב אינו מופנה ל-Lilly, אינו נוגע לאישור/בקשה של Lilly ואינו ממצא חשבונאי. לא D3 (חקירת רגולטור בחשבונאות) ולא D4. אין 8-K/שינוי הנחיה מאז 29.10 (הנחיית הכנסות 91–92B עומדת). D2/D3 ללא שינוי (אין רבעון חדש). D5: EXPENSIVE, לא UNJUSTIFIABLE."
  },
- "review_date": "2026-12-06",
+ "review_date": "2026-12-11",
  "review_round": "v2",
  "protocol": "v2",
  "trigger": [
-  "חדשות מהותיות רעות: Lilly, Novo Supplier Bachem Hit by Share Drop After Growth Plans Disappoint"
+  "חדשות מהותיות רעות: FDA calls out Lilly trial clinical investigator’s research conduct in warning le"
  ],
  "checks": [
   "2026-10-23 v2 re-review (move trigger): no new report/8-K/guidance since 2026-10-13; D2/D3 checked — no code",
@@ -108,6 +119,7 @@
   "2026-11-15 weekly: nothing new — no new 8-K/guidance change since Q3 report 29.10 (FY26 revenue guide 91-92B stands); only clinical data releases; no code",
   "2026-11-22 weekly: nothing new",
   "2026-11-27 news re-review: news is about supplier Bachem (Swiss CDMO) disappointing its own growth plans — not a Lilly filing/guidance/regulatory event; FY26 revenue guide 91-92B (29.10) stands; D2/D3 unchanged. No code, CORE stays.",
-  "2026-12-06 weekly: nothing new — only Innovation Day 2026 announcement (23.11); FY26 revenue guide 91-92B (29.10) stands; no code"
+  "2026-12-06 weekly: nothing new — only Innovation Day 2026 announcement (23.11); FY26 revenue guide 91-92B (29.10) stands; no code",
+  "2026-12-11 news re-review (FDA warning letter): letter to a single SURPASS-CVOT site investigator, not to Lilly; no approval/guidance impact; D2/D3 unchanged; no code, CORE stays."
  ]
 }

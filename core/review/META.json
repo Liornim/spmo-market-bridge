@@ -10,11 +10,11 @@
  "capital_allocation": "מניות מדוללות ירדו 2,859M → 2,574M (−10%) ב-5 שנים; דיבידנד מ-2024; SBC $20.4B (10% מההכנסות) — גבוה. העדיפות כעת עברה מבאיבק ל-capex AI.",
  "cyclicality": "partly — פרסום מחזורי (2022: רווח נקי −41%), אבל הרווחים כיום אינם בשיא מחזורי מנופח; הסיכון הוא capex ולא מחזור הכנסות.",
  "structural_risks": "הסדר נוער עד ~$16.7-18B (אוג' 2026) + אלפי תביעות נוספות; DMA/EU (WhatsApp AI צו ביניים); Ofcom; Reality Labs מפסיד ~$8.65B בחצי שנה; capex AI ללא ROI מוכח; מבנה מניות דו-סוגי.",
- "valuation": "FAIR — מחיר $698.43, P/E TTM 26.3, FCF yield 2.3%; EPS Q3 בלי החיוב המשפטי $7.40. סביר לצמיחת הכנסות 26%, יקר על בסיס FCF (capex 2026 $135–145B).",
+ "valuation": "FAIR — current_state 20.11: close 561.53$, P/E TTM 19.2, FCF yield 2.0%; ~665$ ב-10.12. סביר לצמיחת הכנסות 26%, יקר על בסיס FCF (capex 2026 135–145B).",
  "red_flags": "none קשיח. דגלים צהובים: שחיקת FCF בגלל capex $130-145B, עלייה בחוב, חשיפה משפטית מתמשכת.",
  "final_quality": "WATCH",
  "override": true,
- "reason": "ברירת המחדל CORE, אבל D2 חל לפי GAAP: מרווח תפעולי ירד ב-12.1 וב-20.0 נק' ב-Q2 וב-Q3 2026 (חיובים משפטיים חוזרים + פחת מ-capex) → WATCH.",
+ "reason": "WATCH נשמר (D2 מ-Q2/Q3 2026): פסיקות ה-EU (09–10.12) מאשרות מגבלה שבתוקף מ-2023 ללא קנס, ו-CMA רק פתח חקירה — שום קוד חדש.",
  "sources": [
   {
    "title": "Meta Platforms Q2 2026 Earnings Call Transcript",
@@ -70,6 +70,21 @@
    "title": "Meta settles Facebook/Instagram child safety claims for up to $16.68bn (Telangana Today)",
    "date": "2026-11-15",
    "url": "https://telanganatoday.com/meta-settles-facebook-instagram-child-safety-claims-for-up-to-16-68-bn"
+  },
+  {
+   "title": "PPC Land: Meta loses EU court fight on ad data (General Court upholds EDPB UBD 01/2023)",
+   "date": "2026-12-10",
+   "url": "https://ppc.land/meta-loses-eu-court-fight-on-ad-data-as-claude-climbs-googles-2026-lists/"
+  },
+  {
+   "title": "International Finance: Meta loses EU data fight; UK probes WhatsApp AI access",
+   "date": "2026-12-10",
+   "url": "https://internationalfinance.com/featured/meta-loses-eu-data-fight-uk-probes-whatsapp-ai-access/"
+  },
+  {
+   "title": "GuruFocus/TradingView: Meta stocks rise 2.12% despite EU court defeat and new UK WhatsApp AI probe",
+   "date": "2026-12-10",
+   "url": "https://www.tradingview.com/news/gurufocus:1a43412ca094b:0-meta-stocks-rise-2-12-despite-eu-court-defeat-and-new-uk-whatsapp-ai-probe/"
   }
  ],
  "previous_final": "WATCH",
@@ -81,13 +96,14 @@
   "D2: מרווח תפעולי ירד ביותר מ-5 נק' בשני הרבעונים האחרונים. Q3 2026: הכנסה מתפעול $12.99B מול $20.54B (−37%), מרווח 20.1% מול 40.1% (−20.0 נק'). Q2 2026: $18.78B מול $20.44B (−8.2%), מרווח 30.9% מול 43.0% (−12.1 נק'). מקורות: 8-K ex.99.1 ו-10-Q Q3 2026 (2026-10-21/22), EDGAR core/sec/META.json.",
   "רגישות: בלי חיובים משפטיים (Q3 $9.89B, Q2 $2.4B) — Q3 מרווח 35.4% (−4.7 נק', מתחת לסף) ו-Q2 34.8% (−8.2 נק'). לא נוטרלו כי ההוצאה המשפטית חוזרת בשני רבעונים רצופים ויש אלפי תביעות נוספות (בדומה לסטנדרט 2b-d על IPR&D חוזר). אם נועם יחליט שחיובי ליטיגציה מנוטרלים גם ב-D2, Q3 אינו עובר את הסף וההורדה נופלת → CORE.",
   "D3 נבדק ולא חל: FCF שלילי רק ב-1 מ-4 רבעונים (Q3 2026 −$2.12B); חוב נטו/EBITDA ~0.",
-  "עדכון 22.10 (הבהרת D2: שני רבעונים מצטבר, בלי חיובים משפטיים): Q2+Q3 2026 רווח תפעולי בלי משפטי 21.18+22.88=44.06B על הכנסות ~60.8+64.6=125.4B → 35.1%; Q2+Q3 2025: 20.44+20.54=40.98B על ~47.5+51.2=98.7B → 41.5%. ירידה של 6.4 נק' ≥5 → D2 חל גם אחרי הנטרול (העלייה בהוצאות AI). הכנסות לפי מרווחים מדווחים; הערכה."
+  "עדכון 22.10 (הבהרת D2: שני רבעונים מצטבר, בלי חיובים משפטיים): Q2+Q3 2026 רווח תפעולי בלי משפטי 21.18+22.88=44.06B על הכנסות ~60.8+64.6=125.4B → 35.1%; Q2+Q3 2025: 20.44+20.54=40.98B על ~47.5+51.2=98.7B → 41.5%. ירידה של 6.4 נק' ≥5 → D2 חל גם אחרי הנטרול (העלייה בהוצאות AI). הכנסות לפי מרווחים מדווחים; הערכה.",
+  "2026-12-11: נבדקו חדשות 09–10.12.2026. (1) בית המשפט הכללי של האיחוד (09.12.2026) דחה את ערעור Meta על ההחלטה הדחופה של EDPB 01/2023 — פרסום התנהגותי ב-EEA רק בהסכמה. ההחלטה בתוקף מאז 2023 (Meta כבר עברה למודל הסכמה/מנוי), ניתנת לערעור ל-CJEU, ללא קנס או השפעה כמותית מדווחת — לא נוסף D4. (2) CJEU דחה טענות Meta נגד דרישות מסמכים של הנציבות (Marketplace/Facebook Data) — פרוצדורלי, ללא קנס. (3) CMA הבריטי פתח ב-09.12.2026 חקירה (Competition Act) על חסימת סוכני AI מתחרים ב-WhatsApp; אין ממצא/קנס, צעדי ביניים רק בשקילה — לא D4. התווית כבר WATCH דרך D2; אין שינוי."
  ],
- "review_date": "2026-12-06",
+ "review_date": "2026-12-11",
  "review_round": "v2",
  "protocol": "v2",
  "trigger": [
-  "חדשות מהותיות רעות: Meta Faces India Lawsuit Over 5.4 Million Content Restrictions"
+  "חדשות מהותיות רעות: Meta Stocks Rise 2.12% Despite EU Court Defeat and New UK WhatsApp AI Probe"
  ],
  "checks": [
   "2026-11-01 weekly: nothing new since 22.10 — Q3/26 report (21.10: revenue 64.6B +26%; op. income 12.99B incl. 9.89B legal charge, ~22.88B ex-charge; Q4 guide 73-76B) and the non-voting Class C share distribution (1:1, effective 19.01.2027, voting power unchanged — a split, not dilution) were already known at the 22.10 review; no new 8-K/guidance change -> no code.",
@@ -95,6 +111,7 @@
   "2026-11-15 weekly: nothing new — no new 8-K/guidance change found since 08.11. Note: New Mexico $25B civil penalty (court order 21.10.2026, loss accrual disclosed in 10-Q 22.10) predates the 22.10 review; it is a one-time litigation item (excluded under D2 rules) and the label is already WATCH via D2; report of revenue-chief departure = management, not a code; no code. (Bigdata.com out of credits, EDGAR direct blocked; checked via web search.)",
   "2026-11-22 weekly: nothing new",
   "2026-11-27 news re-review: India lawsuit over 5.4M content restrictions = filed suit, no ruling/enacted regulation (not D4); child-safety settlement up to $16.68B (reported 15.11.2026) is a one-time litigation item (excluded in D2 per protocol) — label already WATCH via GAAP D2 (Q2/Q3 2026 margin -12.1/-20.0 pts); no new 8-K/guidance change. No code, WATCH stays.",
-  "2026-12-06 weekly: nothing new for the label — EDGAR 8-K 23.11.2026 (Item 8.01, not noted in the 27.11 check): Delaware Chancery Class C reclassification suit (trial 19.04.2027); Meta will not issue Class C shares (stock dividend deferred) and the ATM program will not launch until the dividend is paid. Pending shareholder litigation, no court finding -> not D3 governance abuse; no shares issued -> no dilution evidence; label already WATCH via D2; no code."
+  "2026-12-06 weekly: nothing new for the label — EDGAR 8-K 23.11.2026 (Item 8.01, not noted in the 27.11 check): Delaware Chancery Class C reclassification suit (trial 19.04.2027); Meta will not issue Class C shares (stock dividend deferred) and the ATM program will not launch until the dividend is paid. Pending shareholder litigation, no court finding -> not D3 governance abuse; no shares issued -> no dilution evidence; label already WATCH via D2; no code.",
+  "2026-12-11 news re-review: EU General Court upheld 2023 EDPB behavioural-ads consent order (in force since 2023, appealable, no fine); CJEU info-request ruling procedural; UK CMA opened WhatsApp AI-agent probe 09.12 (no finding). No new code; WATCH via D2 stays."
  ]
 }
