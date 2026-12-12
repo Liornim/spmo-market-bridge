@@ -10,11 +10,11 @@
  "capital_allocation": "רכישות עצמיות של 34.6 מיליארד $ ודיבידנד של 16.6 מיליארד ב-2025. המניות ירדו מ-3.03 מיליארד ל-2.79 מיליארד. אין דילול.",
  "cyclicality": "partly — ROTCE של 20%-21% גבוה מיעד המחזור (17%), והאשראי נוח. לכן הרווחים כנראה מעל הנורמה, ו-P/E של 14 נראה זול יותר ממה שהוא באמת.",
  "structural_risks": "רגולציה והון (Basel), חשיפה לאשראי צרכני במיתון, רגישות ל-OCI בעליית ריבית, סיכון מפתח-אדם (ירושת Dimon). חדש: חקירת סנאט מתוכננת על קשרי Epstein (ועדת הכספים, Wyden, מ-1.2027), במוקד Mary Erdoes (CEO של AWM) — סיכון מוניטין, סיכון מפתח-אדם ועדויות בכפיית זימון; טרם נפתחה. חדש (17.11.2026): ירושת CFO מתוכננת — Bregje de Best (CFO של CIB) תחליף את Jeremy Barnum אחרי דוח Q1 2027; Barnum יהיה Vice Chairman עד תחילת 2028.",
- "valuation": "FAIR — current_state 20.11: מחיר 310.65$, P/E TTM 12.6; ROTCE 20% ב-Q3 2026. לא UNJUSTIFIABLE.",
+ "valuation": "FAIR — current_state 20.11.2026: מחיר 310.65$, P/E TTM 12.6; ROTCE 20% ב-Q3 2026. לא UNJUSTIFIABLE.",
  "red_flags": "none",
  "final_quality": "CORE",
  "override": false,
- "reason": "CORE נשמר: תביעת הטרדה של עובד בודד ללא חבות מכומתת מהותית או פסיקה אינה קוד.",
+ "reason": "החדשה היא מחקר של JPM עצמה על הימורים וצרכנים, לא אירוע כנגד הבנק — CORE נשמר ללא קוד.",
  "sources": [
   {
    "title": "JPMorgan Chase Q3 2026 Earnings Call Transcript – Quartr",
@@ -120,16 +120,21 @@
    "title": "JPMorgan 'Sex Slave' Case Is a Cautionary Tale for Abuse Claims (Bloomberg Government)",
    "date": "2026-12",
    "url": "https://news.bgov.com/white-collar-and-criminal-law/jpmorgan-sex-slave-case-is-a-cautionary-tale-for-abuse-claims"
+  },
+  {
+   "title": "From Betting Apps to Bankruptcy Court, JPMorgan Finds the True Cost of Gambling (Benzinga)",
+   "date": "2026-12-11",
+   "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64086182/betting-prediction-markets-jpmorgan"
   }
  ],
  "previous_final": "CORE",
  "override_code": [],
- "override_evidence": "אין קוד. התביעה (Rana נגד JPM ו-Lorna Hajdini, SDNY, הוגשה 5.2026, הורחבה 7.2026; JPM ביקשה דחייה 27.10.2026 — Fortune) היא תביעת עובד יחיד על הטרדה/תקיפה; אין סכום נזק מכומת מהותי, אין פסיקה, אין קשר לחשבונאות/רגולטור -> לא D3, לא D4. סיקור 12.2026 עוסק בקשיי התביעה עצמה. אין 8-K חדש מאז 04.12. D2 (FIN, רווח נקי מיוחס): Q2+Q3/26 36.46B מול 29.38B (+24%), אין רבעון חדש.",
- "review_date": "2026-12-06",
+ "override_evidence": "2026-12-12: אין קוד. הכתבה (Benzinga 11.12.2026, 'From Betting Apps to Bankruptcy Court...') מסכמת מחקר של J.P. Morgan Asset Management ('Wages of Sin', M. Cembalest) על השפעת הימורים על צרכנים (עליית פיגורים/פשיטות רגל ~25% במדינות שהתירו הימורים) — מחקר של הבנק, לא אירוע הפסד/קנס/רגולציה של JPM. אין 8-K חדש, אין רבעון חדש (D2 ללא שינוי: Q2+Q3/26 +24%).",
+ "review_date": "2026-12-12",
  "review_round": "v2",
  "protocol": "v2",
  "trigger": [
-  "חדשות מהותיות רעות: The JPMorgan Sexual Assault Lawsuit Is Having One Problem After Another"
+  "חדשות מהותיות רעות: From Betting Apps to Bankruptcy Court, JPMorgan Finds the True Cost of Gambling"
  ],
  "checks": [
   "2026-10-25 weekly: no new report since review 13.10 (Q3 2026, reported 13.10, already in the review). Since 13.10: only routine items (Barclays PT raise, dividend declaration, 13D/G-type holdings filings, price moves) — none is a code event. D2 (FIN, net income attributable): Q2+Q3 2026 = 21.16B (EDGAR 10-Q) + 15.3B (Q3 release 13.10) = 36.46B vs Q2+Q3 2025 14.99B+14.39B = 29.38B (+24%); Q3 alone +6% YoY (15.3B vs 14.39B; ex 0.5B after-tax securities losses 15.8B). No D2. D3: no hard red flag — CET1 13.9%, ROTCE 20% (21% ex securities loss) Q3 2026; diluted shares falling (buybacks); no restatement/regulator accounting probe found. Valuation label unchanged (P/E TTM 13.7, FCF yield None, close 331.57 (current_state)). No code triggered.",
@@ -139,6 +144,7 @@
   "2026-11-19 news re-review: CFO succession (de Best after Q1 2027; Barnum Vice Chairman) — planned, no disagreement/accounting/guidance item -> no code; CORE stays",
   "2026-11-29 weekly: nothing new — searched 8-Ks/regulatory/litigation since 19.11: no new 8-K (last 17.11 CFO succession), no new regulator action or fine; Epstein inquiry still congressional (no accounting probe); 10% card-rate cap still only a proposal (KUTV 10.11.2026), not enacted -> not D3/D4; CPF Singapore bid (Bloomberg 27.11) is business news; no code.",
   "2026-12-04 news re-review: אין קוד. Qualtrics: חוב מימון רכישה תקוע מ-3.2026 (Bloomberg 17.3.2026); קבוצת בנקים בהובלת JPM שוקלת מכירה של ~2B ב-~85 סנט (247WallSt 10.11.2026), הפסד משוער לכל הקבוצה ~0.5B (Bloomberg Law) — זניח מול רווח נקי רבעוני 15.3B (Q3/26). לא D3 (אין בעיה חשבונאית), לא D4. D2 (FIN, רווח נקי מיוחס): Q2+Q3/26 36.46B מול 29.38B (+24%), אין רבעון חדש.",
-  "2026-12-06 news re-review (sexual-assault lawsuit coverage): Rana v. JPM/Hajdini (SDNY, filed 5.2026, amended 7.2026, JPM motion to dismiss 27.10.2026) — single-employee harassment suit, no quantified material liability, no ruling, no accounting/regulator angle -> not D3/D4; no new 8-K since 04.12; no new quarter; CORE stays."
+  "2026-12-06 news re-review (sexual-assault lawsuit coverage): Rana v. JPM/Hajdini (SDNY, filed 5.2026, amended 7.2026, JPM motion to dismiss 27.10.2026) — single-employee harassment suit, no quantified material liability, no ruling, no accounting/regulator angle -> not D3/D4; no new 8-K since 04.12; no new quarter; CORE stays.",
+  "2026-12-12: אין קוד. הכתבה (Benzinga 11.12.2026, 'From Betting Apps to Bankruptcy Court...') מסכמת מחקר של J.P. Morgan Asset Management ('Wages of Sin', M. Cembalest) על השפעת הימורים על צרכנים (עליית פיגורים/פשיטות רגל ~25% במדינות שהתירו הימורים) — מחקר של הבנק, לא אירוע הפסד/קנס/רגולציה של JPM. אין 8-K חדש, אין רבעון חדש (D2 ללא שינוי: Q2+Q3/26 +24%)."
  ]
 }

@@ -10,11 +10,11 @@
  "capital_allocation": "מניות מדוללות 560M (FY22) → 697M (FY26) + הנפקת בכורה והמירות — מימון חיצוני מתמשך ולא החזר לבעלי מניות.",
  "cyclicality": "yes — רווחים בשיא מחזור השקעות AI: הכנסות +78% וצפי +66–84%, מרווחים קופצים 9.5%→17.5% לפי תמהיל; P/E נמוך משקף רווח שיא ומימון הון חוזר.",
  "structural_risks": "ממשל: התפטרות מבקר (EY) ב-2024, כתב אישום 2026 על הברחת GPU לסין נגד אנשים שקשורים לחברה, חקירות ממשלתיות ממשיכות; תלות ב-Nvidia ובלקוחות גדולים. | 12.11.2026: DOJ (פרקליטות מנהטן) בודק הסטת שרתי Supermicro לסין דרך גורמים הקשורים ל-Alice Huang/Megaspeed (טרם הוגש כתב אישום). | 8.12.2026: כתב אישום מתוקן נגד 3 אנשים לשעבר; Supermicro עצמה אינה נאשמת ואינה יעד החקירה (לפי הודעת החברה).",
- "valuation": "FAIR — current_state 11.11.2026: מחיר 30.42$ (26.99$ ב-12.11), P/E TTM 6.2, FCF yield ‎-28.5%, שווי 22.8B$; זול על רווח בשיא מחזור עם תזרים שלילי.",
+ "valuation": "FAIR — current_state 20.11.2026: מחיר 21.69$ (~21.7$ ב-11.12), P/E TTM 4.4, FCF yield -40%, שווי 16.3B$; זול על רווח שיא עם תזרים שלילי.",
  "red_flags": "FCF שלילי כרוני; דילול מתמשך (מניות + בכורה + המירות); בעיות ממשל/ציות יצוא; רווח בשיא מחזורי",
  "final_quality": "NON-CORE",
  "override": false,
- "reason": "החדשה (8.12.2026) מקלה — החברה אינה נאשמת בכתב האישום המתוקן — אך אינה מתקנת את כשלי FCF שלילי 3/4 ודילול +13%; NON-CORE ללא קוד.",
+ "reason": "עדות NVIDIA וחקירת טייוואן (12.2026) הן סיכון ציות ללא כימות ואינן מתקנות את כשלי FCF/דילול — NON-CORE ללא קוד.",
  "sources": [
   {
    "title": "Supermicro Q4 & FY2026 results press release",
@@ -80,6 +80,11 @@
    "title": "Supermicro responds to DOJ superseding indictment on export case (Investing.com)",
    "date": "2026-12-08",
    "url": "https://www.investing.com/news/company-news/supermicro-responds-to-doj-superseding-indictment-on-export-case-93CH-5074595"
+  },
+  {
+   "title": "Super Micro Is Down 22% in a Month as Dell Sinks 8% Today... (24/7 Wall St.)",
+   "date": "2026-12-11",
+   "url": "https://247wallst.com/investing/2026/12/11/super-micro-is-down-22-in-a-month-as-dell-sinks-8-today-and-ai-server-stocks-reel-from-nvidias-testimony-and-a-taiwan-export-probe/"
   }
  ],
  "previous_final": "NON-CORE",
@@ -89,13 +94,14 @@
   "D-checks": "אין קוד. ברירת מחדל NON-CORE (רווחיות 1, תזרים 3, דילול 3), אין U. D3 מאשר: FCF שלילי 3/4 (-45/-6,696/+719/-476M); מניות מדוללות 749M מול 663M (+13%). D2 (Q4 FY26+Q1 FY27 מול Q4 FY25+Q1 FY26): הכנסות 31.07B מול 10.78B, רווח תפעולי 3.55B מול 0.41B — לא חל. D1: שרתים אינם ברשימה. כתבת Raymond James בטריגר היא דעת אנליסט — אסורה כנימוק.",
   "D-checks-2026-11-13": "חדשות 12.11.2026 (Yahoo Finance/Bloomberg; Semafor): פרקליטות מנהטן (DOJ) בודקת אם גורמים הקשורים ל-Alice Huang ול-Megaspeed הסיטו שרתי Supermicro לסין — חקירת ציות יצוא, לא חשבונאות; אף אחד לא הואשם, החברה משתפת פעולה. לכן אינו D3 (רגולטור לחשבונאות) ואינו D4 (לא פסק דין/רגולציה/אובדן לקוח/קיצוץ הנחיה). המניה ‎-11.3% ל-26.99$ — מחיר לבדו אינו קוד. הכשלים הקיימים (FCF שלילי 3/4, מניות +13%) נשארים בלי U.",
   "D-checks-2026-12-02": "כתבת הטריגר היא פרשנות על חקירת SEC ב-Nvidia (לא ב-SMCI) ומשתמשת ב-SMCI כדוגמה היסטורית — אין עובדה חדשה על SMCI. אין 8-K/שינוי הנחיה/התפתחות בחקירת ה-DOJ מאז 29.11; עדכון חקירת הדירקטורים העצמאיים הוא מ-7.4.2026 וכבר מוכר. הכשלים (FCF שלילי 3/4, מניות +13%) נשארים בלי U — NON-CORE.",
-  "D-checks-2026-12-09": "הודעת החברה 8.12.2026: כתב אישום מתוקן (superseding) של ה-DOJ נגד שלושה אנשים שהיו קשורים בעבר ל-Supermicro (Megaspeed); החברה 'not charged with any wrongdoing and has never been a target'. אין קנס, אובדן לקוח, שינוי הנחיה, עניין חשבונאי או אובדן רישיון יצוא — לא D3/D4. זו עובדה מקלה, אבל אינה מתקנת אף כשל כמותי (FCF שלילי 3/4: -45/-6,696/+719/-476M; מניות מדוללות +13%), ולכן אין U. NON-CORE נשאר."
+  "D-checks-2026-12-09": "הודעת החברה 8.12.2026: כתב אישום מתוקן (superseding) של ה-DOJ נגד שלושה אנשים שהיו קשורים בעבר ל-Supermicro (Megaspeed); החברה 'not charged with any wrongdoing and has never been a target'. אין קנס, אובדן לקוח, שינוי הנחיה, עניין חשבונאי או אובדן רישיון יצוא — לא D3/D4. זו עובדה מקלה, אבל אינה מתקנת אף כשל כמותי (FCF שלילי 3/4: -45/-6,696/+719/-476M; מניות מדוללות +13%), ולכן אין U. NON-CORE נשאר.",
+  "D-checks-2026-12-12": "2026-12-12: אין קוד. חדשות 6–11.12.2026 (24/7 Wall St. 11.12): תמליל שפורסם 7.12 של עדות היועמ\"ש של NVIDIA (חסמה 'כמה הזדמנויות של Super Micro' ללא סכומים/לקוחות) וחקירת טייוואן (6.12) על העברת שרתי AI לסין — חקירות ציות יצוא שאינן מכוונות לחברה ואינן חשבונאיות -> לא D3; אין אובדן לקוח >=10% מכומת -> לא D4. ברירת המחדל NON-CORE (FCF שלילי 3/4, דילול +13%) עומדת ממילא; אין U."
  },
- "review_date": "2026-12-09",
+ "review_date": "2026-12-12",
  "review_round": "v2",
  "protocol": "v2",
  "trigger": [
-  "חדשות מהותיות רעות: Supermicro Not Charged With Any Wrongdoing in DOJ Export Control Probe"
+  "חדשות מהותיות רעות: Super Micro Is Down 22% in a Month as Dell Sinks 8% Today and AI Server Stocks R"
  ],
  "checks": [
   "2026-10-25 weekly + initial-v2: new 8-K/PR 2026-10-20 (Q1 FY27 preliminary revenue 18.5-19.5B, GM 12.0-12.5%, above guidance) — no U-code fixes any failure; D2/D3 checked — no change",
@@ -105,6 +111,7 @@
   "2026-11-17 news re-review: -5%/-6.8% on 13-16.11 is continued price reaction to the 12.11.2026 DOJ (SDNY) export-diversion probe already reviewed; no charges, no accounting probe, no 8-K/guidance change -> no new fact, no code. NON-CORE stays.",
   "2026-11-29 weekly: nothing new — only product releases (AMD EPYC 9006 servers, PCIe Gen6 storage) and investor-event participation; no new development in the 12.11 DOJ export probe, no 8-K/guidance change; NON-CORE stays, no code.",
   "2026-12-02 news re-review: trigger article = commentary on an SEC probe into Nvidia citing SMCI as an example; no new SMCI 8-K, guidance change or DOJ-probe development since 2026-11-29 -> no new fact, no code. NON-CORE stays.",
-  "2026-12-09 news re-review: 8.12.2026 company statement on DOJ superseding indictment of 3 former associates (Megaspeed) — SMCI not charged, not a target; no fine/customer loss/guidance/accounting issue -> no D code; no U code fixes FCF/dilution failures. NON-CORE stays."
+  "2026-12-09 news re-review: 8.12.2026 company statement on DOJ superseding indictment of 3 former associates (Megaspeed) — SMCI not charged, not a target; no fine/customer loss/guidance/accounting issue -> no D code; no U code fixes FCF/dilution failures. NON-CORE stays.",
+  "2026-12-12: אין קוד. חדשות 6–11.12.2026 (24/7 Wall St. 11.12): תמליל שפורסם 7.12 של עדות היועמ\"ש של NVIDIA (חסמה 'כמה הזדמנויות של Super Micro' ללא סכומים/לקוחות) וחקירת טייוואן (6.12) על העברת שרתי AI לסין — חקירות ציות יצוא שאינן מכוונות לחברה ואינן חשבונאיות -> לא D3; אין אובדן לקוח >=10% מכומת -> לא D4. ברירת המחדל NON-CORE (FCF שלילי 3/4, דילול +13%) עומדת ממילא; אין U."
  ]
 }

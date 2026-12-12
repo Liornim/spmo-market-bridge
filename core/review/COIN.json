@@ -10,11 +10,11 @@
  "capital_allocation": "buyback 0.8B ב-2025, אבל מניות 222M→287M (2022–2025); SBC 0.84B (12% מההכנסות) — דילול מתמשך. | Q3/26: רכישה עצמית 10.2M מניות; מניות מדוללות ממוצעות 288.0M מול 292.0M ב-Q3/25.",
  "cyclicality": "yes — ירידת נפחי ספוט ענפיים 25% ברבעון הכתה הכנסות עסקאות (-21% QoQ) והרווח; 2025 היה שנת שיא ועכשיו בירידה. ההכנסות ממנויים (48%) תלויות בריביות ובמחירי קריפטו.",
  "structural_risks": "תלות במחירי ונפחי קריפטו, רגולציה, תחרות (Robinhood, ברוקרים, ETF), תלות ב-USDC/ריבית. | 22.10.2026: הבנק המרכזי של אירלנד קנס את Coinbase Europe ב-€3.25M (~$3.6M) + נזיפה על כשלי safeguarding (11/2020–8/2025, חשבון safeguarding בתת-מימון, תלות בחברת האם); אחרי קנס AML של €21.5M — רגולטורי, לא חשבונאי, זניח כספית (<0.1% מההכנסות).",
- "valuation": "EXPENSIVE — 31.10.2026 (current_state 30.10): מחיר 143.55, שווי שוק 37.8B; P/E לא מוגדר (רווח נקי TTM ≈ -0.70B), P/S ≈6.7 (הכנסות TTM ≈5.62B); אין בסיס רווח יציב.",
+ "valuation": "EXPENSIVE — current_state 20.11.2026: מחיר 101.96$, שווי שוק 29.4B; P/E לא מוגדר (רווח נקי TTM ≈ -0.70B), P/S ≈5.2 (הכנסות TTM ≈5.62B).",
  "red_flags": "הפסדים חוזרים בשפל מחזור, דילול מתמשך, תלות ספקולטיבית בשוק הקריפטו.",
  "final_quality": "NON-CORE",
  "override": false,
- "reason": "דוח Q3/26: הכנסות -35% ורווח תפעולי 62M (מ-481M); הרווח הנקי נובע משערוך קריפטו — אין קוד U, D2 מתקיים, נשאר NON-CORE.",
+ "reason": "פסיקת וושינגטון (10.12.2026) לטובת Coinbase מבטלת קנס מוצע של $4M אך לא מתקנת את כשלי הרווחיות/דילול — NON-CORE ללא קוד.",
  "sources": [
   {
    "title": "Coinbase Q2 2026 earnings deck, 8-K (SEC)",
@@ -50,17 +50,29 @@
    "title": "StockTitan: Coinbase Q3 2026 revenue falls 35% to $1.22B (8-K summary)",
    "date": "2026-10-29",
    "url": "https://www.stocktitan.net/sec-filings/COIN/8-k-coinbase-global-inc-reports-material-event-25207cb13f4f.html"
+  },
+  {
+   "title": "Coinbase Wins Washington Staking Case, Judge Sets Aside $4M Fine (The Crypto Times)",
+   "date": "2026-12-11",
+   "url": "https://www.cryptotimes.io/2026/12/11/coinbase-wins-washington-staking-case-judge-sets-aside-4m-fine/"
+  },
+  {
+   "title": "Washington State Judge Rules Coinbase Staking Is Not a Security (Cointelegraph)",
+   "date": "2026-12-11",
+   "url": "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities"
   }
  ],
  "previous_final": "NON-CORE",
  "default_label": "NON-CORE",
  "override_code": [],
- "override_evidence": [],
- "review_date": "2026-12-06",
+ "override_evidence": [
+  "2026-12-12: אין קוד. ידיעה 10–11.12.2026: שופט מנהלי בוושינגטון (OAH, ALJ Terry Schuh, צו ראשוני 10.12.2026) קבע ששירות ה-staking אינו נייר ערך וביטל את הקנס המוצע $4M וצו המניעה של DFI (ניתן לערער תוך 20 יום) — אירוע חיובי/משפטי, לא מתקן אף כשל (רווחיות, תשואה על ההון, דילול) -> אין U; ואינו D. אין דוח חדש מאז Q3/26 (29.10)."
+ ],
+ "review_date": "2026-12-12",
  "review_round": "v2",
  "protocol": "v2",
  "trigger": [
-  "report 2026-10-29 (Q3 2026)"
+  "חדשות מהותיות רעות: Washington court says Coinbase staking is not a security, tosses $4 million stat"
  ],
  "checks": [
   "2026-10-23 D2 (FIN: net income attrib.): H1/26 net income -753M vs +1,495M in H1/25; revenue 2.63B vs 3.53B = -25.4%; operating income -134M vs +681M — EDGAR core/sec/COIN.json — D2 condition met (confirms default NON-CORE; no label change since final = default)",
@@ -71,6 +83,7 @@
   "2026-11-15 weekly: nothing new — only news: OCC approval of a national trust bank charter (windsordrake/PYMNTS 09.11.2026) — not a code event; no new 8-K/guidance; NON-CORE stays.",
   "2026-11-22 weekly: nothing new — only news is the final OCC sign-off on the trust-bank charter (Bloomberg Tax), not a code event; no new 8-K/guidance; NON-CORE stays.",
   "2026-11-29 weekly: nothing new — only CEO comments on SEC/CFTC stock-perps coordination (Stocktwits, 11.2026), not a code event; no new 8-K/guidance; NON-CORE stays",
-  "2026-12-06 weekly: nothing new — no new 8-K/guidance change found since 29.11 (only product-event teaser 17.12); NON-CORE stays."
+  "2026-12-06 weekly: nothing new — no new 8-K/guidance change found since 29.11 (only product-event teaser 17.12); NON-CORE stays.",
+  "2026-12-12: אין קוד. ידיעה 10–11.12.2026: שופט מנהלי בוושינגטון (OAH, ALJ Terry Schuh, צו ראשוני 10.12.2026) קבע ששירות ה-staking אינו נייר ערך וביטל את הקנס המוצע $4M וצו המניעה של DFI (ניתן לערער תוך 20 יום) — אירוע חיובי/משפטי, לא מתקן אף כשל (רווחיות, תשואה על ההון, דילול) -> אין U; ואינו D. אין דוח חדש מאז Q3/26 (29.10)."
  ]
 }
