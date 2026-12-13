@@ -10,11 +10,11 @@
  "capital_allocation": "עובדה: דיבידנד 12.4B$ (~63% מה-FCF), רכישות 5.95B$ ב-2025; מניות 2.67B→2.43B; M&A ממוקד (Intra-Cellular, Firefly Bio); הפרדת אורתופדיה מתוכננת.",
  "cyclicality": "no — תרופות ו-MedTech אינם מחזוריים; הרווחים לא בשיא מחזורי. ה-EPS המדווח קופצני בגלל חד-פעמיים (טלק, רווחי Kenvue), לא מחזוריות.",
  "structural_risks": "שחיקת STELARA מביוסימילרים; הסדר טלק 5.5B$ (תשלום ראשון ≤3B$ ב-2027) מותנה ב-95% השתתפות — מגמה חיובית לפי ההנהלה; לחצי תמחור תרופות בארה\"ב.",
- "valuation": "EXPENSIVE — close 263.85$, P/E TTM 40.1 GAAP (מדוכא ע\"י חיוב הטלק), ~23.8x על אמצע הנחיית EPS מותאם 2026 (11.10, הועלתה מ-11.04), FCF yield 3.2%; לא UNJUSTIFIABLE.",
+ "valuation": "EXPENSIVE — current_state: close 270.61$, P/E TTM 41.2 GAAP (מדוכא ע\"י חיוב הטלק), ~26.5x על אמצע הנחיית EPS מותאם 2026 (10.20 אחרי חיוב Ollin), ~24.6x על אמצע 2027 (11.00); FCF yield 3.1%; לא UNJUSTIFIABLE.",
  "red_flags": "none",
  "final_quality": "CORE",
  "override": false,
- "reason": "CORE נשמר: צניחת הרווח ה-GAAP ב-Q3 נובעת מחיוב חד-פעמי להסדר הטלק ומ-IPR&D; בנטרולם D2 על Q2+Q3 ≈-8% ו-3.9pp — לא מופעל.",
+ "reason": "CORE נשמר: נתוני ניסוי חיוביים; קיצוץ הנחיית EPS 2026 ב-01.12 נובע כולו מחיוב IPR&D נרכש (Ollin) — חד-פעמי, לא D4; ב-08.12 יעד צמיחה ארוך טווח הועלה ל-7–9%.",
  "sources": [
   {
    "title": "Johnson & Johnson: Q3 2026 Earnings Call - Transcript (Quartr via Bigdata.com)",
@@ -60,17 +60,37 @@
    "url": "https://wdez.com/2026/07/29/johnson-johnson-lowers-2026-profit-forecast/",
    "date": "2026-07-29",
    "note": "old July guide cut (already known)"
+  },
+  {
+   "title": "JNJ Form 8-K 01.12.2026 — FY26 adj. EPS guidance adjusted for pending Ollin Biosciences acquisition",
+   "date": "2026-12-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000200406/000020040626000201/jnj-20261201.htm"
+  },
+  {
+   "title": "Newsquawk — JNJ adjusts FY26 adj EPS guidance to 10.15–10.25 from 11.05–11.15 on pending Ollin acquisition",
+   "date": "2026-12-01",
+   "url": "https://www.newsquawk.com/headlines/johnson--johnson-jnj-adjusts-fy26-adj-eps-guidance-to-usd-1015-1025-from-usd-1105-1115-exp-1112-on-pending-ollin-biosciences-acquistion"
+  },
+  {
+   "title": "StockAnalysis — J&J raises long-term sales growth target to 7–9%, 2027 outlook (EBR)",
+   "date": "2026-12-08",
+   "url": "https://stockanalysis.com/news/jnj-raises-long-term-sales-growth-target-2027-outlook/"
+  },
+  {
+   "title": "J&J ASH 2026 abstract chart (trispecific data — trigger headline)",
+   "date": "2026-12",
+   "url": "https://www.jnj.com/innovativemedicine/download/ASH-2026-abstract-chart"
   }
  ],
  "previous_final": "CORE",
  "default_label": "CORE",
  "override_code": [],
- "override_evidence": "אין קוד. D2 (10-Q 21.10.26): GAAP Q3/26 רווח לפני מס 34M מול 7,493M ורווח נקי 210M מול 5,152M — בגלל חיוב חד-פעמי להסדר הטלק (Other expense 5,780M מול 478M) + IPR&D impairment 339M + IPR&D נרכש (Firefly). אחרי ניטרול הפריטים שהפרוטוקול מכיר (ליטיגציה, impairment): Q2+Q3/26 רווח לפני מס ≥12.90B מול 13.98B (≤-7.8%), מרווח 25.4% מול 29.3% (-3.9pp; -4.9pp גם אם מנטרלים את כל 478M של 2025) — מתחת לספי -20% / 5pp. הכנסות Q2+Q3 50.71B מול 47.74B (+6.2%); רווח נקי מותאם Q3 6,339M מול 6,801M (-6.8%). D3/D4: אין. עובדות חדשות: דוח Q3 פורסם 13.10.2026 (כבר בסקירה הקודמת); 10-Q הוגש 21.10.2026 — אישר את המספרים; תחזית 2026 הועלתה (מכירות 101.0-101.4B, EPS מותאם 11.05-11.15). | 2026-12-03: headline 'forecast cut' refers to the July-2026 EPS guide cut (29.07) already superseded by the Oct raise to 11.10 — not new. Only new item: Louisiana appeals court upheld a $9.07M talc verdict (25.11.2026) — immaterial vs $5.5B resolution in review. No 8-K/guidance change since 29.11. No code, CORE stays.",
- "review_date": "2026-12-03",
+ "override_evidence": "אין קוד. D2 (10-Q 21.10.26): GAAP Q3/26 רווח לפני מס 34M מול 7,493M ורווח נקי 210M מול 5,152M — בגלל חיוב חד-פעמי להסדר הטלק (Other expense 5,780M מול 478M) + IPR&D impairment 339M + IPR&D נרכש (Firefly). אחרי ניטרול הפריטים שהפרוטוקול מכיר (ליטיגציה, impairment): Q2+Q3/26 רווח לפני מס ≥12.90B מול 13.98B (≤-7.8%), מרווח 25.4% מול 29.3% (-3.9pp; -4.9pp גם אם מנטרלים את כל 478M של 2025) — מתחת לספי -20% / 5pp. הכנסות Q2+Q3 50.71B מול 47.74B (+6.2%); רווח נקי מותאם Q3 6,339M מול 6,801M (-6.8%). D3/D4: אין. עובדות חדשות: דוח Q3 פורסם 13.10.2026 (כבר בסקירה הקודמת); 10-Q הוגש 21.10.2026 — אישר את המספרים; תחזית 2026 הועלתה (מכירות 101.0-101.4B, EPS מותאם 11.05-11.15). | 2026-12-03: headline 'forecast cut' refers to the July-2026 EPS guide cut (29.07) already superseded by the Oct raise to 11.10 — not new. Only new item: Louisiana appeals court upheld a $9.07M talc verdict (25.11.2026) — immaterial vs $5.5B resolution in review. No 8-K/guidance change since 29.11. No code, CORE stays. | 2026-12-13: none. 8-K 01.12.2026: FY26 adj EPS 10.15–10.25 (from 11.05–11.15) only due to acquired IPR&D of pending Ollin deal = one-time (U2-type), not a lasting cause -> not D4. EBR 08.12.2026: LT sales growth target raised 5–7% -> 7–9%; 2027 adj EPS 10.90–11.10.",
+ "review_date": "2026-12-13",
  "review_round": "v2",
  "protocol": "v2",
  "trigger": [
-  "חדשות מהותיות רעות: Why JNJ's Forecast Cut Doesn't Touch Its Dividend Cash"
+  "חדשות מהותיות רעות: Johnson & Johnson reports 100% overall response rate with investigational trispe"
  ],
  "default_source": "SEC EDGAR screen (graded, quality_severity.csv)",
  "checks": [
@@ -80,6 +100,7 @@
   "2026-11-15 weekly: nothing new — no new talc ruling/8-K/guidance change since 08.11 (only price-move headlines, e.g. MarketBeat 09.11); no code.",
   "2026-11-22 weekly: nothing new — no new talc ruling/8-K/guidance change since 15.11 (record $1.5B Baltimore verdict is Dec 2025, already known; $5.5B resolution 27.07 in review); no code",
   "2026-11-29 weekly: nothing new — no new talc ruling/8-K/guidance change since 22.11; Enterprise Business Review set for 08.12.2026 (announced 26.10); no code.",
-  "2026-12-03 news re-review: headline 'forecast cut' refers to the July-2026 EPS guide cut (29.07) already superseded by the Oct raise to 11.10 — not new. Only new item: Louisiana appeals court upheld a $9.07M talc verdict (25.11.2026) — immaterial vs $5.5B resolution in review. No 8-K/guidance change since 29.11. No code, CORE stays."
+  "2026-12-03 news re-review: headline 'forecast cut' refers to the July-2026 EPS guide cut (29.07) already superseded by the Oct raise to 11.10 — not new. Only new item: Louisiana appeals court upheld a $9.07M talc verdict (25.11.2026) — immaterial vs $5.5B resolution in review. No 8-K/guidance change since 29.11. No code, CORE stays.",
+  "2026-12-13 news re-review (headline: 100% ORR with investigational trispecific JNJ-5322 in myeloma, ASH 2026): positive early-phase data, not a code (false positive of the 'bad news' matcher). New facts since 03.12 checked: (1) 8-K 01.12.2026 — FY26 adj. EPS guide cut to 10.15–10.25 from 11.05–11.15 (≈-0.90$/sh) solely for the acquired-IPR&D charge of the pending Ollin Biosciences deal (~3.33B$) — a one-time charge U2 recognises, not a lasting cause -> not D4 (note: the 03.12 check missed this 8-K; recorded now). (2) Enterprise Business Review 08.12.2026 — long-term operational sales growth target RAISED to 7–9%/yr 2026–2032 (from 5–7%), 2027 outlook op. sales +5–6% and adj. EPS 10.90–11.10 (+7.8% at midpoint, after ~1.43$ of deal dilution), FCF 30B in 2029. No new quarter -> D2/D3 unchanged. No code; CORE stays."
  ]
 }

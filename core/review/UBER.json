@@ -14,7 +14,7 @@
  "red_flags": "none — סיכון ה-AV מחייב מעקב, אבל הוא לא דגל אדום קשיח",
  "final_quality": "WATCH",
  "override": false,
- "reason": "New fact (24.11): driverless testing with Nuro/Lucid began. Positive, not a code. D2/D3 not met and the profit failure still has no U-code, so WATCH.",
+ "reason": "WATCH נשמר: תביעה ייצוגית פרטית שהוגשה 10.12 (ללא פסיקה, ללא רגולטור, ללא סכום) אינה D4/D3; כשל הרווחיות עדיין ללא קוד U.",
  "sources": [
   {
    "title": "SEC EDGAR companyfacts UBER (core/sec/UBER.json, core/screen_sec.csv)",
@@ -100,19 +100,29 @@
    "title": "SEC EDGAR companyfacts UBER (core/sec/UBER.json fetched 2026-11-21, incl. Q3 2026 10-Q) — D2/D3",
    "date": "2026-11-21",
    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001543151.json"
+  },
+  {
+   "title": "CalMatters — Drivers sue Uber, saying it's overcharging them for insurance",
+   "date": "2026-12-11",
+   "url": "https://calmatters.org/economy/2026/12/uber-drivers-insurance-lawsuit/"
+  },
+  {
+   "title": "Consumer Watchdog (PR Newswire via Morningstar) — Uber drivers sue to recover insurance overcharges",
+   "date": "2026-12-11",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261211dc17667/consumer-watchdog-uber-drivers-sue-to-recover-insurance-overcharges-alleging-uber-forces-drivers-to-fund-its-own-insurance-company"
   }
  ],
- "review_date": "2026-12-06",
+ "review_date": "2026-12-13",
  "review_round": "v2",
  "default_source": "SEC EDGAR screen",
  "previous_final": "WATCH",
  "reason_prev": "אין override: כשל PROFIT (רווח נקי חיובי ב-3 מתוך 5 שנים) הוא מדד שמתאים לעסק ומשקף רקורד רווחיות קצר אמיתי, ואין כאן בעיית נתונים. אם הרווח הנקי ב-FY2026 יהיה חיובי (TTM 9.6B), המבחן יעבור מכנית עם דוח 10-K בפברואר 2027.",
  "default_v2": "WATCH",
  "override_code": [],
- "override_evidence": "none (2026-11-25). Trigger: Nuro/Lucid/Uber began driverless testing (no safety driver) on Bay Area public roads, BusinessWire/TechCrunch 24.11.2026, ahead of a 2027 launch. Positive and operational, not a D-code; the 'bad news' keyword was a false alarm. D2 not met (EDGAR Q2+Q3 2026 vs Q2+Q3 2025): revenue 28,957M vs 26,118M (+10.9%); operating income 3,337M vs 2,563M (+30.2%); margin 11.5% vs 9.8% (+1.7pp). D3 not met: quarterly FCF positive 4/4 (Q4'25 2,808M, Q1 2,286M, Q2 2,792M, Q3 2,535M); ND/EBITDA 0.72; share_chg3 -2.8%. No new 8-K or guidance change since the Q3 report (04.11). The profit failure (sev 2: net income positive 3/5 years) has no U-code, so WATCH stays.",
+ "override_evidence": "none (2026-11-25). Trigger: Nuro/Lucid/Uber began driverless testing (no safety driver) on Bay Area public roads, BusinessWire/TechCrunch 24.11.2026, ahead of a 2027 launch. Positive and operational, not a D-code; the 'bad news' keyword was a false alarm. D2 not met (EDGAR Q2+Q3 2026 vs Q2+Q3 2025): revenue 28,957M vs 26,118M (+10.9%); operating income 3,337M vs 2,563M (+30.2%); margin 11.5% vs 9.8% (+1.7pp). D3 not met: quarterly FCF positive 4/4 (Q4'25 2,808M, Q1 2,286M, Q2 2,792M, Q3 2,535M); ND/EBITDA 0.72; share_chg3 -2.8%. No new 8-K or guidance change since the Q3 report (04.11). The profit failure (sev 2: net income positive 3/5 years) has no U-code, so WATCH stays. | 2026-12-13: none — proposed driver class action over captive (Aleka) insurance charges filed 10.12.2026, N.D. Cal.; allegation only, no ruling/regulation/quantified exposure -> not D4/D3.",
  "protocol": "v2",
  "trigger": [
-  "חדשות מהותיות רעות: Lucid Rises 4% as Driverless Robotaxi Testing With Nuro and Uber Begins; Tesla F"
+  "חדשות מהותיות רעות: Uber accused of inflating driver insurance costs in class-action lawsuit"
  ],
  "checks": [
   "2026-10-25 weekly: nothing new (no new quarterly report since review_date; D2/D3 checked on EDGAR quarters — no code)",
@@ -121,6 +131,7 @@
   "2026-11-14 news trigger: 'Alphabet faces Uber deal talk' = commentary/speculation (Reuters Breakingviews-style column arguing Google could buy Uber), no announced transaction or Uber 8-K. Waymo-Uber partnership end was reported earlier (July 2026). No new dated adverse event -> no code, WATCH stands.",
   "2026-11-22 weekly: nothing new — no 8-K/guidance change since Q3/26 report 04.11 (already reviewed); no code",
   "2026-11-25 news re-review (Nuro/Lucid/Uber driverless testing 24.11): positive, false alarm. D2 (+10.9% rev, +30% OI over Q2+Q3) and D3 not met. No 8-K or guidance change since 04.11. WATCH stands.",
-  "2026-12-06 weekly: nothing new"
+  "2026-12-06 weekly: nothing new",
+  "2026-12-13 news re-review (headline: Uber accused of inflating driver insurance costs in class-action lawsuit): new fact — proposed class action filed 10.12.2026 in federal court, San Francisco, by 4 drivers (CA/CO/NV) with Consumer Watchdog, alleging overcharged premiums paid to Uber's captive insurer Aleka (antitrust/UCL/false advertising); no damages figure, no regulator, no ruling; Uber calls claims false. A filed private suit is not D4 (needs a court ruling or enacted regulation hitting a core segment) nor D3. No 8-K/guidance change/new quarter since 04.11; D2/D3 unchanged. WATCH stays (profit failure still without a U-code)."
  ]
 }

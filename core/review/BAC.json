@@ -10,11 +10,11 @@
  "capital_allocation": "buybacks 24.1B + דיבידנד 9.6B ב-2025; Q2/26 החזיר 8B. מניות 8.56B→7.55B (−12% ב-4 שנים).",
  "cyclicality": "partly — בנק מחזורי במהותו; ה-ROTCE ברמת שיא רב-שנתית בזכות NII מתאושש, שווקים חזקים ואשראי 'benign'. חלק מהזולות (P/E ~12) נובע מרווחים נוחים במחזור – החמרת אשראי או ירידת ריבית ישחקו אותם.",
  "structural_risks": "רגישות לריבית (תיק ניירות ערך בתשואה נמוכה מ-2020–21), רגולציית הון (Basel III endgame/SLR), סיכון אשראי CRE ומאקרו (הבנק עצמו מציין גיאופוליטיקה ואינפלציה). | v2: הסדר עם OCC ו-FinCEN על ציות BSA/AML (חיוב 1.2B ב-Q3/26) — ציות, לא חשבונאות; אינו D3/D4.",
- "valuation": "FAIR — current_state 16.11.2026: מחיר 50.10$, P/E TTM 11.2, שווי שוק 361.8B; לא UNJUSTIFIABLE.",
+ "valuation": "FAIR — current_state: מחיר 47.06$, P/E TTM 10.5, שווי שוק 339.9B; לא UNJUSTIFIABLE.",
  "red_flags": "none",
  "final_quality": "CORE",
  "override": false,
- "reason": "מכירת מניות ע\"י ברקשייר (13F) היא פעולת מסחר של בעל מניות, לא עובדה חדשה על החברה — אין קוד; CORE נשמר.",
+ "reason": "CORE נשמר: הכותרת היא המלצת אנליסט של BofA על Axon, לא עובדה על BAC; אין 8-K/רבעון/הנחיה חדשים — אין קוד.",
  "sources": [
   {
    "title": "Bank of America Q2 2026 Earnings Call Transcript (Quartr) – ROTCE 17%, CET1 11.2%",
@@ -85,6 +85,16 @@
    "title": "TipRanks/The Fly — Berkshire Hathaway cuts Bank of America stake (13F)",
    "date": "2026-11-15",
    "url": "https://www.tipranks.com/news/the-fly/berkshire-hathaway-cuts-bank-of-america-stake-to-775m-shares"
+  },
+  {
+   "title": "TIKR — Axon analyst coverage (BofA/Raymond James upside notes; headline about Axon, not BAC)",
+   "date": "2026-12",
+   "url": "https://www.tikr.com/blog/axon-stock-rebounded-after-a-sharp-selloff-raymond-james-still-sees-61-upside"
+  },
+  {
+   "title": "Newsquawk — BAC CEO: remain on track to hit 2026 targets",
+   "date": "2026-12",
+   "url": "https://www.newsquawk.com/headlines/bank-of-america-bac-ceo-says-that-they-remain-on-track-to-hit-their-2026-targets"
   }
  ],
  "previous_final": "CORE",
@@ -102,13 +112,14 @@
    "D2_check": "ללא שינוי מהסקירה של 22.10 (אין דוח חדש; Q3/26 כבר נבדק): לא מתקיים.",
    "D1/D3/D4/D5": "לא מתקיים."
   },
-  "2026-11-18": "טריגר: ברקשייר הקטינה שוב את האחזקה ב-BAC (13F לרבעון 3/26, דווח ~15.11.2026). מכירת בעל מניות ≠ D1–D5; אין 8-K/רבעון חדש; D2 ללא שינוי (Q3/26 כבר נבדק)."
+  "2026-11-18": "טריגר: ברקשייר הקטינה שוב את האחזקה ב-BAC (13F לרבעון 3/26, דווח ~15.11.2026). מכירת בעל מניות ≠ D1–D5; אין 8-K/רבעון חדש; D2 ללא שינוי (Q3/26 כבר נבדק).",
+  "2026-12-13": "2026-12-13: none — trigger is a BofA Securities analyst note on Axon (third-party stock), not a BAC event; no new 8-K/quarter/guidance since 06.12."
  },
- "review_date": "2026-12-06",
+ "review_date": "2026-12-13",
  "review_round": "v2",
  "protocol": "v2",
  "trigger": [
-  "חדשות מהותיות רעות: Bank of America Stocks Move Lower as Berkshire Cuts Stake Another 5.7%"
+  "חדשות מהותיות רעות: Axon Has Disappointed for a Year: Why Bank of America Still Sees 60% Upside"
  ],
  "checks": [
   "2026-10-31 news trigger (DoorDash/BofA analyst note) irrelevant to BAC; 8-Ks 21.10 & 23.10 routine; codes: none",
@@ -116,6 +127,7 @@
   "2026-11-15 news re-review: securities class action (SDNY 26-cv-9137, filed ~Oct 2026, lead-plaintiff deadline 15.12) over AML-fine disclosure — private suit, no restatement/regulator accounting probe/court ruling; D2 unchanged (no new quarter); no new 8-K found since 23.10; codes: none.",
   "2026-11-18 news re-review: Berkshire Hathaway 13F (Q3/26) shows another cut of its BAC stake — shareholder trading, not a company fact; no new 8-K/quarter/guidance since 23.10; D1–D5 none; codes: none.",
   "2026-11-29 weekly: minor — Bloomberg headline 27.11.2026 'Banks Facing Bond Price-Fixing Trial Agree to Pay Over $400 Million' (multi-bank private antitrust settlement, shared among many banks, immaterial vs BAC NI) — not a regulator accounting probe/restatement; no new 8-K/quarter/guidance; no code.",
-  "2026-12-06 weekly: nothing new — 8-K 20.11.2026 = bylaw amendments (Item 5.03, routine); no new quarter/guidance; no code"
+  "2026-12-06 weekly: nothing new — 8-K 20.11.2026 = bylaw amendments (Item 5.03, routine); no new quarter/guidance; no code",
+  "2026-12-13 news re-review (headline 'Axon Has Disappointed for a Year: Why Bank of America Still Sees 60% Upside'): false positive — a BofA Securities analyst note on Axon (AXON), not a fact about BAC. Web search (Bigdata.com out of credits): no new BAC 8-K, quarter or guidance since 06.12 (last report Q3/26 14.10; CEO says on track for 2026 targets). D2/D3 unchanged (no new quarter). No code; CORE stays."
  ]
 }

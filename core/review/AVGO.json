@@ -3,9 +3,9 @@
  "excel_status": "WATCH",
  "excel_fails": "דילול",
  "business_quality": "מובילה ב-custom AI accelerators (XPU) ו-networking ל-6 hyperscalers + VMware; חפיר חזק בעיצוב שבבים מותאמים ובתוכנת תשתית.",
- "growth": "עבר: הכנסות 27.5B→63.9B (FY21–FY25). קדימה (הנחיית חברה): Q4 FY26 34.8B, +93%; AI ~115B ב-FY27 ו-230B ב-FY28. קונצנזוס FY27 מכירות 174B (הערכה).",
+ "growth": "עבר: הכנסות 27.5B→63.9B (FY21–FY25). קדימה (הנחיית חברה): Q4 FY26 34.8B, +93%; AI ~115B ב-FY27 ו-230B ב-FY28. קונצנזוס FY27 מכירות 174B (הערכה). בפועל Q4 FY26: 35.4B (+97%); הנחיה Q1 FY27 ~38.7B (+~100%).",
  "profitability": "TTM: מרווח גולמי 68.8%, תפעולי 48.4%, ROIC 24%. non-GAAP תפעולי 68% ב-Q3 FY26. capex זניח (623M ב-FY25) – מודל fabless.",
- "fcf": "FCF עלה 13.3B→26.9B (FY21–FY25); Q3 FY26 FCF 13.7B (46% מההכנסות). איכות גבוהה, אבל SBC 7.6B ב-FY25 (12% מההכנסות) מקטין FCF 'אמיתי'.",
+ "fcf": "FCF עלה 13.3B→26.9B (FY21–FY25); Q3 FY26 FCF 13.7B (46% מההכנסות). איכות גבוהה, אבל SBC 7.6B ב-FY25 (12% מההכנסות) מקטין FCF 'אמיתי'. Q4 FY26 FCF 13.3B (38% מההכנסות, 09.12.2026).",
  "balance_sheet": "חוב 65.1B מול מזומן 16.2B; net debt/EBITDA 0.68, כיסוי ריבית 13.8x. מנוף ירד מאז VMware. לא מסוכן.",
  "capital_allocation": "דיבידנד 11.1B + buyback 6.3B ב-FY25. מניות מדוללות 4,270M→4,853M (FY23–FY25) בעיקר בגלל רכישת VMware שמומנה חלקית במניות; מאז ~1% בשנה (4,860M→4,887M ב-Q3 YoY).",
  "cyclicality": "partly — EDGAR: מרווח תפעולי TTM 48% מול ממוצע FY21–25 ~37% (1.3x), רווח נקי TTM 38.3B מול ממוצע FY21–25 ~12.2B (3.1x). D1 לא הופעל: התעשייה (fabless custom silicon/networking + תוכנה) אינה ברשימת התעשיות המחזוריות של הפרוטוקול (semicap/memory); עדיין סיכון ריכוזיות AI capex.",
@@ -50,6 +50,11 @@
    "title": "SEC EDGAR companyfacts AVGO (core/sec/AVGO.json, fetched 2026-10-17) — quarterly series used for D2/D3",
    "date": "2026-10-17",
    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json"
+  },
+  {
+   "title": "Broadcom Q4 & FY2026 financial results and quarterly dividend (press release)",
+   "date": "2026-12-09",
+   "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"
   }
  ],
  "previous_final": "CORE",
@@ -57,11 +62,12 @@
  "override_code": [
   "U2"
  ],
- "override_evidence": "U2 (דילול מרכישה במימון מניות): VMware נסגרה 22.11.2023 והונפקו ~544M מניות (מותאם split 10:1) — זה ה-share_chg3 14.5% (EDGAR FY). מאז הסגירה: מניות מדוללות 4,799M (Q2 FY24, 5.5.2024, הרבעון המלא הראשון אחרי הסגירה) → 4,887M (Q3 FY26, 2.8.2026) = +1.8% ב-2.25 שנים ≈ +0.8%/שנה (≤2%), SBC 9.5% מההכנסות (≤15%). מקור: EDGAR companyfacts quarterly shares_diluted. אחרי התיקון אין כשלים → CORE. D2: הכנסות +47.9%/+85.5% ורווח תפעולי +85%/+171% ב-Q2/Q3 FY26 — לא. D3: FCF חיובי, ND/EBITDA 0.72 — לא. D5: לא. | 2026-11-11: אין קוד חדש. תזוזת מחיר בלבד (+13% מאז 8.11); אין 8-K/שינוי הנחיה חדש; דוח Q4 FY26 צפוי בדצמבר. U2 (דילול VMware, +0.8%/שנה מאז הסגירה) נשאר בתוקף.",
+ "override_evidence": "U2 (דילול מרכישה במימון מניות): VMware נסגרה 22.11.2023 והונפקו ~544M מניות (מותאם split 10:1) — זה ה-share_chg3 14.5% (EDGAR FY). מאז הסגירה: מניות מדוללות 4,799M (Q2 FY24, 5.5.2024, הרבעון המלא הראשון אחרי הסגירה) → 4,887M (Q3 FY26, 2.8.2026) = +1.8% ב-2.25 שנים ≈ +0.8%/שנה (≤2%), SBC 9.5% מההכנסות (≤15%). מקור: EDGAR companyfacts quarterly shares_diluted. אחרי התיקון אין כשלים → CORE. D2: הכנסות +47.9%/+85.5% ורווח תפעולי +85%/+171% ב-Q2/Q3 FY26 — לא. D3: FCF חיובי, ND/EBITDA 0.72 — לא. D5: לא. | 2026-11-11: אין קוד חדש. תזוזת מחיר בלבד (+13% מאז 8.11); אין 8-K/שינוי הנחיה חדש; דוח Q4 FY26 צפוי בדצמבר. U2 (דילול VMware, +0.8%/שנה מאז הסגירה) נשאר בתוקף. | 2026-12-13: Q4 FY26 (09.12.2026) — rev 35.44B (+97%), GAAP OI 19.44B (+159%), FCF 13.34B, diluted shares 4,882M (+~0.7%/yr since Q2 FY24) -> U2 stands, no D2/D3.",
  "trigger": [
-  "תזוזה +13% מאז הסקירה"
+  "תזוזה +13% מאז הסקירה",
+  "דוח Q4 FY26 (09.12.2026) + weekly"
  ],
- "review_date": "2026-12-06",
+ "review_date": "2026-12-13",
  "review_round": "v2",
  "protocol": "v2",
  "checks": [
@@ -70,6 +76,7 @@
   "2026-11-11 תזוזה +13% מאז הסקירה: אין קוד חדש. תזוזת מחיר בלבד (+13% מאז 8.11); אין 8-K/שינוי הנחיה חדש; דוח Q4 FY26 צפוי בדצמבר. U2 (דילול VMware, +0.8%/שנה מאז הסגירה) נשאר בתוקף.",
   "2026-11-22 weekly: nothing new — no 8-K/guidance change; Q4 FY26 report set for 09.12.2026 (Broadcom IR); U2 stands; no code.",
   "2026-11-29 weekly: nothing new (no 8-K/guidance change; Q4 FY26 report still set for 09.12.2026; U2 stands; no code)",
-  "2026-12-06 weekly: nothing new — no 8-K/guidance change; Q4 FY26 report set for 09.12.2026 (Broadcom IR); U2 stands; no code"
+  "2026-12-06 weekly: nothing new — no 8-K/guidance change; Q4 FY26 report set for 09.12.2026 (Broadcom IR); U2 stands; no code",
+  "2026-12-13 weekly + report (Q4 FY26, 09.12.2026): no code. Q4 rev 35,442M vs 18,015M (+97%), GAAP OI 19,436M vs 7,508M (+159%); Q3+Q4 FY26 rev 65.0B vs ~34.0B (+91%) -> no D2. FCF Q4 13,344M (positive 4/4) -> no D3. Diluted shares 4,882M (Q4 FY26) vs 4,799M (Q2 FY24) = ~+0.7%/yr since VMware close -> U2 stands. Guide Q1 FY27 rev ~38.7B (+~100%); dividend +11% to 0.72$; new 20B buyback. CORE stands."
  ]
 }

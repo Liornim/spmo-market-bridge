@@ -14,7 +14,7 @@
  "red_flags": "none",
  "final_quality": "CORE",
  "override": false,
- "reason": "CORE נשמר: תביעת עובדת בודדת אינה עובדה כמותית או אירוע מבני.",
+ "reason": "CORE נשמר: הכותרת היא המלצת אנליסט של Morgan Stanley על Ford, לא עובדה על MS; אין 8-K/רבעון/הנחיה חדשים — אין קוד.",
  "sources": [
   {
    "title": "Morgan Stanley 2Q26 earnings release (8-K)",
@@ -35,17 +35,27 @@
    "title": "TIKR: Morgan Stanley -6%, Goldman -6%, Citi -5% as market selloff drags Wall Street banks — no company news",
    "date": "2026-11-05",
    "url": "https://www.tikr.com/blog/morgan-stanley-sinks-6-goldman-down-6-citi-down-5-as-market-selloff-drags-wall-street-banks"
+  },
+  {
+   "title": "TIKR — Ford keeps sliding; Morgan Stanley sees upside (energy storage) — analyst note on Ford, not MS",
+   "date": "2026-12",
+   "url": "https://www.tikr.com/blog/ford-keeps-sliding-morgan-stanley-sees-33-upside-and-the-reason-is-energy-storage"
+  },
+  {
+   "title": "Cryptonomist — Ford stock outlook (MS note)",
+   "date": "2026-12-04",
+   "url": "https://en.cryptonomist.ch/2026/12/04/ford-stock-outlook/"
   }
  ],
  "previous_final": "CORE",
  "default_quality": "CORE",
  "override_code": [],
- "override_evidence": "אין קוד. תביעת עבודה פרטנית של עובדת לשעבר (סביבת עבודה עוינת) — אינה רגולטור, אינה חשבונאית, אינה פוגעת בסגמנט ליבה: לא D3/D4. אין 8-K/שינוי הנחיה מאז 29.11. D2 (FIN): Q2+Q3/26 צמיחה ברווח — לא חל. D3: מניות מדוללות 1,593M→1,569M.",
- "review_date": "2026-12-04",
+ "override_evidence": "אין קוד. תביעת עבודה פרטנית של עובדת לשעבר (סביבת עבודה עוינת) — אינה רגולטור, אינה חשבונאית, אינה פוגעת בסגמנט ליבה: לא D3/D4. אין 8-K/שינוי הנחיה מאז 29.11. D2 (FIN): Q2+Q3/26 צמיחה ברווח — לא חל. D3: מניות מדוללות 1,593M→1,569M. | 2026-12-13: none — trigger is a Morgan Stanley analyst note on Ford (third-party stock), not an MS event; no new 8-K/quarter/guidance since 04.12.",
+ "review_date": "2026-12-13",
  "review_round": "v2",
  "protocol": "v2",
  "trigger": [
-  "חדשות מהותיות רעות: Ex-Morgan Stanley Advisors' Risk Officer Sues Over 'Hostile Workplace'"
+  "חדשות מהותיות רעות: Ford Has Disappointed Since May: Why Morgan Stanley Sees 29% Upside"
  ],
  "checks": [
   "2026-11-01 weekly: nothing new (Q3/26 report 2026-10-14 already reviewed; no material 8-K found)",
@@ -53,6 +63,7 @@
   "2026-11-15 weekly: nothing new — searched 8-K/regulatory news since 08.11: only conference appearances (BMO financials conf); no guidance change; no code",
   "2026-11-22 move trigger (-13%): sector selloff, no MS-specific 8-K/guidance; codes: none",
   "2026-11-29 weekly: minor — Bloomberg 27.11.2026 multi-bank bond price-fixing settlement (> $400M shared among many banks; private civil, immaterial) and Raymond James recruiting a $320M advisor team (25.11) — not codes; no 8-K/guidance change; no code.",
-  "2026-12-04 news re-review: אין קוד. תביעת עבודה פרטנית של עובדת לשעבר (סביבת עבודה עוינת) — אינה רגולטור, אינה חשבונאית, אינה פוגעת בסגמנט ליבה: לא D3/D4. אין 8-K/שינוי הנחיה מאז 29.11. D2 (FIN): Q2+Q3/26 צמיחה ברווח — לא חל. D3: מניות מדוללות 1,593M→1,569M."
+  "2026-12-04 news re-review: אין קוד. תביעת עבודה פרטנית של עובדת לשעבר (סביבת עבודה עוינת) — אינה רגולטור, אינה חשבונאית, אינה פוגעת בסגמנט ליבה: לא D3/D4. אין 8-K/שינוי הנחיה מאז 29.11. D2 (FIN): Q2+Q3/26 צמיחה ברווח — לא חל. D3: מניות מדוללות 1,593M→1,569M.",
+  "2026-12-13 news re-review (headline 'Ford Has Disappointed Since May: Why Morgan Stanley Sees 29% Upside'): false positive — a Morgan Stanley analyst note upgrading/defending Ford (F), not a fact about MS. Web search (Bigdata.com out of credits): no new MS 8-K, quarter or guidance since 04.12 (last report Q3/26 14.10). D2/D3 unchanged. No code; CORE stays."
  ]
 }

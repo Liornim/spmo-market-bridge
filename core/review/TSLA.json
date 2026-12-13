@@ -14,7 +14,7 @@
   "red_flags": "שחיקה מבנית ברווחיות עסק הליבה; שווי תלוי כמעט כולו באירועים ספקולטיביים (רובוטקסי/Optimus); FCF רבעוני שלילי",
   "final_quality": "NON-CORE",
   "override": false,
-  "reason": "NON-CORE stays: the trigger is an analyst note (Morgan Stanley) on a possible merger revival — not an allowed code; no new 8-K or guidance.",
+  "reason": "NON-CORE נשמר: הטריגר הוא פרשנות על ירידת מחיר אחרי ביטול שיחות SpaceX (כבר נסקר); אין 8-K/הנחיה חדשים; ברירת מחדל NON-CORE ללא קוד שדרוג.",
   "sources": [
     {
       "title": "Tesla Q2 2026 earnings results (EVwire recap of shareholder update)",
@@ -104,6 +104,16 @@
     {
       "url": "https://www.tikr.com/blog/tesla-falls-4-as-morgan-stanley-says-spacex-merger-revival-may-need-a-1t-market-cap-gap",
       "date": "2026-12-09"
+    },
+    {
+      "title": "TradingNews — TSLA drops 11% as SpaceX talks fail (8-K 07.12, no guidance change)",
+      "date": "2026-12-07",
+      "url": "https://www.tradingnews.com/news/tesla-tsla-drops-11-to-36551-as-spacex-talks-fail-410-usd-gap-fill-is-the-upside-target"
+    },
+    {
+      "title": "Stocktwits/Reuters — Tesla China-made sales Nov 2026 85,729 (-1.1% YoY)",
+      "date": "2026-12-02",
+      "url": "https://stocktwits.com/news-articles/markets/equity/tesla-china-made-ev-sales-snap-12-month-growth-streak-in-november/cN5TmhDR9pN"
     }
   ],
   "previous_final": "NON-CORE",
@@ -114,9 +124,9 @@
     "news-2026-12-10": "אין קוד חדש. הטריגר: ניתוח Morgan Stanley (TIKR/Yahoo 9–10.12.2026) שחידוש מיזוג SpaceX עשוי לדרוש פער שווי של ~1T$ — דעת אנליסט, אין הסכם/8-K/שינוי הנחיה; ירידה של 4% היא מחיר בלבד. ברירת מחדל NON-CORE (חומרה 7) ללא קוד שדרוג; D2 (OI Q2+Q3/26 ‏‎-56%) ו-D5 (P/E TTM 381) נשארים לתיעוד."
   },
   "trigger": [
-    "חדשות מהותיות רעות: Tesla Falls 4% as Morgan Stanley Says SpaceX Merger Revival May Need a “$1T Mark"
+    "חדשות מהותיות רעות: “The Bid That Carried This Stock for Six Weeks Is Gone”: Tesla Sinks 11% in a Mo"
   ],
-  "review_date": "2026-12-10",
+  "review_date": "2026-12-13",
   "review_round": "v2",
   "protocol": "v2",
   "checks": [
@@ -128,6 +138,7 @@
     "2026-11-29 weekly: nothing new — SpaceX merger still only talks (no agreement/8-K); November US sales-weakness estimates are third-party, no new quarter; no code.",
     "2026-12-06 weekly: nothing new — SpaceX merger still in negotiation, \"no terms announced\", no SEC filing (StockAnalysis/CNBC 03.12.2026); no code",
     "2026-12-08 v2 re-review (news trigger: SpaceX deal / analyst warning): 07.12 SEC filing — merger talks terminated over valuation; no guidance change, no accounting/regulator event; no new code; stays NON-CORE.",
-    "2026-12-10 v2 re-review (news: Morgan Stanley on SpaceX merger revival needing a ~$1T market-cap gap, 9-10.12.2026): analyst view after the 7.12 termination; no new 8-K/agreement/guidance; price drop -4% is not a code; stays NON-CORE (default, D2/D5 on record)."
+    "2026-12-10 v2 re-review (news: Morgan Stanley on SpaceX merger revival needing a ~$1T market-cap gap, 9-10.12.2026): analyst view after the 7.12 termination; no new 8-K/agreement/guidance; price drop -4% is not a code; stays NON-CORE (default, D2/D5 on record).",
+    "2026-12-13 news re-review (headline: 'The Bid That Carried This Stock for Six Weeks Is Gone': Tesla sinks 11% in a month): price-action commentary after the 07.12 SpaceX-talks termination 8-K (already reviewed 08.12/10.12) — a price move alone is not a code. Other new data: CPCA 02.12 — China-made Nov deliveries 85,729 (-1.1% YoY), sales data not a code; EU FSD committee vote set 15.12 (future event). No new 8-K/guidance/quarter since 10.12. D2/D5 remain on record; stays NON-CORE (default)."
   ]
 }
