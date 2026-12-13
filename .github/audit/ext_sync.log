@@ -1,25 +1,25 @@
-ext sync (Alpaca SIP): 131 symbols, 2026-12-02T05:25:46.000Z .. 2026-12-09T05:09:46.000Z
-alpaca AAPL..BAC: 7 page(s)
-alpaca BITX..DDOG: 6 page(s)
-alpaca DE..JNJ: 6 page(s)
-alpaca JPM..MSTR: 6 page(s)
-alpaca MU..SHOP: 7 page(s)
-alpaca SMCI..V: 7 page(s)
-alpaca VOO..XOM: 3 page(s)
+ext sync (Alpaca SIP): 131 symbols, 2026-11-14T09:10:20.000Z .. 2026-12-13T08:54:20.000Z
+alpaca AAPL..BAC: 23 page(s)
+alpaca BITX..DDOG: 20 page(s)
+alpaca DE..JNJ: 21 page(s)
+alpaca JPM..MSTR: 21 page(s)
+alpaca MU..SHOP: 24 page(s)
+alpaca SMCI..V: 24 page(s)
+alpaca VOO..XOM: 11 page(s)
 [20/131] compared · pending writes 8
 [40/131] compared · pending writes 8
 [60/131] compared · pending writes 8
-[80/131] compared · pending writes 8
+[80/131] compared · pending writes 5
 [100/131] compared · pending writes 5
 [120/131] compared · pending writes 5
 [131/131] compared · pending writes 8
 
 ## pre/after-market sync (Alpaca SIP)
-extended minutes from Alpaca: 103918
-inserted: 17691
-prices corrected: 3
+extended minutes from Alpaca: 401146
+inserted: 60791
+prices corrected: 38
 deleted (not in Alpaca): 1
-rows in archive_ext_bars: 541503
+rows in archive_ext_bars: 579976
 not on Alpaca: none
 symbols failed: 0
 EXT_VERDICT: PASS
