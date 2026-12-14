@@ -1,5 +1,5 @@
 QA count check — 2 symbols × 3 sessions (2026-12-09 → 2026-12-11), method: exact server-side COUNT per symbol-day
-Requests: 13 (retries 0), 0.8s. CSV: /home/runner/work/spmo-market-bridge/spmo-market-bridge/.github/audit/qa_count.csv
+Requests: 13 (retries 0), 0.6s. CSV: /home/runner/work/spmo-market-bridge/spmo-market-bridge/.github/audit/qa_count.csv
 
 Symbol-days checked: 6
   OK    6
@@ -18,3 +18,4 @@ Non-OK symbol-days: 0
 symbol   date         status  session  day  expected  note
 
 Symbols whose first data day is after 2026-12-09: 0
+EGRESS qa_count_check.mjs: 0.0 MB in 13 Supabase requests

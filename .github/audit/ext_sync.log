@@ -1,13 +1,14 @@
-ext sync (Alpaca SIP): 2 symbols, 2026-12-09T14:15:58.000Z .. 2026-12-14T13:59:58.000Z
+ext sync (Alpaca SIP): 2 symbols, 2026-12-09T14:20:07.000Z .. 2026-12-14T14:04:07.000Z
 alpaca AAPL..NVDA: 1 page(s)
 [2/2] compared · pending writes 2
 
 ## pre/after-market sync (Alpaca SIP)
-extended minutes from Alpaca: 3038
-inserted: 499
+extended minutes from Alpaca: 3039
+inserted: 10
 prices corrected: 0
 deleted (not in Alpaca): 0
-rows in archive_ext_bars: 503498
+rows in archive_ext_bars: 503508
 not on Alpaca: none
 symbols failed: 0
 EXT_VERDICT: PASS
+EGRESS ext_sync.mjs: 0.2 MB in 8 Supabase requests

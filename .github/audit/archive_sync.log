@@ -1,4 +1,4 @@
-archive sync (Alpaca SIP): 2 symbols, 4 trading days 2026-12-09..2026-12-14 (to 2026-12-14T13:59:55.000Z)
+archive sync (Alpaca SIP): 2 symbols, 4 trading days 2026-12-09..2026-12-14 (to 2026-12-14T14:04:04.000Z)
 [1/2] AAPL: 3 days, alpaca 1170 + flat 0, inserted 0, price-corrected 0, volume-corrected 0, deleted 0
 [2/2] NVDA: 3 days, alpaca 1170 + flat 0, inserted 0, price-corrected 0, volume-corrected 0, deleted 0
 
@@ -12,3 +12,4 @@ rows deleted (not a session minute): 0
 not on Alpaca (archive untouched): none
 symbols failed: 0
 SYNC_VERDICT: PASS
+EGRESS archive_sync.mjs: 0.2 MB in 5 Supabase requests
