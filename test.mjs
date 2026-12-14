@@ -1976,14 +1976,17 @@ check('/view still serves its own page (no regression)', /<svg id="svg"/.test((a
   for (const s of fill) await get('/watch/remove/' + s);
   check('room is reported', typeof (await get('/watch')).j().room === 'number');
 
-  // archive dates
+  // archive dates (recent weekdays: the route samples the last 45 days)
+  const dd3 = []; for (let k = 1; dd3.length < 3; k++) { const d = new Date(Date.now() - k * 86400000); if (d.getUTCDay() % 6) dd3.unshift(d.toISOString().slice(0, 10)); }
   const realFetch = globalThis.fetch;
   globalThis.fetch = async (u, o) => {
     if (/supabase\.co\/rest/.test(String(u))) {
       const hdr = n => ({ get: k => k.toLowerCase() === 'content-range' ? '0-0/' + n : null });
       if (/archive_symbols/.test(String(u))) return { status: 200, text: async () => JSON.stringify([{ id: 9, symbol: 'SPY' }]), headers: hdr(1) };
-      const rows = []; ['2026-09-01', '2026-09-02', '2026-09-03'].forEach(d => { for (let i = 0; i < 5; i++)
-        rows.push({ symbol_id: 9, unix: Math.floor(Date.parse(d + 'T13:30:00Z') / 1000) + i * 60, o: 1, h: 1, l: 1, c: 1, v: 1 }); });
+      let rows = []; dd3.forEach(d => { for (let i = 0; i < 390; i++)
+        rows.push({ symbol_id: 9, unix: Math.floor(Date.parse(d + 'T14:30:00Z') / 1000) + i * 60, o: 1, h: 1, l: 1, c: 1, v: 1 }); });
+      const inF = String(u).match(/unix=in\.\(([\d,]+)\)/);
+      if (inF) { const want = new Set(inF[1].split(',').map(Number)); rows = rows.filter(r => want.has(r.unix)); }
       const off = +((String(u).match(/offset=(\d+)/) || [0, 0])[1]);
       return { status: 200, text: async () => JSON.stringify(rows.slice(off, off + 1000)), headers: hdr(rows.length) };
     }
@@ -1993,7 +1996,7 @@ check('/view still serves its own page (no regression)', /<svg id="svg"/.test((a
   const rd = await mod.fetch(new Request('https://x/archive/dates'), eD, ctx);
   const dj = JSON.parse(await rd.text());
   check('/archive/dates lists the sessions the archive holds, newest first',
-    dj.dates.length === 3 && dj.dates[0] === '2026-09-03', dj.dates.join(','));
+    dj.dates.length === 3 && dj.dates[0] === dd3[2], dj.dates.join(','));
   globalThis.fetch = realFetch;
   upstream.bars = null;
 }
@@ -2168,8 +2171,10 @@ check('/view still serves its own page (no regression)', /<svg id="svg"/.test((a
   const realFetch = globalThis.fetch;
   // SPY has four days; the newest day exists for SPY alone
   const perSym = {};
-  const NEW = '2026-09-04';
-  const ALL = ['2026-08-31', '2026-09-01', '2026-09-02', '2026-09-03'];
+  // recent weekdays: the route samples the last 45 days (2026-12-14, Supabase egress)
+  const wk = []; for (let k = 1; wk.length < 5; k++) { const d = new Date(Date.now() - k * 86400000); if (d.getUTCDay() % 6) wk.unshift(d.toISOString().slice(0, 10)); }
+  const NEW = wk[4];
+  const ALL = wk.slice(0, 4);
   ['SPY', 'QQQ', 'NVDA', 'AAPL', 'MSFT', 'AMZN', 'META', 'JPM', 'WMT', 'XOM'].forEach((s, i) => {
     perSym[s] = { id: i + 1, days: ALL.concat(s === 'SPY' ? [NEW] : []) };
   });
@@ -2180,24 +2185,35 @@ check('/view still serves its own page (no regression)', /<svg id="svg"/.test((a
         return { status: 200, text: async () => JSON.stringify(Object.keys(perSym).map(s => ({ id: perSym[s].id, symbol: s }))), headers: hdr(10) };
       const id = +((String(u).match(/symbol_id=eq\.(\d+)/) || [0, 1])[1]);
       const sym = Object.keys(perSym).find(s => perSym[s].id === id) || 'SPY';
-      const rows = [];
-      perSym[sym].days.forEach(d => { for (let i = 0; i < 3; i++)
-        rows.push({ unix: Math.floor(Date.parse(d + 'T13:30:00Z') / 1000) + i * 60, o: 1e6, h: 1e6, l: 1e6, c: 1e6, v: 1 }); });
+      let rows = [];
+      perSym[sym].days.forEach(d => { for (let i = 0; i < 390; i++)
+        rows.push({ unix: Math.floor(Date.parse(d + 'T14:30:00Z') / 1000) + i * 60, o: 1e6, h: 1e6, l: 1e6, c: 1e6, v: 1 }); });
+      const inF = String(u).match(/unix=in\.\(([\d,]+)\)/);
+      if (inF) { const want = new Set(inF[1].split(',').map(Number)); rows = rows.filter(r => want.has(r.unix)); }
       const off = +((String(u).match(/offset=(\d+)/) || [0, 0])[1]);
       return { status: 200, text: async () => JSON.stringify(rows.slice(off, off + 1000)), headers: hdr(rows.length) };
     }
     return realFetch(u, o);
   };
   const eD2 = { DB: db, RATE_PER_MIN: 1000000, SUPABASE_URL: 'https://p.supabase.co', SUPABASE_KEY: 'k' };
-  const r = await mod.fetch(new Request('https://x/archive/dates'), eD2, ctx);
+  const r = await mod.fetch(new Request('https://x/archive/dates?fresh=1'), eD2, ctx);
   const j2 = JSON.parse(await r.text());
   check('a day only one symbol has is NOT reported as covered',
     j2.covered.indexOf(NEW) < 0, 'covered: ' + j2.covered.join(','));
   check('it is reported as still being collected', j2.collecting.indexOf(NEW) >= 0, j2.collecting.join(','));
-  check('the latest COVERED day is the one to show', j2.latest_covered === '2026-09-03', j2.latest_covered);
+  check('the latest COVERED day is the one to show', j2.latest_covered === ALL[3], j2.latest_covered);
   check('days every symbol has are covered', j2.covered.length === 4, j2.covered.length + '');
-  check('coverage counts are reported per day', j2.coverage[NEW] === 1 && j2.coverage['2026-09-03'] === 10,
+  check('coverage counts are reported per day', j2.coverage[NEW] === 1 && j2.coverage[ALL[3]] === 10,
     JSON.stringify(j2.coverage));
+  // Supabase egress (2026-12-14): one small request per probe, and a repeat within 5 minutes reads nothing
+  let sbCalls = 0, sbBytes = 0; const countingFetch = globalThis.fetch;
+  globalThis.fetch = async (u, o) => { const r0 = await countingFetch(u, o);
+    if (/supabase\.co\/rest\/v1\/archive_bars/.test(String(u))) { sbCalls++; const t = await r0.text(); sbBytes += t.length; return { status: r0.status, text: async () => t, headers: r0.headers }; } return r0; };
+  await mod.fetch(new Request('https://x/archive/dates?fresh=1'), eD2, ctx);
+  check('/archive/dates reads only sample minutes: one request per probe, a few KB', sbCalls === 10 && sbBytes < 20000, sbCalls + ' calls, ' + sbBytes + ' bytes');
+  sbCalls = 0;
+  const again = JSON.parse(await (await mod.fetch(new Request('https://x/archive/dates'), eD2, ctx)).text());
+  check('a repeat within 5 minutes is answered from memory', again.cached === true && sbCalls === 0, sbCalls + ' calls');
   globalThis.fetch = realFetch;
 }
 

@@ -1317,21 +1317,25 @@ async function archiveWrite(env, sym, bars) {
 // day look partial because it was cut at the page edge. Read in pages until a
 // page comes back short.
 const ARCHIVE_PAGE = 1000;
-async function archiveRead(env, sym, fromUnix, toUnix, limit) {
+// unixOnly (2026-12-14, Supabase egress): callers that only count minutes per day ask for the
+// timestamp column alone — about a fifth of the bytes of a full row. Rows then carry date/time only.
+let _datesMemo = null;   // /archive/dates answer, per isolate, 5 minutes
+const _sessionMemo = new Map();   // /board: a finished session's archive rows, per isolate, 30 minutes
+async function archiveRead(env, sym, fromUnix, toUnix, limit, unixOnly) {
   const id = await archiveId(env, sym, false);
   if (id == null) return [];              // never registered: nothing to read, nothing to create
   const want = limit || 30000;
   const out = [];
   let offset = 0;
   while (out.length < want) {
-    const q = new URLSearchParams({ select: 'unix,o,h,l,c,v', symbol_id: 'eq.' + id,
+    const q = new URLSearchParams({ select: unixOnly ? 'unix' : 'unix,o,h,l,c,v', symbol_id: 'eq.' + id,
       order: 'unix.asc', limit: String(Math.min(ARCHIVE_PAGE, want - out.length)),
       offset: String(offset) });
     if (fromUnix) q.append('unix', 'gte.' + fromUnix);
     if (toUnix) q.append('unix', 'lte.' + toUnix);
     const r = await sb(env, 'archive_bars?' + q.toString());
     const page = JSON.parse(r.text);
-    page.forEach(x => { if (isSessionMinute(+x.unix)) out.push(decodeBar(x, sym)); });   // canonical rows only (v249)
+    page.forEach(x => { if (isSessionMinute(+x.unix)) out.push(unixOnly ? Object.assign({ symbol: sym, unix: +x.unix }, localDateTime(+x.unix)) : decodeBar(x, sym)); });   // canonical rows only (v249)
     if (page.length < ARCHIVE_PAGE) break;      // short page: nothing left
     offset += page.length;
     if (offset > 200000) break;                 // never loop forever
@@ -2727,7 +2731,7 @@ async function handle(req, env, ctx) {
           // which id it resolved. If this disagrees with per_id above, the
           // fault is in id resolution; if it agrees, /days is reading a
           // different symbol's rows under a shared id.
-          const viaDays = await archiveRead(env, sym, null, null, 60000);
+          const viaDays = await archiveRead(env, sym, null, null, 60000, true);
           const byDay = {}; viaDays.forEach(r2 => { byDay[r2.date] = (byDay[r2.date] || 0) + 1; });
           out.archive.as_days_route_sees_it = { id_resolved: archiveIds ? archiveIds[sym] : null,
             rows: viaDays.length, days: byDay };
@@ -3038,12 +3042,33 @@ async function handle(req, env, ctx) {
         // day, which is a collection in progress, not a gap to fill by hand.
         const probes = (url.searchParams.get('symbols') || 'SPY,QQQ,NVDA,AAPL,MSFT,AMZN,META,JPM,WMT,XOM')
           .split(',').map(s => s.trim().toUpperCase()).filter(validSym).slice(0, 10);
+        // 2026-12-14 (Supabase egress): this ran on every scanner refresh (every 5 minutes) and read
+        // every candle of 10 symbols — ~136K full rows, ~10 MB — to learn which DAYS exist. It now asks
+        // each probe for 3 sample minutes (09:30, 12:00, 15:59 ET) of each weekday in the last 45 days:
+        // ~100 timestamps per probe. A day counts as held when any sample is there; `bars_seen` is the
+        // number of samples found (of 3), not of minutes. The answer is kept 5 minutes per isolate.
+        const memoKey = probes.join(',');
+        if (!url.searchParams.get('fresh') && _datesMemo && _datesMemo.key === memoKey && Date.now() - _datesMemo.t < 300000) return json(Object.assign({ cached: true }, _datesMemo.body));
+        const samples = [];
+        for (let k = 45; k >= 0; k--) {
+          const d = new Date(Date.now() - k * 86400000), wd = d.getUTCDay();
+          if (wd === 0 || wd === 6) continue;
+          const day = d.toISOString().slice(0, 10);
+          for (const hm of ['09:30', '12:00', '15:59']) {
+            let u = Math.floor(Date.parse(day + 'T' + hm + ':00Z') / 1000) + 4 * 3600;   // EDT
+            if (localDateTime(u).time !== hm) u += 3600;                                 // EST
+            if (localDateTime(u).date === day && localDateTime(u).time === hm) samples.push(u);
+          }
+        }
         const byDay = {}, seen = {};
         let ok = 0;
         for (const p of probes) {
           try {
+            const id = await archiveId(env, p, false);
+            if (id == null) continue;
+            const rows = JSON.parse((await sb(env, 'archive_bars?select=unix&symbol_id=eq.' + id + '&unix=in.(' + samples.join(',') + ')')).text);
             const days = {};
-            (await archiveRead(env, p, null, null, 60000)).forEach(r2 => { days[r2.date] = (days[r2.date] || 0) + 1; });
+            rows.forEach(r2 => { const d = localDateTime(+r2.unix).date; days[d] = (days[d] || 0) + 1; });
             Object.keys(days).forEach(d => { byDay[d] = (byDay[d] || 0) + 1; seen[d] = Math.max(seen[d] || 0, days[d]); });
             ok++;
           } catch (e) { /* one unreadable probe must not hide the rest */ }
@@ -3052,11 +3077,13 @@ async function handle(req, env, ctx) {
         // A session is "covered" when most of the probes have it. That is the
         // day worth showing; anything newer is still being collected.
         const covered = dates.filter(d => ok && byDay[d] / ok >= 0.6);
-        return json({ probes: probes.length, readable: ok, dates,
+        const body = { probes: probes.length, readable: ok, dates,
           coverage: byDay, bars_seen: seen,
           covered, latest_covered: covered[0] || dates[0] || null,
           collecting: dates.filter(d => covered.indexOf(d) < 0),
-          note: 'a date outside `covered` is still being collected — not a gap' });
+          note: 'a date outside `covered` is still being collected — not a gap; dates from 3 sample minutes per weekday (last 45 days), bars_seen = samples found of 3' };
+        if (ok) _datesMemo = { key: memoKey, t: Date.now(), body };
+        return json(body);
       }
 
       if (a === 'from-d1' && b) {
@@ -3088,7 +3115,7 @@ async function handle(req, env, ctx) {
         // Which days this symbol actually holds, and which are short. A fill
         // run mid-session leaves a partial day that nothing else reports.
         const s2 = b.toUpperCase();
-        const rows = await archiveRead(env, s2, null, null, 60000);
+        const rows = await archiveRead(env, s2, null, null, 60000, true);
         const byDay = {};
         rows.forEach(r2 => { byDay[r2.date] = (byDay[r2.date] || 0) + 1; });
         const days = Object.keys(byDay).sort().map(d => ({ date: d, bars: byDay[d],
@@ -3120,7 +3147,7 @@ async function handle(req, env, ctx) {
           if (d1days.length <= keep) { report.push({ symbol: s2, skipped: 'only ' + d1days.length + ' days held' }); continue; }
           let arch = {};
           try {
-            (await archiveRead(env, s2, null, null, 60000)).forEach(r2 => { arch[r2.date] = (arch[r2.date] || 0) + 1; });
+            (await archiveRead(env, s2, null, null, 60000, true)).forEach(r2 => { arch[r2.date] = (arch[r2.date] || 0) + 1; });
           } catch (e) { report.push({ symbol: s2, skipped: 'archive unreadable: ' + ((e && e.message) || e) }); continue; }
 
           const candidates = d1days.slice(keep);       // everything older than the kept sessions
@@ -3396,7 +3423,7 @@ async function handle(req, env, ctx) {
       if (mirrorOn(env)) {
         try {
           const byDay = {};
-          (await archiveRead(env, sym, null, null, 60000)).forEach(r2 => { byDay[r2.date] = (byDay[r2.date] || 0) + 1; });
+          (await archiveRead(env, sym, null, null, 60000, true)).forEach(r2 => { byDay[r2.date] = (byDay[r2.date] || 0) + 1; });
           Object.keys(byDay).forEach(d => {
             if (seen.has(d)) return;
             merged.push({ date: d, bars: byDay[d], first: null, last: null, revisions: 0, source: 'archive' });
@@ -3495,8 +3522,19 @@ async function handle(req, env, ctx) {
             // gate then correctly refused, leaving symbols stranded on old days.
             const from = Math.floor(Date.parse(date + 'T00:00:00Z') / 1000);
             const to = from + 86400 - 1;
-            const rows2 = (await archiveRead(env, s2, from, to, 1000))
-              .filter(r2 => r2.date === date && r2.unix > since);
+            // a finished session changes only at the nightly sync: kept 30 minutes per isolate, so the
+            // scanner's 5-minute refresh stops re-reading ~50K archive rows for the same past day (2026-12-14)
+            const mk = s2 + '|' + date, hit = date < todayLocal() && _sessionMemo.get(mk);
+            let day;
+            if (hit && Date.now() - hit.t < 1800000) day = hit.rows;
+            else {
+              day = (await archiveRead(env, s2, from, to, 1000)).filter(r2 => r2.date === date);
+              if (date < todayLocal() && day.length) {
+                if (_sessionMemo.size > 400) _sessionMemo.clear();
+                _sessionMemo.set(mk, { t: Date.now(), rows: day });
+              }
+            }
+            const rows2 = day.filter(r2 => r2.unix > since);
             rows2.forEach(r2 => results.push(r2));
             fromArchive += rows2.length;
           } catch (e) { /* a symbol the archive does not hold is simply absent */ }

@@ -69,7 +69,7 @@ async function main() {
 
   const VERIFY_ONLY = process.env.VERIFY_ONLY === '1';
   // 2. copy, symbol by symbol, page by page
-  let read = 0, sent = 0, skipped = 0, pending = [];
+  let read = 0, sent = 0, skipped = 0, unchanged = 0, pending = [];
   const flush = async (final) => {
     while (pending.length >= BATCH || (final && pending.length)) {
       const chunk = pending.splice(0, BATCH);
@@ -82,6 +82,17 @@ async function main() {
   for (const [i, sym] of (VERIFY_ONLY ? [] : barSyms.entries())) {
     const id = ID[sym];
     if (!id) { console.log(`${sym}: no archive id, skipped`); continue; }
+    // 2026-12-14 (Supabase egress): read bars only when the archive is short of it. Right after
+    // bars_from_archive the archive's minutes are all in bars for the span, so equal counts mean
+    // equal sets and the full read of bars (every row, every night) copied nothing.
+    if (!process.env.COPY_ALL) {
+      const f = await getJson(`bars?select=unix&symbol=eq.${encodeURIComponent(sym)}&order=unix.asc&limit=1`);
+      const l = f.length ? await getJson(`bars?select=unix&symbol=eq.${encodeURIComponent(sym)}&order=unix.desc&limit=1`) : [];
+      if (!f.length) { console.log(`[${i + 1}/${barSyms.length}] ${sym}: bars empty`); continue; }
+      const nb = await count(`bars?select=unix&symbol=eq.${encodeURIComponent(sym)}&unix=gte.${f[0].unix}&unix=lte.${l[0].unix}&time=gte.09:30&time=lte.15:59`);
+      const na = await count(`archive_bars?select=unix&symbol_id=eq.${id}&unix=gte.${f[0].unix}&unix=lte.${l[0].unix}`);
+      if (na >= nb) { unchanged++; continue; }
+    }
     let n = 0;
     for (let from = 0; ; from += PAGE) {
       const rows = await getJson(`bars?select=unix,time,open,high,low,close,volume&symbol=eq.${encodeURIComponent(sym)}&order=unix.asc`,
@@ -115,7 +126,7 @@ async function main() {
   // 4. per-symbol check: within the span bars covers for a symbol, does the
   // archive hold at least as many bars? Counted per symbol so the primary key
   // (symbol_id, unix) serves it; a table-wide count by time range times out.
-  const lines = ['## bars -> archive_bars copy', `read from bars: ${read}, sent: ${sent}, skipped (not a canonical session minute): ${skipped}`, ''];
+  const lines = ['## bars -> archive_bars copy', `read from bars: ${read}, sent: ${sent}, skipped (not a canonical session minute): ${skipped}, symbols not read (archive already holds as many): ${unchanged}`, ''];
   const short = [];
   let totalBars = 0, totalArch = 0;
   for (const sym of barSyms) {

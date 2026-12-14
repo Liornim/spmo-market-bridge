@@ -73,7 +73,22 @@ jobs:
       - name: Export every candle of every symbol
         id: exp
         if: steps.guard.outputs.go == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
+          export NODE_OPTIONS="--import $GITHUB_WORKSPACE/tools/egress_meter.mjs"   # Supabase bytes -> log + egress.csv
+          # Incremental (2026-12-14, Supabase egress): start from the previous release (GitHub, free) and
+          # read from Supabase only its last 2 sessions + the days the nightly syncs changed since. Only when
+          # tonight's nightly report (and so its change list) is in this checkout; Sunday and a manual
+          # from_days run read the whole window, as before.
+          D=${{ steps.guard.outputs.date }}
+          if [ -z "${{ inputs.from_days }}" ] && [ "$(TZ=Asia/Jerusalem date +%u)" != "7" ] && ls .github/audit/nightly/$D.md >/dev/null 2>&1; then
+            PREV=$(gh api "repos/${{ github.repository }}/releases?per_page=50" --jq '[.[] | select(.tag_name|startswith("candles-"))] | sort_by(.created_at) | last | "\(.tag_name) \(.created_at) \(.assets[0].id)"')
+            read -r PTAG PAT PID <<< "$PREV"
+            if [ -n "$PID" ] && gh api -H "Accept: application/octet-stream" "repos/${{ github.repository }}/releases/assets/$PID" > prev.zip && unzip -q -o prev.zip -d prev; then
+              echo "incremental from $PTAG ($PAT)"; export PREV_DIR=prev PREV_AT=$PAT CHANGED_DIR=.github/audit/changed
+            else echo "previous release unavailable — full window"; fi
+          fi
           FROM_DAYS=${{ inputs.from_days || '10' }} OUT_DIR=export node tools/export_all.mjs | tee export.log
           FROM_DAYS=${{ inputs.from_days || '10' }} OUT_DIR=export TABLE=archive_ext_bars node tools/export_all.mjs | tee -a export.log
           echo "summary=$(grep '^EXPORT_SUMMARY=' export.log | cut -d= -f2-) · pre/after: $(grep '^EXPORT_SUMMARY_EXT=' export.log | cut -d= -f2-)" >> "$GITHUB_OUTPUT"

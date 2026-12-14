@@ -77,6 +77,10 @@ console.log(`archive sync (Alpaca SIP): ${syms.length} symbols, ${days.length} t
 
 const toA = s => s.replace(/-/g, '.');
 const tot = { ins: 0, price: 0, vol: 0, del: 0, flat: 0, alpaca: 0, failed: [], notOnAlpaca: [] };
+// Which (symbol, day) tonight's sync changed — read by bars_from_archive.mjs (CHANGED_FILE), which then
+// re-reads only those days instead of 7 sessions x 2 tables (Supabase egress, 2026-12-14).
+// '*' = the symbol failed here, so the next step must compare it in full.
+const changed = {};
 
 async function fetchGroup(group) {              // -> Map(symbol -> Map(unix -> bar))
   const fromA = new Map(group.map(s => [toA(s), s])), got = new Map(group.map(s => [s, new Map()]));
@@ -120,6 +124,7 @@ async function syncSymbol(s, a) {
     else if (h.v !== b.v) { up.push({ symbol_id: s.id, unix: u, ...b }); vol++; }
   }
   for (const u of have.keys()) if (!want.has(u) && covered.has(etDate(u)) && u + 60 <= ceil) gone.push(u);
+  changed[s.symbol] = [...new Set(up.map(r => etDate(r.unix)).concat(gone.map(etDate)))];
   if (!DRY) {
     for (let k = 0; k < up.length; k += 1000)
       await rq('archive_bars?on_conflict=symbol_id,unix', { method: 'POST',
@@ -155,10 +160,11 @@ for (let i = 0; i < syms.length; i += 20) {
     const a = got.get(s.symbol); if (!a) continue;
     if (!a.size) { tot.failed.push(`${s.symbol}: Alpaca returned no regular-session bars`); console.log(`[${i + k + 1}/${syms.length}] ${s.symbol} FAILED no bars`); continue; }
     try { console.log(`[${i + k + 1}/${syms.length}] ` + await syncSymbol(s, a)); }
-    catch (e) { tot.failed.push(`${s.symbol}: ${e.message}`); console.log(`[${i + k + 1}/${syms.length}] ${s.symbol} FAILED ${e.message}`); }
+    catch (e) { changed[s.symbol] = '*'; tot.failed.push(`${s.symbol}: ${e.message}`); console.log(`[${i + k + 1}/${syms.length}] ${s.symbol} FAILED ${e.message}`); }
   }
 }
 
 console.log(`\n## archive sync${DRY ? ' (dry run)' : ''}\nsource: Alpaca SIP (all US exchanges), ${floorDate}..${today}\nminutes from Alpaca: ${tot.alpaca} (+ ${tot.flat} no-trade minutes carried flat)\nminutes inserted: ${tot.ins}\nminutes with prices corrected to Alpaca: ${tot.price}\nminutes with volume corrected to Alpaca: ${tot.vol}\nrows deleted (not a session minute): ${tot.del}\nnot on Alpaca (archive untouched): ${tot.notOnAlpaca.join(', ') || 'none'}\nsymbols failed: ${tot.failed.length}${tot.failed.length ? '\n  ' + tot.failed.join('\n  ') : ''}`);
+if (process.env.CHANGED_FILE && !DRY) (await import('node:fs')).writeFileSync(process.env.CHANGED_FILE, JSON.stringify({ from: floorDate, to: today, symbols: changed }));
 console.log(`SYNC_VERDICT: ${tot.failed.length || tot.notOnAlpaca.length ? 'FAIL' : 'PASS'}`);
 if (tot.failed.length || tot.notOnAlpaca.length) process.exit(1);

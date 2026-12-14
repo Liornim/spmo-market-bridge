@@ -1,17 +1,21 @@
-// Full audit of archive_bars: reads EVERY row of every symbol (keyset pages of
-// 1,000 on the primary key) and checks, per symbol per NYSE session from
-// AUDIT_FROM to the last completed session:
-//   - 390 canonical minutes (09:30..15:59 ET, minute-aligned), listing any gap
+// Full audit of archive_bars: reads every row of every symbol FROM AUDIT_FROM on
+// (keyset pages of 1,000 on the primary key) and checks, per symbol per NYSE session
+// up to the last completed session:
+//   - 390 canonical minutes (09:30..15:59 ET, minute-aligned; 210 on a 13:00 early close), listing any gap
+// 2026-12-14: the read now starts at AUDIT_FROM. It used to read the whole archive (~35 days)
+// every night whatever AUDIT_FROM said — the largest single share of the Supabase egress.
+// Holidays and early closes come from tools/nyse.mjs (Thanksgiving was reported as 131 EMPTY
+// days and the day after as 131 SHORT ones).
 //   - rows outside the session or not minute-aligned (non-canonical)
 //   - invalid prices: any of o/h/l/c <= 0, h < max(o,c,l), l > min(o,c,h), v < 0
 // Writes .github/audit/archive_audit.csv and prints a summary.
 import { writeFileSync, mkdirSync } from 'node:fs';
+import { isHoliday, isEarlyClose } from './nyse.mjs';
 
 const SB = (process.env.SUPABASE_URL || '').replace(/\/$/, '');
 const KEY = process.env.SUPABASE_KEY || '';
 const FROM = process.env.AUDIT_FROM || '2026-08-26';
 const H = { apikey: KEY, Authorization: 'Bearer ' + KEY };
-const HOLIDAYS = new Set(['2026-09-07']);       // Labor Day; no other NYSE holiday or early close in this span
 const YAHOO_FLOOR = 0;   // the archive is synced from Alpaca, whose history goes back to 2016: every day is fillable
 
 const fmt = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit',
@@ -26,7 +30,7 @@ function sessions() {
   const out = [];
   for (let d = new Date(FROM + 'T12:00:00Z'); d.toISOString().slice(0, 10) <= last; d.setUTCDate(d.getUTCDate() + 1)) {
     const k = d.toISOString().slice(0, 10), w = d.getUTCDay();
-    if (w !== 0 && w !== 6 && !HOLIDAYS.has(k)) out.push(k);
+    if (w !== 0 && w !== 6 && !isHoliday(k)) out.push(k);
   }
   return out;
 }
@@ -56,10 +60,11 @@ async function main() {
   const csv = ['symbol,date,bars,missing,noncanonical,invalid,fillable,status,missing_minutes'];
   const perDate = Object.fromEntries(days.map(d => [d, { ok: 0, bars: 0 }]));
   const problems = []; let total = 0, invalidTotal = 0, noncanTotal = 0;
+  const fromUnix = Math.floor(Date.parse(FROM + 'T04:00:00Z') / 1000);   // 00:00 ET (EDT); EST starts an hour later, still inside
   for (const [i, s] of syms.entries()) {
     const by = {}; let after = null;
     for (;;) {
-      const rows = await get(`archive_bars?select=unix,o,h,l,c,v&symbol_id=eq.${s.id}&order=unix.asc&limit=1000` + (after != null ? `&unix=gt.${after}` : ''));
+      const rows = await get(`archive_bars?select=unix,o,h,l,c,v&symbol_id=eq.${s.id}&order=unix.asc&limit=1000` + (after != null ? `&unix=gt.${after}` : `&unix=gte.${fromUnix}`));
       for (const r of rows) {
         total++;
         const t = et(r.unix), e = by[t.date] || (by[t.date] = { have: new Set(), non: 0, bad: 0 });
@@ -73,7 +78,7 @@ async function main() {
     let symOk = 0;
     for (const d of days) {
       const e = by[d] || { have: new Set(), non: 0, bad: 0 };
-      const miss = MINUTES.filter(m => !e.have.has(m));
+      const miss = (isEarlyClose(d) ? MINUTES.slice(0, 210) : MINUTES).filter(m => !e.have.has(m));
       const fillable = Math.floor(Date.parse(d + 'T20:00:00Z') / 1000) >= YAHOO_FLOOR;
       const status = e.have.size === 0 ? 'EMPTY' : miss.length ? 'SHORT' : e.bad ? 'INVALID' : 'OK';
       if (status === 'OK') { symOk++; perDate[d].ok++; }

@@ -85,6 +85,9 @@ if (notOnAlpaca.length) console.log(`not on Alpaca (skipped, archive untouched):
 
 // 2. make the archive equal to Alpaca inside the window
 const tot = { ins: 0, upd: 0, del: 0, alpaca: 0 };
+// days changed tonight, per symbol (CHANGED_FILE, read by the incremental export; '*' = compare in full)
+const changed = {}, etDay = u => new Date((u + etOff(u)) * 1000).toISOString().slice(0, 10);
+for (const f of failed) changed[f.split(':')[0]] = '*';
 const writes = [];
 for (const [i, s] of syms.entries()) {
   const a = got.get(s.symbol); if (notOnAlpaca.includes(s.symbol) || failed.some(f => f.startsWith(s.symbol + ':'))) continue;
@@ -98,6 +101,7 @@ for (const [i, s] of syms.entries()) {
     if (!h) { up.push({ symbol_id: s.id, ...b }); tot.ins++; }
     else if (h.o !== b.o || h.h !== b.h || h.l !== b.l || h.c !== b.c || h.v !== b.v) { up.push({ symbol_id: s.id, ...b }); tot.upd++; } }
   for (const u of have.keys()) if (!a.has(u)) gone.push(u);
+  changed[s.symbol] = [...new Set(up.map(r => etDay(r.unix)).concat(gone.map(etDay)))];
   tot.del += gone.length; tot.alpaca += a.size;
   if (!DRY) {
     for (let k = 0; k < up.length; k += 5000) writes.push(['up', up.slice(k, k + 5000)]);
@@ -113,5 +117,6 @@ for (const [i, s] of syms.entries()) {
 }
 const cnt = await rq('archive_ext_bars?select=unix', { method: 'HEAD', headers: { Prefer: 'count=exact', Range: '0-0' } });
 console.log(`\n## pre/after-market sync (Alpaca SIP)${DRY ? ' (dry run)' : ''}\nextended minutes from Alpaca: ${tot.alpaca}\ninserted: ${tot.ins}\nprices corrected: ${tot.upd}\ndeleted (not in Alpaca): ${tot.del}\nrows in archive_ext_bars: ${(cnt.headers.get('content-range') || '').split('/')[1]}\nnot on Alpaca: ${notOnAlpaca.join(', ') || 'none'}\nsymbols failed: ${failed.length}${failed.length ? '\n  ' + failed.slice(0, 20).join('\n  ') : ''}`);
+if (process.env.CHANGED_FILE && !DRY) (await import('node:fs')).writeFileSync(process.env.CHANGED_FILE, JSON.stringify({ symbols: changed }));
 console.log(`EXT_VERDICT: ${failed.length ? 'FAIL' : 'PASS'}`);
 if (failed.length) process.exit(1);

@@ -9,6 +9,11 @@
 // Minutes the archive does not have are left as they are; bars_trim and the
 // audits deal with the table's shape.
 // Env: SUPABASE_URL, SUPABASE_KEY, ALPACA_KEY_ID, ALPACA_SECRET_KEY, SYMBOLS (optional), SESSIONS (default 7), DRY_RUN=1.
+// CHANGED_FILE (2026-12-14, Supabase egress): the list archive_sync.mjs wrote of the days it changed
+// tonight. With it, a symbol's session is read and compared only when (a) it is the newest session,
+// (b) the sync changed that day, or (c) the two tables' minute counts for the day differ (HEAD
+// counts, no rows). Every other session was made equal on an earlier night. Without the file, or
+// for a symbol the sync failed or did not reach, all 7 sessions are compared as before.
 const SB = (process.env.SUPABASE_URL || '').replace(/\/$/, ''), KEY = process.env.SUPABASE_KEY || '';
 const AK = process.env.ALPACA_KEY_ID, AS = process.env.ALPACA_SECRET_KEY;
 const N = Math.max(1, parseInt(process.env.SESSIONS || '7', 10));
@@ -39,18 +44,46 @@ if (only.size) syms = syms.filter(s => only.has(s.symbol));
 console.log(`main table <- archive: ${syms.length} symbols, sessions ${sess[0]}..${sess[sess.length - 1]}${DRY ? ' — DRY RUN' : ''}`);
 
 const tot = { ins: 0, upd: 0, failed: [] };
+let CHANGED = null;
+try { if (process.env.CHANGED_FILE) CHANGED = JSON.parse((await import('node:fs')).readFileSync(process.env.CHANGED_FILE, 'utf8')); } catch { CHANGED = null; }
+const read = { days: 0, skipped: 0 };
+// one session's regular minutes are 13:30-21:00 UTC (EDT) or 14:30-21:00 (EST): 12:00-22:00 UTC holds both
+const dayRange = d => { const a = Math.floor(Date.parse(d + 'T12:00:00Z') / 1000); return [a, a + 10 * 3600]; };
+async function count(path) {
+  const r = await rq(path, { method: 'HEAD', headers: { Prefer: 'count=exact', Range: '0-0' } });
+  return parseInt((r.headers.get('content-range') || '').split('/')[1], 10);
+}
+console.log(CHANGED ? `changed-days list from archive_sync: ${Object.keys(CHANGED.symbols).length} symbols` : 'no changed-days list: comparing every session');
 for (const [i, s] of syms.entries()) {
   try {
-    const arch = new Map(), have = new Map(); let after = lo - 1;
-    for (;;) {
-      const rows = await (await rq(`archive_bars?select=unix,o,h,l,c,v&symbol_id=eq.${s.id}&unix=gt.${after}&unix=lt.${hi}&order=unix.asc&limit=1000`)).json();
-      for (const r of rows) if (sess.includes(et(r.unix).date)) arch.set(r.unix, r);
-      if (rows.length < 1000) break; after = rows[rows.length - 1].unix;
+    const arch = new Map(), have = new Map();
+    const ch = CHANGED && CHANGED.symbols[s.symbol];
+    let ranges;
+    if (!Array.isArray(ch)) ranges = [[lo - 1, hi]];                 // no list / failed / not reached: everything, as before
+    else {
+      const pick = [];
+      for (const d of sess) {
+        const [a, b] = dayRange(d);
+        if (d === sess[sess.length - 1] || ch.includes(d)) { pick.push(d); continue; }
+        const na = await count(`archive_bars?select=unix&symbol_id=eq.${s.id}&unix=gte.${a}&unix=lte.${b}`);
+        const nb = await count(`bars?select=unix&symbol=eq.${encodeURIComponent(s.symbol)}&unix=gte.${a}&unix=lte.${b}&time=gte.09:30&time=lte.15:59`);
+        if (na !== nb) pick.push(d);
+      }
+      ranges = pick.map(d => { const [a, b] = dayRange(d); return [a - 1, b + 1]; });
+      read.days += pick.length; read.skipped += sess.length - pick.length;
     }
-    after = lo - 1;
-    for (;;) {
-      const rows = await (await rq(`bars?select=unix,open,high,low,close,volume&symbol=eq.${encodeURIComponent(s.symbol)}&unix=gt.${after}&order=unix.asc&limit=1000`)).json();
-      rows.forEach(r => have.set(r.unix, r)); if (rows.length < 1000) break; after = rows[rows.length - 1].unix;
+    for (const [rlo, rhi] of ranges) {
+      let after = rlo;
+      for (;;) {
+        const rows = await (await rq(`archive_bars?select=unix,o,h,l,c,v&symbol_id=eq.${s.id}&unix=gt.${after}&unix=lt.${rhi}&order=unix.asc&limit=1000`)).json();
+        for (const r of rows) if (sess.includes(et(r.unix).date)) arch.set(r.unix, r);
+        if (rows.length < 1000) break; after = rows[rows.length - 1].unix;
+      }
+      after = rlo;
+      for (;;) {
+        const rows = await (await rq(`bars?select=unix,open,high,low,close,volume&symbol=eq.${encodeURIComponent(s.symbol)}&unix=gt.${after}&unix=lt.${rhi}&order=unix.asc&limit=1000`)).json();
+        rows.forEach(r => have.set(r.unix, r)); if (rows.length < 1000) break; after = rows[rows.length - 1].unix;
+      }
     }
     const ins = [], upd = [];
     for (const [u, a] of arch) {
@@ -64,6 +97,6 @@ for (const [i, s] of syms.entries()) {
     console.log(`[${i + 1}/${syms.length}] ${s.symbol}: archive ${arch.size}, inserted ${ins.length}, corrected ${upd.length}`);
   } catch (e) { tot.failed.push(`${s.symbol}: ${e.message}`); console.log(`[${i + 1}/${syms.length}] ${s.symbol} FAILED ${e.message}`); }
 }
-console.log(`\n## main table <- archive\nsessions: ${sess.join(', ')}\nminutes inserted: ${tot.ins}\nminutes corrected to the archive: ${tot.upd}\nsymbols failed: ${tot.failed.length}${tot.failed.length ? '\n  ' + tot.failed.join('\n  ') : ''}`);
+console.log(`\n## main table <- archive\nsessions: ${sess.join(', ')}\n${CHANGED ? `symbol-sessions read: ${read.days}, skipped (unchanged, counts equal): ${read.skipped}\n` : ''}minutes inserted: ${tot.ins}\nminutes corrected to the archive: ${tot.upd}\nsymbols failed: ${tot.failed.length}${tot.failed.length ? '\n  ' + tot.failed.join('\n  ') : ''}`);
 console.log(`FILL_VERDICT: ${tot.failed.length ? 'FAIL' : 'PASS'}`);
 if (tot.failed.length) process.exit(1);

@@ -122,6 +122,17 @@ try {
   } else lines.push('database size: unknown (the db_size() function is missing in Supabase)');
 } catch (e) { lines.push('database size: unknown (' + e.message + ')'); }
 
+// Supabase egress of this run, per step (tools/egress_meter.mjs; the free plan meters ~5 GB a month)
+try {
+  const eg = readFileSync('.github/audit/egress.csv', 'utf8').trim().split('\n').slice(+process.env.EGRESS_START || 0)
+    .filter(l => !l.startsWith('date,')).map(l => l.split(','));
+  if (eg.length) {
+    const tot = eg.reduce((a, r) => a + +r[4], 0);
+    lines.push(`Supabase egress this run: ${tot.toFixed(0)} MB — ` + eg.sort((a, b) => b[4] - a[4]).map(r => `${r[2].replace('.mjs', '')} ${r[4]}`).join(', '));
+    if (tot > 150) warns.push(`Supabase egress ${tot.toFixed(0)} MB in one run — at ~30 runs a month that passes the free plan's 5 GB`);
+  }
+} catch { /* no meter file: nothing to report */ }
+
 const manual = process.env.MANUAL === '1';
 // register.log is committed with the reports, so only this run's request may read it
 const reg = manual && process.env.REQ_SYMBOLS ? read('register.log') : '';

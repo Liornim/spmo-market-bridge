@@ -13,6 +13,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { isHoliday } from './nyse.mjs';
 
 const SCRIPT_DIR = dirname(fileURLToPath(import.meta.url));
 const OUT_CSV = process.env.QA_OUT_CSV || resolve(SCRIPT_DIR, '..', '.github', 'audit', 'qa_accuracy.csv');
@@ -21,7 +22,6 @@ const RANGE_FROM = process.env.QA_FROM || '2026-09-09';
 const RANGE_TO = process.env.QA_TO || '2026-10-06';
 const DAYS_PER_SYMBOL = Number(process.env.QA_DAYS_PER_SYMBOL || 3);
 // NYSE full-day closures inside or near the window (Labor Day 2026-09-07 is before it).
-const NYSE_HOLIDAYS = new Set(['2026-09-07', '2026-11-26', '2026-12-25']);
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36';
 const SOURCE = (process.env.SOURCE || 'alpaca').toLowerCase();
 // Alpaca's history is fixed, so the archive must equal it exactly; Yahoo needed slack.
@@ -68,7 +68,7 @@ function tradingDays(from, to) {
   while (d <= end) {
     const dow = d.getUTCDay();
     const s = d.toISOString().slice(0, 10);
-    if (dow !== 0 && dow !== 6 && !NYSE_HOLIDAYS.has(s)) out.push(s);
+    if (dow !== 0 && dow !== 6 && !isHoliday(s)) out.push(s);
     d.setUTCDate(d.getUTCDate() + 1);
   }
   return out;

@@ -53,12 +53,17 @@ jobs:
       SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
       ALPACA_KEY_ID: ${{ secrets.ALPACA_KEY_ID }}
       ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
+      CHANGED_FILE: /tmp/archive_changed.json
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
 
+      # every Node step from here counts the bytes it reads from Supabase -> .github/audit/egress.csv (2026-12-14)
+      - run: |
+          echo "NODE_OPTIONS=--import $GITHUB_WORKSPACE/tools/egress_meter.mjs" >> "$GITHUB_ENV"
+          echo "EGRESS_START=$(cat .github/audit/egress.csv 2>/dev/null | wc -l)" >> "$GITHUB_ENV"
       - name: Guard (once a night, at 00:xx Israel time)
         id: guard
         run: |
@@ -66,9 +71,10 @@ jobs:
           echo "date=$D" >> "$GITHUB_OUTPUT"
           if [ "${{ github.event_name }}" != "schedule" ]; then
             # an on-demand run from the "Update DB" tab: symbols (empty = all) and days back
+            # (at most 24 since 2026-12-14: the database keeps 25 days; older days are in the R2 history files)
             if [ -f .github/nightly-request.json ]; then
               echo "symbols=$(node -p "[].concat(require('./.github/nightly-request.json').symbols||[]).join(',')")" >> "$GITHUB_OUTPUT"
-              echo "days=$(node -p "Math.min(60,Math.max(1,+require('./.github/nightly-request.json').days||30))")" >> "$GITHUB_OUTPUT"
+              echo "days=$(node -p "Math.min(24,Math.max(1,+require('./.github/nightly-request.json').days||24))")" >> "$GITHUB_OUTPUT"
               echo "request_id=$(node -p "require('./.github/nightly-request.json').request_id||''")" >> "$GITHUB_OUTPUT"
             fi
             echo "manual=1" >> "$GITHUB_OUTPUT"; echo "go=1" >> "$GITHUB_OUTPUT"
@@ -84,7 +90,9 @@ jobs:
           # Supabase egress (2026-11-25): the free plan meters every byte read out.
           # Re-reading the whole 56-day archive 3x a night used it up (restricted 22.11).
           # Nightly now checks the last 7 days; the 30-day full check runs on Sunday night.
-          if [ "$(TZ=Asia/Jerusalem date +%u)" = "7" ]; then echo "win=30" >> "$GITHUB_OUTPUT"; else echo "win=7" >> "$GITHUB_OUTPUT"; fi
+          # 2026-12-14 (restricted again 22.11-2.12): weekdays 5 days (the last 3-4 sessions), Sunday 21 days;
+          # the database keeps 25 (db_prune KEEP_DAYS), so the weekly window never re-inserts pruned days.
+          if [ "$(TZ=Asia/Jerusalem date +%u)" = "7" ]; then echo "win=21" >> "$GITHUB_OUTPUT"; echo "qa_days=3" >> "$GITHUB_OUTPUT"; else echo "win=5" >> "$GITHUB_OUTPUT"; echo "qa_days=1" >> "$GITHUB_OUTPUT"; fi
           rm -f .github/audit/{archive_audit.csv,qa_count.csv,qa_accuracy.csv,register.log,archive_sync.log,ext_sync.log,fill_bars.log,copy_to_archive.log,bars_trim.log,bars_trim.csv,hist_build.log,db_prune.log}
 
       - name: 0. Register new symbols (only when requested)
@@ -109,7 +117,7 @@ jobs:
         continue-on-error: true     # a pre/after failure is reported, but must not stop the main table
         run: |
           D="${{ steps.guard.outputs.days || steps.guard.outputs.win || 7 }}"; [ "$D" -gt 29 ] && D=29
-          SYMBOLS="$(cat /tmp/accepted_symbols.txt 2>/dev/null)" DAYS="$D" node tools/ext_sync.mjs 2>&1 | tee .github/audit/ext_sync.log
+          CHANGED_FILE=/tmp/ext_changed.json SYMBOLS="$(cat /tmp/accepted_symbols.txt 2>/dev/null)" DAYS="$D" node tools/ext_sync.mjs 2>&1 | tee .github/audit/ext_sync.log
 
       - name: 1c. History files in R2 (every closed month that has no file yet)
         if: steps.guard.outputs.go == '1' && steps.guard.outputs.symbols == ''
@@ -135,12 +143,12 @@ jobs:
         if: steps.guard.outputs.go == '1'
         run: SYMBOLS="$(cat /tmp/accepted_symbols.txt 2>/dev/null)" node tools/bars_trim.mjs 2>&1 | tee .github/audit/bars_trim.log
 
-      # The database keeps ~35 days (was 58 until 2026-11-25); older days live in the R2 history files. A
-      # day is deleted only when its file holds exactly the same minutes.
-      - name: 4b. Database prune (days older than 35 days that match their history file)
+      # The database keeps ~25 days (58 until 2026-11-25, 35 until 2026-12-14); older days live in the R2
+      # history files. A day is deleted only when its file holds exactly the same minutes.
+      - name: 4b. Database prune (days older than 25 days that match their history file)
         if: steps.guard.outputs.go == '1' && steps.guard.outputs.symbols == ''
         continue-on-error: true
-        run: node tools/db_prune.mjs 2>&1 | tee .github/audit/db_prune.log
+        run: KEEP_DAYS=25 node tools/db_prune.mjs 2>&1 | tee .github/audit/db_prune.log
 
       - name: 5a. Full audit (every row)
         if: always() && steps.guard.outputs.go == '1'
@@ -161,7 +169,7 @@ jobs:
           export QA_FROM=$(date -u -d "${{ steps.guard.outputs.days || steps.guard.outputs.win || 7 }} days ago" +%F) QA_TO=$(TZ=America/New_York date +%F)
           export SYMBOLS="$(cat /tmp/accepted_symbols.txt 2>/dev/null)"
           # chosen symbols: compare every day with Alpaca, not a sample of 3
-          if [ -n "$SYMBOLS" ]; then export QA_DAYS_PER_SYMBOL=30; fi
+          if [ -n "$SYMBOLS" ]; then export QA_DAYS_PER_SYMBOL=30; else export QA_DAYS_PER_SYMBOL=${{ steps.guard.outputs.qa_days || 3 }}; fi
           node tools/qa_accuracy_check.mjs > .github/audit/qa_accuracy_check.log 2>&1 || true
 
       - name: 6. Verdict
@@ -179,6 +187,12 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # the days tonight's syncs changed, for the incremental export (tools/export_all.mjs PREV_DIR); 14 kept
+          mkdir -p .github/audit/changed
+          node -e "const fs=require('fs'),r=f=>{try{return JSON.parse(fs.readFileSync(f,'utf8')).symbols}catch{return null}};
+            fs.writeFileSync('.github/audit/changed/'+new Date().toISOString().replace(/[-:]/g,'').slice(0,15)+'Z.json',
+              JSON.stringify({regular:r('/tmp/archive_changed.json'),ext:r('/tmp/ext_changed.json')}))"
+          ls .github/audit/changed/*.json | head -n -14 | xargs -r git rm -q --ignore-unmatch -- 2>/dev/null; ls .github/audit/changed/*.json | head -n -14 | xargs -r rm -f
           git add .github/audit data/names.json
           git commit -qm "nightly ${{ steps.guard.outputs.date }}: $(head -1 .github/audit/LATEST.md 2>/dev/null | sed 's/^# //')" || exit 0
           for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
