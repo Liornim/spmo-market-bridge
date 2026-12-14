@@ -1,75 +1,19 @@
-qa_accuracy vs alpaca: 131 symbols, 20 trading days in 2026-11-13..2026-12-13, 3/symbol
-  ...10/131 symbols
-  ...20/131 symbols
-  ...30/131 symbols
-  ...40/131 symbols
-  ...50/131 symbols
-  ...60/131 symbols
-  ...70/131 symbols
-  ...80/131 symbols
-  ...90/131 symbols
-  ...100/131 symbols
-  ...110/131 symbols
-  ...120/131 symbols
-  ...130/131 symbols
+qa_accuracy vs alpaca: 2 symbols, 4 trading days in 2026-12-09..2026-12-14, 30/symbol
 
 === TOTALS ===
-symbol-days sampled : 393  (OK 378, ISSUES 15, NO_SOURCE 0)
-minutes compared    : 150221
-MISSING             : 707
+symbol-days sampled : 8  (OK 6, ISSUES 0, NO_SOURCE 2)
+minutes compared    : 2340
+MISSING             : 0
 EXTRA               : 0  (of which flat v=0 bars where Yahoo has no row: 0)
 PRICE_MISMATCH (min): 0
 YAHOO_UNSTABLE (min): 0  (Yahoo answered these minutes differently on a second read; not counted against the archive)
 VOLUME_MISMATCH     : 0
-carried-forward OK  : 349  (Yahoo null OHLC, archive flat v=0)
+carried-forward OK  : 0  (Yahoo null OHLC, archive flat v=0)
 
-=== SYMBOL-DAYS WITH ISSUES / NO SOURCE (15) ===
-  ADBE 2026-11-27 ISSUES compared=210 missing=16 extra=0(flat 0) price=0 volume=0
-  APH 2026-11-27 ISSUES compared=210 missing=7 extra=0(flat 0) price=0 volume=0
-  BLK 2026-11-27 ISSUES compared=209 missing=6 extra=0(flat 0) price=0 volume=0
-  CB 2026-11-27 ISSUES compared=208 missing=5 extra=0(flat 0) price=0 volume=0
-  COIN 2026-11-27 ISSUES compared=210 missing=70 extra=0(flat 0) price=0 volume=0
-  ELV 2026-11-27 ISSUES compared=209 missing=2 extra=0(flat 0) price=0 volume=0
-  INTC 2026-11-27 ISSUES compared=210 missing=173 extra=0(flat 0) price=0 volume=0
-  LIN 2026-11-27 ISSUES compared=210 missing=3 extra=0(flat 0) price=0 volume=0
-  LRCX 2026-11-27 ISSUES compared=210 missing=61 extra=0(flat 0) price=0 volume=0
-  MSTR 2026-11-27 ISSUES compared=210 missing=133 extra=0(flat 0) price=0 volume=0
-  PM 2026-11-27 ISSUES compared=210 missing=2 extra=0(flat 0) price=0 volume=0
-  SNOW 2026-11-27 ISSUES compared=210 missing=28 extra=0(flat 0) price=0 volume=0
-  SPMO 2026-11-27 ISSUES compared=210 missing=22 extra=0(flat 0) price=0 volume=0
-  TSLA 2026-11-27 ISSUES compared=210 missing=175 extra=0(flat 0) price=0 volume=0
-  UNP 2026-11-27 ISSUES compared=210 missing=4 extra=0(flat 0) price=0 volume=0
+=== SYMBOL-DAYS WITH ISSUES / NO SOURCE (2) ===
+  AAPL 2026-12-14 NO_SOURCE note=alpaca returned no traded minutes archive_rows=0
+  NVDA 2026-12-14 NO_SOURCE note=alpaca returned no traded minutes archive_rows=0
 
-=== EXAMPLE MISMATCHES (30 of 707) ===
-  ADBE 2026-11-27 13:00 ET  MISSING  field=bar  archive=null  alpaca=c=234.72 v=290189
-  ADBE 2026-11-27 13:01 ET  MISSING  field=bar  archive=null  alpaca=c=235 v=798
-  ADBE 2026-11-27 13:19 ET  MISSING  field=bar  archive=null  alpaca=c=234.73 v=41
-  ADBE 2026-11-27 13:26 ET  MISSING  field=bar  archive=null  alpaca=c=234.78 v=604
-  ADBE 2026-11-27 13:27 ET  MISSING  field=bar  archive=null  alpaca=c=234.5 v=51
-  ADBE 2026-11-27 13:41 ET  MISSING  field=bar  archive=null  alpaca=c=234.6 v=102
-  ADBE 2026-11-27 13:52 ET  MISSING  field=bar  archive=null  alpaca=c=234.0556 v=309
-  ADBE 2026-11-27 13:57 ET  MISSING  field=bar  archive=null  alpaca=c=234.59 v=41
-  ADBE 2026-11-27 13:58 ET  MISSING  field=bar  archive=null  alpaca=c=234.7 v=112
-  ADBE 2026-11-27 14:06 ET  MISSING  field=bar  archive=null  alpaca=c=234.85 v=63
-  ADBE 2026-11-27 14:25 ET  MISSING  field=bar  archive=null  alpaca=c=234.99 v=499
-  ADBE 2026-11-27 14:32 ET  MISSING  field=bar  archive=null  alpaca=c=234.86 v=74
-  ADBE 2026-11-27 14:51 ET  MISSING  field=bar  archive=null  alpaca=c=235.93 v=251
-  ADBE 2026-11-27 15:09 ET  MISSING  field=bar  archive=null  alpaca=c=235.6 v=357
-  ADBE 2026-11-27 15:24 ET  MISSING  field=bar  archive=null  alpaca=c=235.6718 v=50
-  ADBE 2026-11-27 15:58 ET  MISSING  field=bar  archive=null  alpaca=c=234.99 v=151
-  APH 2026-11-27 13:00 ET  MISSING  field=bar  archive=null  alpaca=c=75.14 v=920055
-  APH 2026-11-27 13:03 ET  MISSING  field=bar  archive=null  alpaca=c=75.25 v=324
-  APH 2026-11-27 13:07 ET  MISSING  field=bar  archive=null  alpaca=c=74.4 v=1040
-  APH 2026-11-27 13:10 ET  MISSING  field=bar  archive=null  alpaca=c=74.2632 v=207
-  APH 2026-11-27 13:29 ET  MISSING  field=bar  archive=null  alpaca=c=74.73 v=507
-  APH 2026-11-27 13:40 ET  MISSING  field=bar  archive=null  alpaca=c=75.14 v=1939
-  APH 2026-11-27 15:42 ET  MISSING  field=bar  archive=null  alpaca=c=75.15 v=100
-  BLK 2026-11-27 13:00 ET  MISSING  field=bar  archive=null  alpaca=c=1166.96 v=61174
-  BLK 2026-11-27 13:05 ET  MISSING  field=bar  archive=null  alpaca=c=1169.1336 v=36
-  BLK 2026-11-27 14:33 ET  MISSING  field=bar  archive=null  alpaca=c=1163.9329 v=14
-  BLK 2026-11-27 14:59 ET  MISSING  field=bar  archive=null  alpaca=c=1178.8138 v=25
-  BLK 2026-11-27 15:33 ET  MISSING  field=bar  archive=null  alpaca=c=1162.34 v=10
-  BLK 2026-11-27 15:58 ET  MISSING  field=bar  archive=null  alpaca=c=1175.05 v=61
-  CB 2026-11-27 13:00 ET  MISSING  field=bar  archive=null  alpaca=c=381.02 v=137673
+=== EXAMPLE MISMATCHES (0 of 0) ===
 
 CSV: /home/runner/work/spmo-market-bridge/spmo-market-bridge/.github/audit/qa_accuracy.csv
