@@ -54,16 +54,18 @@ jobs:
       ALPACA_KEY_ID: ${{ secrets.ALPACA_KEY_ID }}
       ALPACA_SECRET_KEY: ${{ secrets.ALPACA_SECRET_KEY }}
       CHANGED_FILE: /tmp/archive_changed.json
+      # every Node step counts the bytes it reads from Supabase -> .github/audit/egress.csv (2026-12-14).
+      # GitHub refuses NODE_OPTIONS through $GITHUB_ENV, so it is set here; the import is skipped while
+      # the file does not exist yet (actions/checkout runs before it does).
+      NODE_OPTIONS: --import=data:text/javascript,await(import('file://${{ github.workspace }}/tools/egress_meter.mjs').catch(()=>0))
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
 
-      # every Node step from here counts the bytes it reads from Supabase -> .github/audit/egress.csv (2026-12-14)
-      - run: |
-          echo "NODE_OPTIONS=--import $GITHUB_WORKSPACE/tools/egress_meter.mjs" >> "$GITHUB_ENV"
-          echo "EGRESS_START=$(cat .github/audit/egress.csv 2>/dev/null | wc -l)" >> "$GITHUB_ENV"
+      # where this run's lines start in .github/audit/egress.csv (see NODE_OPTIONS above)
+      - run: echo "EGRESS_START=$(cat .github/audit/egress.csv 2>/dev/null | wc -l)" >> "$GITHUB_ENV"
       - name: Guard (once a night, at 00:xx Israel time)
         id: guard
         run: |
