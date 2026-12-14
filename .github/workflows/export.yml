@@ -16,6 +16,11 @@ on:
     - cron: '30 3 * * *'
     - cron: '30 5 * * *'
   workflow_dispatch:
+    inputs:
+      from_days:
+        description: 'Calendar days to export (default 10; larger only to backfill a gap)'
+        required: false
+        default: '10'
   push:
     branches: [main]
     paths:
@@ -56,7 +61,10 @@ jobs:
           echo "date=$D" >> "$GITHUB_OUTPUT"
           if [ "${{ github.event_name }}" = "schedule" ]; then
             # after tonight's build; crons are delayed by GitHub, the later ones are retries
-            case "$H" in 02|03|04|05|06|07|08|09|10|11) ;; *) echo "Israel hour $H: outside 02-11"; echo "go=0" >> "$GITHUB_OUTPUT"; exit 0;; esac
+            # no upper bound (2026-12-14): GitHub delays crons by hours, and a late run that skipped
+            # "outside 02-11" exited green while no release was made (10-14.12, and 22.11-2.12 after
+            # the morning attempts hit Supabase HTTP 402). A late run now exports instead.
+            case "$H" in 00|01) echo "Israel hour $H: before tonight's build"; echo "go=0" >> "$GITHUB_OUTPUT"; exit 0;; esac
             if gh release view "candles-$D" >/dev/null 2>&1; then echo "already exported for $D"; echo "go=0" >> "$GITHUB_OUTPUT"; exit 0; fi
             if ! ls .github/audit/nightly/$D*.md >/dev/null 2>&1 && [ "$H" -lt 8 ]; then echo "tonight's build has not finished yet"; echo "go=0" >> "$GITHUB_OUTPUT"; exit 0; fi
           fi
@@ -66,8 +74,8 @@ jobs:
         id: exp
         if: steps.guard.outputs.go == '1'
         run: |
-          FROM_DAYS=10 OUT_DIR=export node tools/export_all.mjs | tee export.log
-          FROM_DAYS=10 OUT_DIR=export TABLE=archive_ext_bars node tools/export_all.mjs | tee -a export.log
+          FROM_DAYS=${{ inputs.from_days || '10' }} OUT_DIR=export node tools/export_all.mjs | tee export.log
+          FROM_DAYS=${{ inputs.from_days || '10' }} OUT_DIR=export TABLE=archive_ext_bars node tools/export_all.mjs | tee -a export.log
           echo "summary=$(grep '^EXPORT_SUMMARY=' export.log | cut -d= -f2-) · pre/after: $(grep '^EXPORT_SUMMARY_EXT=' export.log | cut -d= -f2-)" >> "$GITHUB_OUTPUT"
           cd export && zip -q -9 "../candles_${{ steps.guard.outputs.date }}.zip" candles_part*.csv candles_ext_part*.csv && cd ..
           echo "size=$(du -h candles_${{ steps.guard.outputs.date }}.zip | cut -f1)" >> "$GITHUB_OUTPUT"
