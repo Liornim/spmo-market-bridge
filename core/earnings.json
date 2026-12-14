@@ -1,190 +1,16 @@
 {
-"built": "2026-12-02 23:03Z",
+"built": "2026-12-14 16:04Z",
 "source": "api.nasdaq.com earnings calendar",
-"ny_date": "2026-12-02",
+"ny_date": "2026-12-14",
 "window": [
-"2026-08-24",
-"2027-02-15"
+"2026-09-05",
+"2027-02-27"
 ],
-"failed_days": [],
+"failed_days": [
+"2027-02-14"
+],
 "not_found": [],
 "symbols": {
-"INTU": {
-"events": [
-[
-"2026-08-25",
-"unknown"
-],
-[
-"2026-11-19",
-"unknown"
-]
-],
-"last": "2026-11-19",
-"last_time": "unknown",
-"next": null,
-"next_time": null
-},
-"NVDA": {
-"events": [
-[
-"2026-08-26",
-"unknown"
-],
-[
-"2026-11-17",
-"unknown"
-]
-],
-"last": "2026-11-17",
-"last_time": "unknown",
-"next": null,
-"next_time": null
-},
-"CRWD": {
-"events": [
-[
-"2026-08-26",
-"unknown"
-],
-[
-"2026-11-23",
-"unknown"
-]
-],
-"last": "2026-11-23",
-"last_time": "unknown",
-"next": null,
-"next_time": null
-},
-"CRM": {
-"events": [
-[
-"2026-08-26",
-"unknown"
-],
-[
-"2026-12-02",
-"after"
-]
-],
-"last": "2026-08-26",
-"last_time": "unknown",
-"next": "2026-12-02",
-"next_time": "after"
-},
-"MRVL": {
-"events": [
-[
-"2026-08-27",
-"unknown"
-],
-[
-"2026-12-01",
-"unknown"
-]
-],
-"last": "2026-12-01",
-"last_time": "unknown",
-"next": null,
-"next_time": null
-},
-"PANW": {
-"events": [
-[
-"2026-09-01",
-"unknown"
-],
-[
-"2026-11-18",
-"unknown"
-]
-],
-"last": "2026-11-18",
-"last_time": "unknown",
-"next": null,
-"next_time": null
-},
-"DELL": {
-"events": [
-[
-"2026-09-01",
-"unknown"
-],
-[
-"2026-11-24",
-"unknown"
-]
-],
-"last": "2026-11-24",
-"last_time": "unknown",
-"next": null,
-"next_time": null
-},
-"MDT": {
-"events": [
-[
-"2026-09-01",
-"unknown"
-],
-[
-"2026-11-24",
-"unknown"
-]
-],
-"last": "2026-11-24",
-"last_time": "unknown",
-"next": null,
-"next_time": null
-},
-"CRDO": {
-"events": [
-[
-"2026-09-01",
-"unknown"
-],
-[
-"2026-12-01",
-"unknown"
-]
-],
-"last": "2026-12-01",
-"last_time": "unknown",
-"next": null,
-"next_time": null
-},
-"AVGO": {
-"events": [
-[
-"2026-09-02",
-"unknown"
-],
-[
-"2026-12-09",
-"after"
-]
-],
-"last": "2026-09-02",
-"last_time": "unknown",
-"next": "2026-12-09",
-"next_time": "after"
-},
-"SNOW": {
-"events": [
-[
-"2026-09-02",
-"unknown"
-],
-[
-"2026-12-02",
-"after"
-]
-],
-"last": "2026-09-02",
-"last_time": "unknown",
-"next": "2026-12-02",
-"next_time": "after"
-},
 "ORCL": {
 "events": [
 [
@@ -209,13 +35,13 @@
 ],
 [
 "2026-12-09",
-"after"
+"unknown"
 ]
 ],
-"last": "2026-09-10",
+"last": "2026-12-09",
 "last_time": "unknown",
-"next": "2026-12-09",
-"next_time": "after"
+"next": null,
+"next_time": null
 },
 "COST": {
 "events": [
@@ -225,13 +51,13 @@
 ],
 [
 "2026-12-10",
-"after"
+"unknown"
 ]
 ],
-"last": "2026-09-24",
+"last": "2026-12-10",
 "last_time": "unknown",
-"next": "2026-12-10",
-"next_time": "after"
+"next": null,
+"next_time": null
 },
 "MU": {
 "events": [
@@ -254,12 +80,16 @@
 [
 "2026-10-08",
 "unknown"
+],
+[
+"2027-02-02",
+"unknown"
 ]
 ],
 "last": "2026-10-08",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-02",
+"next_time": "unknown"
 },
 "JPM": {
 "events": [
@@ -332,14 +162,14 @@
 "unknown"
 ],
 [
-"2027-01-13",
-"unknown"
+"2027-01-14",
+"pre"
 ]
 ],
 "last": "2026-10-13",
 "last_time": "unknown",
-"next": "2027-01-13",
-"next_time": "unknown"
+"next": "2027-01-14",
+"next_time": "pre"
 },
 "C": {
 "events": [
@@ -348,26 +178,30 @@
 "unknown"
 ],
 [
-"2027-01-13",
-"unknown"
+"2027-01-14",
+"pre"
 ]
 ],
 "last": "2026-10-13",
 "last_time": "unknown",
-"next": "2027-01-13",
-"next_time": "unknown"
+"next": "2027-01-14",
+"next_time": "pre"
 },
 "ASML": {
 "events": [
 [
 "2026-10-14",
 "unknown"
+],
+[
+"2027-01-27",
+"unknown"
 ]
 ],
 "last": "2026-10-14",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-01-27",
+"next_time": "unknown"
 },
 "BAC": {
 "events": [
@@ -422,12 +256,16 @@
 [
 "2026-10-14",
 "unknown"
+],
+[
+"2027-01-27",
+"unknown"
 ]
 ],
 "last": "2026-10-14",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-01-27",
+"next_time": "unknown"
 },
 "TSM": {
 "events": [
@@ -468,38 +306,46 @@
 "unknown"
 ],
 [
-"2027-01-20",
-"unknown"
+"2027-01-21",
+"pre"
 ]
 ],
 "last": "2026-10-15",
 "last_time": "unknown",
-"next": "2027-01-20",
-"next_time": "unknown"
+"next": "2027-01-21",
+"next_time": "pre"
 },
 "MRSH": {
 "events": [
 [
 "2026-10-15",
 "unknown"
+],
+[
+"2027-02-04",
+"unknown"
 ]
 ],
 "last": "2026-10-15",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-04",
+"next_time": "unknown"
 },
 "GE": {
 "events": [
 [
 "2026-10-20",
 "unknown"
+],
+[
+"2027-01-28",
+"unknown"
 ]
 ],
 "last": "2026-10-20",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-01-28",
+"next_time": "unknown"
 },
 "RTX": {
 "events": [
@@ -538,60 +384,96 @@
 [
 "2026-10-20",
 "unknown"
+],
+[
+"2027-01-28",
+"unknown"
 ]
 ],
 "last": "2026-10-20",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-01-28",
+"next_time": "unknown"
 },
 "CB": {
 "events": [
 [
 "2026-10-20",
 "unknown"
+],
+[
+"2027-02-02",
+"unknown"
 ]
 ],
 "last": "2026-10-20",
 "last_time": "unknown",
-"next": null,
-"next_time": null
-},
-"TSLA": {
-"events": [
-[
-"2026-10-21",
-"unknown"
-]
-],
-"last": "2026-10-21",
-"last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-02",
+"next_time": "unknown"
 },
 "META": {
 "events": [
 [
 "2026-10-21",
 "unknown"
+],
+[
+"2027-01-27",
+"unknown"
 ]
 ],
 "last": "2026-10-21",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-01-27",
+"next_time": "unknown"
+},
+"TSLA": {
+"events": [
+[
+"2026-10-21",
+"unknown"
+],
+[
+"2027-01-27",
+"unknown"
+]
+],
+"last": "2026-10-21",
+"last_time": "unknown",
+"next": "2027-01-27",
+"next_time": "unknown"
 },
 "PM": {
 "events": [
 [
 "2026-10-21",
 "unknown"
+],
+[
+"2027-02-05",
+"unknown"
 ]
 ],
 "last": "2026-10-21",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-05",
+"next_time": "unknown"
+},
+"IBM": {
+"events": [
+[
+"2026-10-21",
+"unknown"
+],
+[
+"2027-01-27",
+"unknown"
+]
+],
+"last": "2026-10-21",
+"last_time": "unknown",
+"next": "2027-01-27",
+"next_time": "unknown"
 },
 "TXN": {
 "events": [
@@ -614,36 +496,32 @@
 [
 "2026-10-21",
 "unknown"
-]
 ],
-"last": "2026-10-21",
-"last_time": "unknown",
-"next": null,
-"next_time": null
-},
-"IBM": {
-"events": [
 [
-"2026-10-21",
+"2027-01-27",
 "unknown"
 ]
 ],
 "last": "2026-10-21",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-01-27",
+"next_time": "unknown"
 },
 "ABT": {
 "events": [
 [
 "2026-10-21",
 "unknown"
+],
+[
+"2027-01-28",
+"unknown"
 ]
 ],
 "last": "2026-10-21",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-01-28",
+"next_time": "unknown"
 },
 "NEE": {
 "events": [
@@ -666,48 +544,64 @@
 [
 "2026-10-21",
 "unknown"
+],
+[
+"2027-01-27",
+"pre"
 ]
 ],
 "last": "2026-10-21",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-01-27",
+"next_time": "pre"
 },
 "CME": {
 "events": [
 [
 "2026-10-21",
 "unknown"
+],
+[
+"2027-02-03",
+"pre"
 ]
 ],
 "last": "2026-10-21",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-03",
+"next_time": "pre"
 },
 "ELV": {
 "events": [
 [
 "2026-10-21",
 "unknown"
+],
+[
+"2027-01-27",
+"unknown"
 ]
 ],
 "last": "2026-10-21",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-01-27",
+"next_time": "unknown"
 },
 "PG": {
 "events": [
 [
 "2026-10-22",
 "unknown"
+],
+[
+"2027-01-28",
+"unknown"
 ]
 ],
 "last": "2026-10-22",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-01-28",
+"next_time": "unknown"
 },
 "UNP": {
 "events": [
@@ -730,72 +624,96 @@
 [
 "2026-10-22",
 "unknown"
+],
+[
+"2027-02-04",
+"unknown"
 ]
 ],
 "last": "2026-10-22",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-04",
+"next_time": "unknown"
 },
 "BX": {
 "events": [
 [
 "2026-10-22",
 "unknown"
+],
+[
+"2027-02-04",
+"unknown"
 ]
 ],
 "last": "2026-10-22",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-04",
+"next_time": "unknown"
 },
 "HON": {
 "events": [
 [
 "2026-10-22",
 "unknown"
+],
+[
+"2027-02-04",
+"unknown"
 ]
 ],
 "last": "2026-10-22",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-04",
+"next_time": "unknown"
 },
 "AXP": {
 "events": [
 [
 "2026-10-23",
 "unknown"
+],
+[
+"2027-01-29",
+"unknown"
 ]
 ],
 "last": "2026-10-23",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-01-29",
+"next_time": "unknown"
 },
 "VZ": {
 "events": [
 [
 "2026-10-26",
 "unknown"
+],
+[
+"2027-01-29",
+"unknown"
 ]
 ],
 "last": "2026-10-26",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-01-29",
+"next_time": "unknown"
 },
 "V": {
 "events": [
 [
 "2026-10-27",
 "unknown"
+],
+[
+"2027-02-04",
+"unknown"
 ]
 ],
 "last": "2026-10-27",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-04",
+"next_time": "unknown"
 },
 "KO": {
 "events": [
@@ -826,12 +744,16 @@
 [
 "2026-10-27",
 "unknown"
+],
+[
+"2027-01-27",
+"unknown"
 ]
 ],
 "last": "2026-10-27",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-01-27",
+"next_time": "unknown"
 },
 "AMT": {
 "events": [
@@ -862,192 +784,256 @@
 [
 "2026-10-27",
 "unknown"
+],
+[
+"2027-01-29",
+"unknown"
 ]
 ],
 "last": "2026-10-27",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-01-29",
+"next_time": "unknown"
 },
 "GOOGL": {
 "events": [
 [
 "2026-10-28",
 "unknown"
+],
+[
+"2027-02-03",
+"unknown"
 ]
 ],
 "last": "2026-10-28",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-03",
+"next_time": "unknown"
 },
 "MSFT": {
 "events": [
 [
 "2026-10-28",
 "unknown"
-]
 ],
-"last": "2026-10-28",
-"last_time": "unknown",
-"next": null,
-"next_time": null
-},
-"APH": {
-"events": [
 [
-"2026-10-28",
+"2027-01-27",
 "unknown"
 ]
 ],
 "last": "2026-10-28",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-01-27",
+"next_time": "unknown"
 },
 "KLAC": {
 "events": [
 [
 "2026-10-28",
 "unknown"
+],
+[
+"2027-02-04",
+"unknown"
 ]
 ],
 "last": "2026-10-28",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-04",
+"next_time": "unknown"
+},
+"APH": {
+"events": [
+[
+"2026-10-28",
+"unknown"
+],
+[
+"2027-01-27",
+"unknown"
+]
+],
+"last": "2026-10-28",
+"last_time": "unknown",
+"next": "2027-01-27",
+"next_time": "unknown"
 },
 "TMUS": {
 "events": [
 [
 "2026-10-28",
 "unknown"
+],
+[
+"2027-01-28",
+"after"
 ]
 ],
 "last": "2026-10-28",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-01-28",
+"next_time": "after"
 },
 "ADP": {
 "events": [
 [
 "2026-10-28",
 "unknown"
+],
+[
+"2027-01-27",
+"unknown"
 ]
 ],
 "last": "2026-10-28",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-01-27",
+"next_time": "unknown"
 },
 "NOW": {
 "events": [
 [
 "2026-10-28",
 "unknown"
+],
+[
+"2027-01-27",
+"unknown"
 ]
 ],
 "last": "2026-10-28",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-01-27",
+"next_time": "unknown"
 },
 "BSX": {
 "events": [
 [
 "2026-10-28",
 "unknown"
+],
+[
+"2027-02-03",
+"unknown"
 ]
 ],
 "last": "2026-10-28",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-03",
+"next_time": "unknown"
 },
 "AMZN": {
 "events": [
 [
 "2026-10-29",
 "unknown"
+],
+[
+"2027-02-04",
+"unknown"
 ]
 ],
 "last": "2026-10-29",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-04",
+"next_time": "unknown"
 },
 "LLY": {
 "events": [
 [
 "2026-10-29",
 "unknown"
+],
+[
+"2027-02-03",
+"unknown"
 ]
 ],
 "last": "2026-10-29",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-03",
+"next_time": "unknown"
 },
 "MA": {
 "events": [
 [
 "2026-10-29",
 "unknown"
+],
+[
+"2027-02-04",
+"unknown"
 ]
 ],
 "last": "2026-10-29",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-04",
+"next_time": "unknown"
 },
 "MRK": {
 "events": [
 [
 "2026-10-29",
 "unknown"
+],
+[
+"2027-02-02",
+"unknown"
 ]
 ],
 "last": "2026-10-29",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-02",
+"next_time": "unknown"
 },
 "INTC": {
 "events": [
 [
 "2026-10-29",
 "unknown"
+],
+[
+"2027-01-28",
+"unknown"
 ]
 ],
 "last": "2026-10-29",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-01-28",
+"next_time": "unknown"
 },
 "CAT": {
 "events": [
 [
 "2026-10-29",
 "unknown"
+],
+[
+"2027-02-04",
+"unknown"
 ]
 ],
 "last": "2026-10-29",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-04",
+"next_time": "unknown"
 },
 "LIN": {
 "events": [
 [
 "2026-10-29",
 "unknown"
+],
+[
+"2027-02-04",
+"unknown"
 ]
 ],
 "last": "2026-10-29",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-04",
+"next_time": "unknown"
 },
 "GILD": {
 "events": [
@@ -1066,62 +1052,98 @@
 [
 "2026-10-29",
 "unknown"
+],
+[
+"2027-02-04",
+"unknown"
 ]
 ],
 "last": "2026-10-29",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-04",
+"next_time": "unknown"
 },
 "SBUX": {
 "events": [
 [
 "2026-10-29",
 "unknown"
+],
+[
+"2027-01-27",
+"unknown"
 ]
 ],
 "last": "2026-10-29",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-01-27",
+"next_time": "unknown"
 },
 "SYK": {
 "events": [
 [
 "2026-10-29",
 "unknown"
+],
+[
+"2027-02-04",
+"unknown"
 ]
 ],
 "last": "2026-10-29",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-04",
+"next_time": "unknown"
 },
 "ICE": {
 "events": [
 [
 "2026-10-29",
 "unknown"
+],
+[
+"2027-02-04",
+"unknown"
 ]
 ],
 "last": "2026-10-29",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-04",
+"next_time": "unknown"
 },
 "MDLZ": {
 "events": [
 [
 "2026-10-29",
 "unknown"
+],
+[
+"2027-02-02",
+"unknown"
 ]
 ],
 "last": "2026-10-29",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-02",
+"next_time": "unknown"
 },
 "RBLX": {
+"events": [
+[
+"2026-10-29",
+"unknown"
+],
+[
+"2027-02-04",
+"unknown"
+]
+],
+"last": "2026-10-29",
+"last_time": "unknown",
+"next": "2027-02-04",
+"next_time": "unknown"
+},
+"COIN": {
 "events": [
 [
 "2026-10-29",
@@ -1138,84 +1160,96 @@
 [
 "2026-10-29",
 "unknown"
-]
 ],
-"last": "2026-10-29",
-"last_time": "unknown",
-"next": null,
-"next_time": null
-},
-"COIN": {
-"events": [
 [
-"2026-10-29",
+"2027-02-04",
 "unknown"
 ]
 ],
 "last": "2026-10-29",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-04",
+"next_time": "unknown"
 },
 "XOM": {
 "events": [
 [
 "2026-10-30",
 "unknown"
+],
+[
+"2027-01-29",
+"unknown"
 ]
 ],
 "last": "2026-10-30",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-01-29",
+"next_time": "unknown"
 },
 "ABBV": {
 "events": [
 [
 "2026-10-30",
 "unknown"
+],
+[
+"2027-02-03",
+"unknown"
 ]
 ],
 "last": "2026-10-30",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-03",
+"next_time": "unknown"
 },
 "CVX": {
 "events": [
 [
 "2026-10-30",
 "unknown"
+],
+[
+"2027-01-29",
+"unknown"
 ]
 ],
 "last": "2026-10-30",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-01-29",
+"next_time": "unknown"
 },
 "AAPL": {
 "events": [
 [
 "2026-11-02",
 "unknown"
+],
+[
+"2027-02-04",
+"unknown"
 ]
 ],
 "last": "2026-11-02",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-04",
+"next_time": "unknown"
 },
 "PLTR": {
 "events": [
 [
 "2026-11-02",
 "unknown"
+],
+[
+"2027-02-01",
+"unknown"
 ]
 ],
 "last": "2026-11-02",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-01",
+"next_time": "unknown"
 },
 "VRTX": {
 "events": [
@@ -1234,24 +1268,32 @@
 [
 "2026-11-03",
 "unknown"
+],
+[
+"2027-02-02",
+"unknown"
 ]
 ],
 "last": "2026-11-03",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-02",
+"next_time": "unknown"
 },
 "AMGN": {
 "events": [
 [
 "2026-11-03",
 "unknown"
+],
+[
+"2027-02-02",
+"unknown"
 ]
 ],
 "last": "2026-11-03",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-02",
+"next_time": "unknown"
 },
 "ANET": {
 "events": [
@@ -1282,12 +1324,16 @@
 [
 "2026-11-03",
 "unknown"
+],
+[
+"2027-02-02",
+"unknown"
 ]
 ],
 "last": "2026-11-03",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-02",
+"next_time": "unknown"
 },
 "BKNG": {
 "events": [
@@ -1330,12 +1376,16 @@
 [
 "2026-11-03",
 "unknown"
+],
+[
+"2027-02-02",
+"unknown"
 ]
 ],
 "last": "2026-11-03",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-02",
+"next_time": "unknown"
 },
 "MCD": {
 "events": [
@@ -1354,24 +1404,32 @@
 [
 "2026-11-04",
 "unknown"
+],
+[
+"2027-02-03",
+"unknown"
 ]
 ],
 "last": "2026-11-04",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-03",
+"next_time": "unknown"
 },
 "QCOM": {
 "events": [
 [
 "2026-11-04",
 "unknown"
+],
+[
+"2027-02-03",
+"unknown"
 ]
 ],
 "last": "2026-11-04",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-03",
+"next_time": "unknown"
 },
 "APP": {
 "events": [
@@ -1390,12 +1448,16 @@
 [
 "2026-11-04",
 "unknown"
+],
+[
+"2027-02-03",
+"unknown"
 ]
 ],
 "last": "2026-11-04",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-03",
+"next_time": "unknown"
 },
 "DDOG": {
 "events": [
@@ -1414,14 +1476,18 @@
 [
 "2026-11-05",
 "unknown"
+],
+[
+"2027-02-04",
+"unknown"
 ]
 ],
 "last": "2026-11-05",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-04",
+"next_time": "unknown"
 },
-"SO": {
+"ABNB": {
 "events": [
 [
 "2026-11-05",
@@ -1433,7 +1499,7 @@
 "next": null,
 "next_time": null
 },
-"ABNB": {
+"SO": {
 "events": [
 [
 "2026-11-05",
@@ -1474,12 +1540,16 @@
 [
 "2026-11-09",
 "unknown"
+],
+[
+"2027-02-04",
+"unknown"
 ]
 ],
 "last": "2026-11-09",
 "last_time": "unknown",
-"next": null,
-"next_time": null
+"next": "2027-02-04",
+"next_time": "unknown"
 },
 "CSCO": {
 "events": [
@@ -1489,6 +1559,18 @@
 ]
 ],
 "last": "2026-11-12",
+"last_time": "unknown",
+"next": null,
+"next_time": null
+},
+"NVDA": {
+"events": [
+[
+"2026-11-17",
+"unknown"
+]
+],
+"last": "2026-11-17",
 "last_time": "unknown",
 "next": null,
 "next_time": null
@@ -1510,9 +1592,25 @@
 [
 "2026-11-17",
 "unknown"
+],
+[
+"2027-02-01",
+"unknown"
 ]
 ],
 "last": "2026-11-17",
+"last_time": "unknown",
+"next": "2027-02-01",
+"next_time": "unknown"
+},
+"PANW": {
+"events": [
+[
+"2026-11-18",
+"unknown"
+]
+],
+"last": "2026-11-18",
 "last_time": "unknown",
 "next": null,
 "next_time": null
@@ -1553,7 +1651,55 @@
 "next": null,
 "next_time": null
 },
+"INTU": {
+"events": [
+[
+"2026-11-19",
+"unknown"
+]
+],
+"last": "2026-11-19",
+"last_time": "unknown",
+"next": null,
+"next_time": null
+},
+"CRWD": {
+"events": [
+[
+"2026-11-23",
+"unknown"
+]
+],
+"last": "2026-11-23",
+"last_time": "unknown",
+"next": null,
+"next_time": null
+},
+"DELL": {
+"events": [
+[
+"2026-11-24",
+"unknown"
+]
+],
+"last": "2026-11-24",
+"last_time": "unknown",
+"next": null,
+"next_time": null
+},
 "ADI": {
+"events": [
+[
+"2026-11-24",
+"unknown"
+]
+],
+"last": "2026-11-24",
+"last_time": "unknown",
+"next": null,
+"next_time": null
+},
+"MDT": {
 "events": [
 [
 "2026-11-24",
@@ -1573,6 +1719,66 @@
 ]
 ],
 "last": "2026-11-25",
+"last_time": "unknown",
+"next": null,
+"next_time": null
+},
+"MRVL": {
+"events": [
+[
+"2026-12-01",
+"unknown"
+]
+],
+"last": "2026-12-01",
+"last_time": "unknown",
+"next": null,
+"next_time": null
+},
+"CRDO": {
+"events": [
+[
+"2026-12-01",
+"unknown"
+]
+],
+"last": "2026-12-01",
+"last_time": "unknown",
+"next": null,
+"next_time": null
+},
+"CRM": {
+"events": [
+[
+"2026-12-02",
+"unknown"
+]
+],
+"last": "2026-12-02",
+"last_time": "unknown",
+"next": null,
+"next_time": null
+},
+"SNOW": {
+"events": [
+[
+"2026-12-02",
+"unknown"
+]
+],
+"last": "2026-12-02",
+"last_time": "unknown",
+"next": null,
+"next_time": null
+},
+"AVGO": {
+"events": [
+[
+"2026-12-09",
+"unknown"
+]
+],
+"last": "2026-12-09",
 "last_time": "unknown",
 "next": null,
 "next_time": null
