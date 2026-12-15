@@ -1,20 +1,31 @@
-qa_accuracy vs alpaca: 2 symbols, 4 trading days in 2026-12-09..2026-12-14, 30/symbol
+qa_accuracy vs alpaca: 131 symbols, 4 trading days in 2026-12-10..2026-12-15, 1/symbol
+  ...10/131 symbols
+  ...20/131 symbols
+  ...30/131 symbols
+  ...40/131 symbols
+  ...50/131 symbols
+  ...60/131 symbols
+  ...70/131 symbols
+  ...80/131 symbols
+  ...90/131 symbols
+  ...100/131 symbols
+  ...110/131 symbols
+  ...120/131 symbols
+  ...130/131 symbols
 
 === TOTALS ===
-symbol-days sampled : 8  (OK 6, ISSUES 0, NO_SOURCE 2)
-minutes compared    : 2340
+symbol-days sampled : 131  (OK 131, ISSUES 0, NO_SOURCE 0)
+minutes compared    : 50996
 MISSING             : 0
 EXTRA               : 0  (of which flat v=0 bars where Yahoo has no row: 0)
 PRICE_MISMATCH (min): 0
 YAHOO_UNSTABLE (min): 0  (Yahoo answered these minutes differently on a second read; not counted against the archive)
 VOLUME_MISMATCH     : 0
-carried-forward OK  : 0  (Yahoo null OHLC, archive flat v=0)
+carried-forward OK  : 94  (Yahoo null OHLC, archive flat v=0)
 
-=== SYMBOL-DAYS WITH ISSUES / NO SOURCE (2) ===
-  AAPL 2026-12-14 NO_SOURCE note=alpaca returned no traded minutes archive_rows=0
-  NVDA 2026-12-14 NO_SOURCE note=alpaca returned no traded minutes archive_rows=0
+=== SYMBOL-DAYS WITH ISSUES / NO SOURCE (0) ===
 
 === EXAMPLE MISMATCHES (0 of 0) ===
 
 CSV: /home/runner/work/spmo-market-bridge/spmo-market-bridge/.github/audit/qa_accuracy.csv
-EGRESS qa_accuracy_check.mjs: 0.2 MB in 9 Supabase requests
+EGRESS qa_accuracy_check.mjs: 3.9 MB in 132 Supabase requests

@@ -1,0 +1,9 @@
+db prune: keep 25 days → delete days before 2026-11-20 that match their history file
+
+## database prune
+cutoff: days before 2026-11-20 (keep 25 days)
+symbol-days deleted (identical to their history file): 1179 (649109 rows)
+kept because the month has no file yet: 0
+kept because the file differs: 0
+PRUNE_VERDICT: PASS
+EGRESS db_prune.mjs: 49.2 MB in 3544 Supabase requests
