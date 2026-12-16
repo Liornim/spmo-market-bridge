@@ -3,18 +3,18 @@
  "excel_status": "WATCH",
  "excel_fails": "צמיחה",
  "business_quality": "פארמה גדולה עם מותגים חזקים: Eliquis עם כ-80% מהמרשמים החדשים בארה\"ב, Opdivo, Reblozyl, Breyanzi, Camzyos. ה-Growth Portfolio הוא כ-56% מההכנסות ב-H1 2026.",
- "growth": "עבר (EDGAR): 46.4B (2021) → 48.2B (2025), cagr3 2.87%, TTM 49.19B (+3.1% YoY). Q1-26 +2.6%, Q2-26 +5.7% YoY; Growth Portfolio +15% ב-Q2. דוח Q3 ב-29.10.2026. קונצנזוס: ירידה ב-2027 ו-2028 עם פקיעת Eliquis/Opdivo (הערכה). | Q3-2026 (29.10): revenue ~13.07B (+7% YoY), Growth Portfolio 7.7B (+12%), Legacy +1%; FY2026 revenue guidance raised to 49.75-50.25B, legacy guided -3% to -5%, Eliquis +20-25%.",
+ "growth": "עבר (EDGAR): 46.4B (2021) → 48.2B (2025), cagr3 2.87%, TTM 49.19B (+3.1% YoY). Q1-26 +2.6%, Q2-26 +5.7% YoY; Growth Portfolio +15% ב-Q2. דוח Q3 ב-29.10.2026. קונצנזוס: ירידה ב-2027 ו-2028 עם פקיעת Eliquis/Opdivo (הערכה). | Q3-2026 (29.10): revenue ~13.07B (+7% YoY), Growth Portfolio 7.7B (+12%), Legacy +1%; FY2026 revenue guidance raised to 49.75-50.25B, legacy guided -3% to -5%, Eliquis +20-25%. | 14.12.2026: ניסוי LIBREXIA-STROKE (milvexian, עם J&J) נכשל ביעד העיקרי. למוצר אין עדיין הכנסות; בדיווחים שנבדקו לא צוין שינוי בהנחיית 2026.",
  "profitability": "מרווח תפעולי TTM של 28% ו-ROIC של 15.4%. רווח GAAP תנודתי בגלל חיובי IPR&D: הפסד של 8.9B ב-2024.",
  "fcf": "חזק ויציב: FCF של 11.9B עד 15.2B בכל אחת מחמש השנים, 12.8B ב-2025. FCF yield כ-10% (TTM).",
  "balance_sheet": "חוב 47.1B מול מזומן 10.7B. net debt/EBITDA 2.0, interest coverage 8. ההון המוחשי שלילי, תוצאה של רכישות (Celgene ואחרות).",
  "capital_allocation": "דיבידנד של כ-5B בשנה (תשואה של כ-4%, ו-44% מהתזרים לפי המקור). הרכישות החוזרות נעצרו ב-2024 וב-2025. השקעה כבדה ב-M&A ובצנרת.",
  "cyclicality": "partly — העסק לא תלוי במחזור הכלכלי, אבל הרווחים קרובים לשיא מחזור הפטנטים: Eliquis צמח 21% ברבעון לפני הצוק של 2028, והקונצנזוס צופה ירידת הכנסות ב-2027 ו-2028.",
- "structural_risks": "צוק פטנטים ב-2028: Eliquis ו-Opdivo היו כמחצית מהמכירות. משא ומתן על מחירים ב-Medicare (IRA). תלות בהצלחת השקות כמו Cobenfy, milvexian, iberdomide ו-mezigdomide.",
- "valuation": "ATTRACTIVE — current_state 29.10: close 61.41, P/E TTM 13.5, FCF yield 9.1%, mkt cap 125.8B; ~9.5x the FY26 non-GAAP EPS guide 6.35-6.55 (prices in the 2028 LOE cliff).",
+ "structural_risks": "צוק פטנטים ב-2028: Eliquis ו-Opdivo היו כמחצית מהמכירות. משא ומתן על מחירים ב-Medicare (IRA). תלות בהצלחת השקות כמו Cobenfy, milvexian, iberdomide ו-mezigdomide. | 16.12: מתוך שלוש תוכניות שלב 3 של milvexian, ACS הופסק (11/2025) ושבץ נכשל (14.12.2026); נותר AF, תוצאות צפויות ב-Q1/2027 — פחות כיסוי לצוק הפטנטים של 2028.",
+ "valuation": "ATTRACTIVE — current_state 15.12: close 53.52, P/E TTM 11.9, FCF yield 8.45%, mkt cap 109.9B; ~8.3x the FY26 non-GAAP EPS guide 6.35-6.55 (prices in the 2028 LOE cliff and the milvexian miss).",
  "red_flags": "ירידה מבנית צפויה בהכנסות ב-2028 בלי הוכחה עדיין שהצנרת תמלא את החור",
  "final_quality": "CORE",
  "override": false,
- "reason": "Q3-2026 report (29.10) brings no code: revenue +7%, FY revenue guidance raised, D2/D3 clean; default CORE stands.",
+ "reason": "Milvexian stroke-trial failure (14.12.2026) is a pipeline setback with no current revenue and no guidance cut found, so no D code; pretax income of the last two quarters is +35.5% and default CORE stands.",
  "sources": [
   {
    "title": "Bristol-Myers Squibb Company: Q2 2026 Earnings Call - Transcript (Quartr via Bigdata.com)",
@@ -80,17 +80,27 @@
    "title": "core/current_state.json state 2026-10-29",
    "date": "2026-10-29",
    "url": "file:core/current_state.json"
+  },
+  {
+   "title": "Yahoo/Investing.com — Bristol Myers Squibb sinks 8% after Phase 3 stroke drug trial failure",
+   "date": "2026-12-14",
+   "url": "https://finance.yahoo.com/healthcare/articles/bristol-myers-squibb-sinks-8-124145412.html"
+  },
+  {
+   "title": "Yahoo Finance — Bristol Myers Squibb stock falls on a stroke trial miss",
+   "date": "2026-12-14",
+   "url": "https://finance.yahoo.com/markets/stocks/article/bristol-myers-squibb-stock-falls-on-a-stroke-trial-miss-153158898.html"
   }
  ],
  "previous_final": "CORE",
  "default_v2": "CORE",
  "override_code": [],
- "override_evidence": "No code. Default CORE-ELIGIBLE (growth sev 1, rev_cagr3 2.87%). New Q3-2026 report (29.10.2026): revenue ~13.07B vs 12.22B Q3-25 (+7%), Growth Portfolio 7.7B (+12%); GAAP EPS 1.05, non-GAAP 1.35 (-17%) incl. -0.58/share net acquired IPR&D + licensing (~1.6B). FY2026 revenue guidance raised to 49.75-50.25B; non-GAAP EPS 6.35-6.55 (absorbs Q3 IPR&D only). D2 (Q2+Q3 combined): revenue 12.97+13.07=26.04B vs 12.27+12.22=24.49B (+6.3%); pretax Q2-26 4.09B (EDGAR) + Q3-26 positive (GAAP EPS 1.05>0) vs 1.77+3.11=4.89B — even at Q3 pretax=0 the drop would be -16% (> -20% threshold) and margin trigger would need Q3 pretax < 0, so no D2 (also before IPR&D adjustment). D3: EDGAR FCF positive 4/4 through Q2-26 (Q3 cannot make 3 of 4 negative); ND/EBITDA 2.21; shares -2.6%/3y. D4: guidance raised, legacy -3% to -5% guide is the known LOE path, not a new dated event. D1 n/a (pharma). D5: ATTRACTIVE.",
- "review_date": "2026-12-13",
+ "override_evidence": "No code. Default CORE-ELIGIBLE (growth sev 1, rev_cagr3 2.87%). New Q3-2026 report (29.10.2026): revenue ~13.07B vs 12.22B Q3-25 (+7%), Growth Portfolio 7.7B (+12%); GAAP EPS 1.05, non-GAAP 1.35 (-17%) incl. -0.58/share net acquired IPR&D + licensing (~1.6B). FY2026 revenue guidance raised to 49.75-50.25B; non-GAAP EPS 6.35-6.55 (absorbs Q3 IPR&D only). D2 (Q2+Q3 combined): revenue 12.97+13.07=26.04B vs 12.27+12.22=24.49B (+6.3%); pretax Q2-26 4.09B (EDGAR) + Q3-26 positive (GAAP EPS 1.05>0) vs 1.77+3.11=4.89B — even at Q3 pretax=0 the drop would be -16% (> -20% threshold) and margin trigger would need Q3 pretax < 0, so no D2 (also before IPR&D adjustment). D3: EDGAR FCF positive 4/4 through Q2-26 (Q3 cannot make 3 of 4 negative); ND/EBITDA 2.21; shares -2.6%/3y. D4: guidance raised, legacy -3% to -5% guide is the known LOE path, not a new dated event. D1 n/a (pharma). D5: ATTRACTIVE. || 2026-12-16: No code. D4: a failed Phase 3 trial of an unapproved product (no revenue) is not a ruling/regulation hitting a core segment, not a lost >=10% customer, and no guidance cut was found in the reports read (the BMS release itself could not be opened). D2 (EDGAR, Q2+Q3 2026 vs Q2+Q3 2025): revenue 26,042M vs 24,491M (+6.3%); pretax 6,622M vs 4,887M (+35.5%). D3: ND/EBITDA 2.19, TTM FCF 9.3B positive. Screen default now CORE-ELIGIBLE severity 0. The -11% move is price only.",
+ "review_date": "2026-12-16",
  "review_round": "v2",
  "protocol": "v2",
  "trigger": [
-  "report 2026-10-29 (review_queue)"
+  "תזוזה -11% מאז הסקירה"
  ],
  "checks": [
   "2026-10-30 v2 re-review (report 29.10): Q3 rev ~13.07B (+7%), GAAP EPS 1.05, non-GAAP 1.35 (IPR&D -0.58/sh); FY rev guide raised to 49.75-50.25B, non-GAAP EPS 6.35-6.55. D2/D3 checked - no code. CORE stands.",
@@ -99,6 +109,7 @@
   "2026-11-22 weekly: nothing new (R&D org reshuffle effective 01.01.2027 is organizational; FY26 guide of 29.10 still latest; no code)",
   "2026-11-29 weekly: nothing new — no new 8-K/guidance change; FY26 guide of 29.10 still latest; R&D reorg (eff. 01.01.2027) already noted; no code.",
   "2026-12-06 weekly: nothing new — CFO transition announced 23.11.2026 (Elkins out 01.03.2027, Dillon in) with FY26 guidance reaffirmed (Business Wire/finviz 23.11) — personnel, not a code event; no code.",
-  "2026-12-13 weekly: nothing new — agreement to acquire Halia Therapeutics for $1.8B cash + milestones (BioPharma Dive 10.12.2026) — small bolt-on, cash-funded, no guidance change announced; any acquired IPR&D charge is one-time (U2-type), not D2/D3/D4; no code."
+  "2026-12-13 weekly: nothing new — agreement to acquire Halia Therapeutics for $1.8B cash + milestones (BioPharma Dive 10.12.2026) — small bolt-on, cash-funded, no guidance change announced; any acquired IPR&D charge is one-time (U2-type), not D2/D3/D4; no code.",
+  "2026-12-16 move/news re-review: milvexian missed primary endpoint in LIBREXIA-STROKE (14.12.2026), no bleeding signal; AF readout Q1 2027; no revenue, no guidance change or charge found in the secondary reports (BMS release not opened). D2 pretax +35.5%; codes: none; CORE stays. Re-check at AF readout / any impairment 8-K."
  ]
 }

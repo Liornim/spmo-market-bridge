@@ -10,11 +10,11 @@
  "capital_allocation": "דיבידנד של 8.8 מיליארד $ (payout כ-70%-75%), ורכישות עצמיות קטנות. מספר המניות יציב (~4.31 מיליארד), אין דילול.",
  "cyclicality": "no — מוצרי צריכה בסיסיים. הרווחים אינם בשיא מחזורי.",
  "structural_risks": "מחלוקת המס עם ה-IRS (ערעור ב-11th Circuit, ההחלטה צפויה בתוך 6-12 חודשים): חשיפה נוספת שמוערכת בכ-14 מיליארד $ (הערכת Seeking Alpha). מעבר מסוכר, צרכן חלש בהכנסה נמוכה, FX.",
- "valuation": "EXPENSIVE — current_state: close 95.68$, P/E TTM 28.2, FCF yield 3.46%; ~29x comparable EPS 2026 (≥+11%) — יקר, לא בלתי מוצדק.",
+ "valuation": "EXPENSIVE — current_state 15.12: close 93.36$, P/E TTM 27.5, FCF yield 3.55%; יקר, לא בלתי מוצדק.",
  "red_flags": "none",
  "final_quality": "CORE",
  "override": false,
- "reason": "דוח Q3/26 (27.10): הכנסות +7%, רווח תפעולי +12%, ההנחיה הועלתה; D2/D3 לא חלים — CORE נשאר.",
+ "reason": "CORE נשמר: הכותרת היא דיבידנד שגרתי לברקשייר; אין הנחיה, רבעון או פסיקה חדשים — אין קוד.",
  "sources": [
   {
    "title": "The Coca-Cola Company Q2 2026 Earnings Call Transcript – Quartr",
@@ -70,6 +70,11 @@
    "title": "Coca-Cola 10-Q Q3 2026 (EDGAR quarterly revenue / operating income via core/sec/KO.json)",
    "date": "2026-10-28",
    "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=0000021344&type=10-Q"
+  },
+  {
+   "title": "Coca-Cola 8-K Item 5.02 — Howard G. Buffett elected director",
+   "date": "2026-12-14",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000021344/000155278126000573/e26465_ko-8k.htm"
   }
  ],
  "previous_final": "CORE",
@@ -81,15 +86,14 @@
   "D1/D4/D5": "לא — staples לא מחזורי; ההנחיה הועלתה שוב ב-27.10.2026 (comparable EPS ≥+11%); אין פסיקה ב-11th Circuit עדיין; הערכה EXPENSIVE.",
   "note": "דוח Q3 2026 פורסם 27.10.2026 ונבדק בסקירה 2026-11-08.",
   "D4_check": "לא מתקיים — 22.10.2026: התחייבות וולונטרית (דיאלוג עם הנציבות האירופית ורשת CPC בעקבות תלונת BEUC מ-11/2023) לשנות נוסח תוויות מיחזור על בקבוקי פלסטיק ('100% recycled' -> 'excluding cap and label'). אין קנס, אין פסיקה, אין רגולציה חדשה שפוגעת בסגמנט ליבה (ESG Today 22.10.2026).",
-  "D2_check_note": "עודכן 2026-11-08 עם Q3/26."
+  "D2_check_note": "עודכן 2026-11-08 עם Q3/26.",
+  "2026-12-16": "אין קוד. הטריגר הוא תשלום דיבידנד רגיל לברקשייר (212M$), לא חדשה שלילית. 8-K מ-14.12.2026 (Item 5.02): מינוי Howard Buffett לדירקטוריון, שגרתי. לא נמצאה פסיקה של ה-11th Circuit. D2 ללא שינוי (Q2+Q3/26: הכנסות +7.1%, רווח תפעולי +10.6%). D3: ND/EBITDA 1.72, FCF TTM 14.3B."
  },
- "review_date": "2026-12-13",
+ "review_date": "2026-12-16",
  "review_round": "v2",
  "protocol": "v2",
  "trigger": [
-  "news: Danone joins Nestlé, Coca-Cola in revising recycling labels after EU greenwashing complaint (תור 27.10)",
-  "weekly",
-  "report 2026-10-27 (found in weekly check)"
+  "חדשות מהותיות רעות: One in every 11 Coke cans goes back to Berkshire. Today, Coke cut it a $212 mill"
  ],
  "checks": [
   "2026-10-23 v2 re-review (move trigger): no new report/8-K/guidance since 2026-10-13; D2/D3 checked — no code",
@@ -99,6 +103,7 @@
   "2026-11-22 weekly: nothing new",
   "2026-11-29 weekly: nothing new (Morgan Stanley conference participation notice only; no code)",
   "2026-12-06 weekly: nothing new — no 8-K/guidance change since Q3/26 report; no code",
-  "2026-12-13 weekly: nothing new — no 8-K/guidance change since Q3/26; only board appointment (Howard Buffett) and North America leadership reshuffle; no code."
+  "2026-12-13 weekly: nothing new — no 8-K/guidance change since Q3/26; only board appointment (Howard Buffett) and North America leadership reshuffle; no code.",
+  "2026-12-16 news re-review: false positive - routine dividend to Berkshire; 8-K 14.12 = director election (Item 5.02); no 11th Circuit ruling or guidance change found; codes: none; CORE stays."
  ]
 }

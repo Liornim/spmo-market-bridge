@@ -9,12 +9,12 @@
  "balance_sheet": "Fact: 9M 2026 acquisitions 9.2B; goodwill 3.6B->10.0B and intangibles 1.1B->3.6B since YE2025. nd_ebitda ~1.1 (EDGAR TTM 6/2026) — passes.",
  "capital_allocation": "Fact: no buybacks in Q3 2026 (vs 584M); FY26 diluted shares guided 1.04B (~flat); sbc_rev TTM 14.8%, Q3 15.4%.",
  "cyclicality": "no — הכנסות מנויים חוזרות; אין רווח שיא מחזורי.",
- "structural_risks": "חשש ש-AI agentic יקטין מושבים/יחליף workflows (המניה -27% מהשיא ב-252 ימים); אינטגרציה של Armis; האטת צמיחה; SBC שעלול להכשיל גם את מבחן הדילול.",
- "valuation": "EXPENSIVE — close 109.65, P/E GAAP TTM 67.9, FCF yield TTM 4.04% (current_state 30.10); ~20% subscription growth and 36% FCF-margin guide do not make it UNJUSTIFIABLE.",
+ "structural_risks": "חשש ש-AI agentic יקטין מושבים/יחליף workflows (המניה -27% מהשיא ב-252 ימים); אינטגרציה של Armis; האטת צמיחה; SBC שעלול להכשיל גם את מבחן הדילול. | 16.12: תביעה ייצוגית ני\"ע (N.D. Cal., תקופה 22.7–28.10.2026) על אי-גילוי הקדמת חידושים שתרמה כמחצית מההפתעה ב-cRPO של Q3; מועד lead plaintiff 9.2.2027 לפי שתי הודעות (הודעה מתקנת של משרד אחר: 11.2.2027).",
+ "valuation": "EXPENSIVE — current_state 15.12: close 77.27, P/E GAAP TTM 55.8, FCF yield TTM 5.89% (SBC is 15.1% of revenue); not UNJUSTIFIABLE.",
  "red_flags": "D2 triggered: GAAP operating income on the last 2 quarters -41%, margin -7.3pp (acquisition amortization, SBC, severance — none is a U2-recognised one-time item).",
  "final_quality": "WATCH",
  "override": true,
- "reason": "New Q3 2026 report: GAAP operating income on the last two quarters fell 41% YoY (547M vs 930M) and margin fell 7.3pp, triggering D2 -> WATCH.",
+ "reason": "WATCH stays: D2 from Q3 2026 (GAAP operating income of the last two quarters -41%) still applies; the new class action is a private suit with no accounting finding, so no new code. Graded default is now NON-CORE - conflict flagged.",
  "sources": [
   {
    "title": "ServiceNow Q2 2026 earnings release (8-K)",
@@ -60,21 +60,30 @@
    "title": "ServiceNow Stock Plunges 18% Despite 'Another Beat-And-Raise Quarter' (TipRanks)",
    "date": "2026-10-29",
    "url": "https://www.tipranks.com/news/servicenow-stock-plunges-18-despite-another-beat-and-raise-quarter"
+  },
+  {
+   "title": "GlobeNewswire (Gainey McKenna & Egleston) — class action filed against ServiceNow, N.D. Cal.",
+   "date": "2026-12-14",
+   "url": "https://www.globenewswire.com/news-release/2026/12/14/3421031/10782/en/gainey-mckenna-egleston-announces-a-class-action-lawsuit-has-been-filed-against-servicenow-inc-now.html"
+  },
+  {
+   "title": "GlobeNewswire (Pomerantz) — ServiceNow class action reminder",
+   "date": "2026-12-15",
+   "url": "https://www.globenewswire.com/news-release/2026/12/15/3422236/1087/en/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-servicenow-inc-of-class-action-lawsuit-and-upcoming-deadlines-now.html"
   }
  ],
- "review_date": "2026-12-13",
+ "review_date": "2026-12-16",
  "review_round": "v2",
  "default_source": "SEC EDGAR screen",
- "previous_final": "CORE",
+ "previous_final": "WATCH",
  "override_code": [
   "D2"
  ],
- "override_evidence": "D2 (last 2 reported quarters Q2+Q3 2026 vs Q2+Q3 2025, combined, GAAP): revenue 8,093M vs 6,622M (+22.2%); operating income 547M (162+385) vs 930M (358+572) = -41.2% (threshold -20%); op margin 6.8% vs 14.0% = -7.3pp (threshold 5pp). U2-type adjustments: no litigation, impairment or acquired IPR&D in Q2/Q3 2026 (9M 2026 impairment = 0); 9M 2025 impairment 30M (not in Q3 2025; even adding it to Q2 2025: 547M vs 960M = -43%). Excluded items in the gap are amortization of purchased intangibles (198M vs 33M in Q3), SBC, severance and business-combination costs — not on the U2 list, so they stay. Sources: ServiceNow Q3 2026 release 28.10.2026 (reconciliation table); Q2 from EDGAR quarterly series (core/sec/NOW.json). D3: FCF positive all quarters, diluted shares ~flat — none. D4: guidance raised, not cut — none. D5: EXPENSIVE, not UNJUSTIFIABLE. The -30% price move by itself is not a reason.",
+ "override_evidence": "D2 (last 2 reported quarters Q2+Q3 2026 vs Q2+Q3 2025, combined, GAAP): revenue 8,093M vs 6,622M (+22.2%); operating income 547M (162+385) vs 930M (358+572) = -41.2% (threshold -20%); op margin 6.8% vs 14.0% = -7.3pp (threshold 5pp). U2-type adjustments: no litigation, impairment or acquired IPR&D in Q2/Q3 2026 (9M 2026 impairment = 0); 9M 2025 impairment 30M (not in Q3 2025; even adding it to Q2 2025: 547M vs 960M = -43%). Excluded items in the gap are amortization of purchased intangibles (198M vs 33M in Q3), SBC, severance and business-combination costs — not on the U2 list, so they stay. Sources: ServiceNow Q3 2026 release 28.10.2026 (reconciliation table); Q2 from EDGAR quarterly series (core/sec/NOW.json). D3: FCF positive all quarters, diluted shares ~flat — none. D4: guidance raised, not cut — none. D5: EXPENSIVE, not UNJUSTIFIABLE. The -30% price move by itself is not a reason. || 2026-12-16: D2 still stands (Q2+Q3 2026 GAAP operating income 547M vs 930M, -41.2%); no new quarter. New fact: private securities class action (N.D. Cal., class period 22.7-28.10.2026) over early renewals / cRPO disclosure - the law-firm releases allege no restatement, material weakness, auditor issue or regulator accounting probe, so not D3; no ruling, so not D4. NOTE: the graded default has moved from CORE (30.10 review) to NON-CORE (severity 4) because Q3 data entered the TTM: op margin 9.68% (<10%), ROIC 7.37% (<10%), SBC 15.05% (>15%), with no U code available. Re-review rule: the previous final stands without a new fact that triggers a code, so WATCH is kept; the default/final conflict needs a decision.",
  "trigger": [
-  "דוח 2026-10-28",
-  "תזוזה -30% מאז הסקירה"
+  "חדשות מהותיות רעות: Class Action Lawsuit Could Be A Big Test For ServiceNow Stock (NOW)"
  ],
- "default_v2": "CORE",
+ "default_v2": "NON-CORE (severity 4, EDGAR TTM 9/2026; was CORE at the 30.10 review)",
  "protocol": "v2",
  "checks": [
   "2026-10-30 re-review: D2 (last 2 reported quarters Q2+Q3 2026 vs Q2+Q3 2025, combined, GAAP): revenue 8,093M vs 6,622M (+22.2%); operating income 547M (162+385) vs 930M (358+572) = -41.2% (threshold -20%); op margin 6.8% vs 14.0% = -7.3pp (threshold 5pp). U2-type adjustments: no litigation, impairment or acquired IPR&D in Q2/Q3 2026 (9M 2026 impairment = 0); 9M 2025 impairment 30M (not in Q3 2025; even adding it to Q2 2025: 547M vs 960M = -43%). Excluded items in the gap are amortization of purchased intangibles (198M vs 33M in Q3), SBC, severance and business-combination costs — not on the U2 list, so they stay. Sources: ServiceNow Q3 2026 release 28.10.2026 (reconciliation table); Q2 from EDGAR quarterly series (core/sec/NOW.json). D3: FCF positive all quarters, diluted shares ~flat — none. D4: guidance raised, not cut — none. D5: EXPENSIVE, not UNJUSTIFIABLE. The -30% price move by itself is not a reason.",
@@ -83,6 +92,7 @@
   "2026-11-22 weekly: nothing new — further post-Q3 layoffs reported (press, Nov 2026; severance already in Q3 10-Q, 87M) and Q4 sub-revenue -50bp AI-investment comment are from the 28.10 report; no new 8-K/guidance cut; D2 code stands; no new code.",
   "2026-11-29 weekly: nothing new — only price commentary (Trefis 18.11); no 8-K/guidance cut; D2 code stands; no new code",
   "2026-12-06 weekly: nothing new — no 8-K/guidance cut or new acquisition since 29.11 (product PRs only); D2 code stands; no new code.",
-  "2026-12-13 weekly: nothing new — no 8-K since 29.11 (EDGAR); product/open-source PRs only (Craft Sharing Protocol, Dec 2026); no guidance cut or new acquisition; D2 code stands; no new code"
+  "2026-12-13 weekly: nothing new — no 8-K since 29.11 (EDGAR); product/open-source PRs only (Craft Sharing Protocol, Dec 2026); no guidance cut or new acquisition; D2 code stands; no new code",
+  "2026-12-16 news re-review: securities class action (N.D. Cal.) over Q3 early renewals/cRPO - private suit, no restatement/regulator probe/ruling -> not D3/D4; D2 stands; WATCH stays. Conflict flagged: graded default now NON-CORE (sev 4: margin 9.68%, ROIC 7.37%, SBC 15.05%)."
  ]
 }
