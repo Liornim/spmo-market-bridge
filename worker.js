@@ -979,6 +979,22 @@ const PUBLISH_DAYS = ARCHIVE_DAYS, PUBLISH_BRANCH = 'data';
 // simply left for the next cursor.
 const PUBLISH_MAX_BYTES = 3 * 1024 * 1024;
 function ghOn(env) { return !!(env && env.GH_TOKEN && env.GH_REPO); }
+// Read one file under core/ of the public repository. The GitHub API with the token first
+// (no CDN delay); when the token is missing, expired or rejected (401/403) or the API fails,
+// fall back to raw.githubusercontent.com, which needs no token while the repo is public.
+async function coreFetch(env, name) {
+  let tokenRejected = false;
+  if (ghOn(env)) {
+    try {
+      const r = await fetch('https://api.github.com/repos/' + env.GH_REPO + '/contents/core/' + name + '?ref=main', { headers: { Authorization: 'Bearer ' + env.GH_TOKEN, Accept: 'application/vnd.github.raw', 'User-Agent': 'bars-vault' } });
+      if (r.status === 200 || r.status === 404) return r;
+      tokenRejected = r.status === 401 || r.status === 403;
+    } catch (e) { /* fall through to raw */ }
+  }
+  const r = await fetch('https://raw.githubusercontent.com/Liornim/spmo-market-bridge/main/core/' + name + '?t=' + Math.floor(Date.now() / 60000), { headers: { 'User-Agent': 'spmo-market-bridge' } });
+  r.tokenRejected = tokenRejected;
+  return r;
+}
 async function gh(env, path, init) {
   const r = await fetch('https://api.github.com/repos/' + env.GH_REPO + path, Object.assign({
     headers: { Authorization: 'Bearer ' + env.GH_TOKEN, Accept: 'application/vnd.github+json',
@@ -1927,10 +1943,8 @@ async function handle(req, env, ctx) {
     // read from the repo through the GitHub API (no CDN cache), like /xa/scan
     if (p0[0] === 'core' && (p0[1] === 'state' || p0[1] === 'state.csv') && p0.length === 2) {
       const file = p0[1] === 'state' ? 'current_state.json' : 'current_state_latest.csv';
-      const r = ghOn(env)
-        ? await fetch('https://api.github.com/repos/' + env.GH_REPO + '/contents/core/' + file + '?ref=main', { headers: { Authorization: 'Bearer ' + env.GH_TOKEN, Accept: 'application/vnd.github.raw', 'User-Agent': 'bars-vault' } })
-        : await fetch('https://raw.githubusercontent.com/Liornim/spmo-market-bridge/main/core/' + file, { headers: { 'User-Agent': 'spmo-market-bridge' } });
-      if (r.status !== 200) return json({ error: 'state not available yet', upstream: r.status }, 503);
+      const r = await coreFetch(env, file);
+      if (r.status !== 200) return json(r.status === 404 ? { error: 'state not available yet', upstream: 404 } : { error: 'server error reading the nightly state', upstream: r.status, token_rejected: !!r.tokenRejected }, 503);
       return new Response(await r.text(), { headers: { ...H, 'Content-Type': file.endsWith('.csv') ? 'text/csv; charset=utf-8' : 'application/json',
         ...(file.endsWith('.csv') ? { 'Content-Disposition': 'attachment; filename="current_state.csv"' } : {}) } });
     }
@@ -1939,15 +1953,18 @@ async function handle(req, env, ctx) {
       const name = p0.slice(2).join('/');
       if (!/^(earnings\.json|trade_log\.json|analysts_latest\.json|insiders\.json|cyclical\.json|news_he\.json|analyst_scores\.json|estimates\.json|review\/[A-Z0-9.\-]{1,10}\.json|history|history\/state_\d{4}-\d{2}-\d{2}\.csv)$/.test(name)) return json({ error: 'unknown file' }, 404);
       if (name === 'history') {
-        if (!ghOn(env)) return json({ error: 'GH_TOKEN not configured' }, 503);
-        const l = await gh(env, '/contents/core/history?ref=main');
-        if (l.status !== 200) return json({ files: [] });
-        return json({ files: (l.json || []).map(x => x.name).filter(n => /^state_.*\.csv$/.test(n)).sort() });
+        let list = null, st = 0;
+        if (ghOn(env)) { try { const l = await gh(env, '/contents/core/history?ref=main'); st = l.status; if (l.status === 200) list = l.json; } catch (e) { /* token rejected: unauthenticated below */ } }
+        if (!list) {
+          // token missing or rejected: the repository is public, so the unauthenticated API lists it too
+          const u = await fetch('https://api.github.com/repos/Liornim/spmo-market-bridge/contents/core/history?ref=main', { headers: { Accept: 'application/vnd.github+json', 'User-Agent': 'spmo-market-bridge' } });
+          st = u.status; if (u.status === 200) list = await u.json();
+        }
+        if (!list) return json({ error: 'server error listing the history', upstream: st }, 503);
+        return json({ files: (list || []).map(x => x.name).filter(n => /^state_.*\.csv$/.test(n)).sort() });
       }
-      const r = ghOn(env)
-        ? await fetch('https://api.github.com/repos/' + env.GH_REPO + '/contents/core/' + name + '?ref=main', { headers: { Authorization: 'Bearer ' + env.GH_TOKEN, Accept: 'application/vnd.github.raw', 'User-Agent': 'bars-vault' } })
-        : await fetch('https://raw.githubusercontent.com/Liornim/spmo-market-bridge/main/core/' + name, { headers: { 'User-Agent': 'spmo-market-bridge' } });
-      if (r.status !== 200) return name === 'trade_log.json' ? json({ updated: null, entries: [] }) : json({ error: 'not available yet', upstream: r.status }, 503);
+      const r = await coreFetch(env, name);
+      if (r.status !== 200) return name === 'trade_log.json' && r.status === 404 ? json({ updated: null, entries: [] }) : json({ error: r.status === 404 ? 'not available yet' : 'server error reading the file', upstream: r.status }, 503);
       return new Response(await r.text(), { headers: { ...H, 'Content-Type': name.endsWith('.csv') ? 'text/csv; charset=utf-8' : 'application/json' } });
     }
     // POST /core/log: add or delete one entry of the trade/decision log (core/trade_log.json, committed through the GitHub API)
