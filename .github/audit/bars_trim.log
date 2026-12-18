@@ -1,9 +1,9 @@
-keep in bars: 2026-12-08 2026-12-09 2026-12-10 2026-12-11 2026-12-14 2026-12-15 2026-12-16 (cutoff: delete date < 2026-12-08)
+keep in bars: 2026-12-09 2026-12-10 2026-12-11 2026-12-14 2026-12-15 2026-12-16 2026-12-17 (cutoff: delete date < 2026-12-09)
 
 ## main table (bars)
-sessions kept: 2026-12-08, 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-14, 2026-12-15, 2026-12-16
+sessions kept: 2026-12-09, 2026-12-10, 2026-12-11, 2026-12-14, 2026-12-15, 2026-12-16, 2026-12-17
 rows deleted: 51090; symbols skipped for safety: 0
-rows older than 2026-12-08 left in bars: 0
+rows older than 2026-12-09 left in bars: 0
 symbol-sessions complete (390/390): 917/917
 BARS_VERDICT: PASS
 EGRESS bars_trim.mjs: 0.0 MB in 1705 Supabase requests
