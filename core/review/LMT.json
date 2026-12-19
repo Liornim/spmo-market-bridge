@@ -10,11 +10,11 @@
  "capital_allocation": "עובדה: דיבידנד ~3.1B$ + רכישות 3.0B$ ב-2025; מניות 0.28B→0.23B (‎-17% ב-4 שנים).",
  "cyclicality": "partly — תקציב ביטחון בשיא (בקשת FY27 של 1.5T$, תלויה בקונגרס) ו-backlog שיא; אבל הרווחים הנוכחיים אינם בשיא — 2025 היה מדוכא בהפסדי תוכניות, ו-2026 הוא התאוששות.",
  "structural_risks": "תלות בממשלת ארה\"ב ובתקציב; חוזי מחיר קבוע עם הפסדי reach-forward; ריכוז ב-F-35 וביקורת עליו (GAO, מעבר לרחפנים זולים); מחלוקת ה-IRS. | Q3/26: עלויות חוזה Lot 20 של F-35 עוברות את ההרשאה והמימון הנוכחיים; החברה מזהירה מפגיעה בתוצאות ללא מימון נוסף. | 2–3.11.2026: הסדר DOJ/EEOC של כ-29.5M$ (22M$ לפי False Claims Act על אישורי ציות בחוזים פדרליים, כ-7.5M$ ליותר מ-1,000 עובדים לפי Title VII) בגין טענות לשיקול גזע/מין בשכר, גיוס וקידום, 2019 ועד היום. טענות בלבד, ללא קביעת אחריות; ההודעה לא מזכירה השעיה/הרחקה מחוזים ולא חשבונאות.",
- "valuation": "FAIR — current_state 3.11: מחיר 639.11$, P/E TTM ‏22.7, FCF yield ‏5.66%; ‏~20.9x על אמצע הנחיית EPS 2026 (30.55$); FCF מונחה 7.9B ≈ 5.3% משווי השוק 148.0B.",
+ "valuation": "FAIR — current_state 18.12.2026: מחיר 601.41$, P/E TTM 21.4, FCF yield 6.02%; ~19.7x אמצע הנחיית EPS 2026 (30.55$).",
  "red_flags": "none",
  "final_quality": "CORE",
  "override": false,
- "reason": "הסדר DOJ/EEOC של כ-29.5M$ (2–3.11.2026) הוא 0.45% מרווח נקי TTM, ללא קביעת אחריות וללא נגיעה בחשבונאות או בחוזים, ולכן אינו מפעיל אף קוד; CORE נשאר.",
+ "reason": "CORE נשמר: החדשה השלילית היא על General Dynamics ולא על Lockheed; אין עובדה חדשה שמפעילה קוד.",
  "sources": [
   {
    "title": "Lockheed Martin Corporation: Q2 2026 Earnings Call - Transcript (Quartr via Bigdata.com)",
@@ -90,6 +90,16 @@
    "title": "Roll Call – Shutdown risk ebbs as Senate turns to House-passed funding bill",
    "date": "2026-12-10",
    "url": "https://rollcall.com/2026/12/10/shutdown-risk-ebbs-as-senate-turns-to-house-passed-funding-bill"
+  },
+  {
+   "title": "24/7 Wall St — GD double downgrade, LMT dividend streak",
+   "date": "2026-12-18",
+   "url": "https://247wallst.com/investing/2026/12/18/general-dynamics-just-suffered-a-double-downgrade-while-lockheed-martin-extends-its-24-year-dividend-growth-streak/"
+  },
+  {
+   "title": "SpacePolicyOnline — CR through March 19, 2027 (signed 12.12)",
+   "date": "2026-12-14",
+   "url": "https://spacepolicyonline.com/news/shutdown-averted-as-senate-approves-cr-through-march-19-2027/"
   }
  ],
  "previous_final": "CORE",
@@ -102,12 +112,13 @@
   "D3": "לא: החקירה עוסקת באפליה בתעסוקה ובאישורי ציות, לא בחשבונאות (ההודעה לא מזכירה דיווח כספי); אין הצגה מחדש, ליקוי מהותי או התפטרות רואה חשבון שנמצאו. FCF שלילי ב-1 מ-4 רבעונים (Q4/25 ‏2.756B; Q1/26 ‏-0.291B; Q2 ‏2.917B; Q3 ‏2.999B, OCF פחות capex מ-EDGAR); ND/EBITDA ‏1.32; מניות ‎-7.5% ב-3 שנים.",
   "D2": "לא: Q2+Q3/26 מול Q2+Q3/25 — הכנסות 40.774B מול 36.764B (+10.9%); רווח תפעולי 4.922B מול 3.028B (+62.6%; בסיס 2025 מדוכא בהפסדי תוכניות, Q3 לבדו +7%); מרווח 12.1% מול 8.2% (+3.8pp). ההסדר נופל ב-Q4 ואינו בתקופה.",
   "D1": "לא: EPS TTM ‏~28.15 (639.11/22.7) מול ממוצע FY2021–25 ‏23.35 = 1.21x; מרווח תפעולי TTM ‏11.8% מול ממוצע 11.6% = 1.01x.",
-  "D5": "לא: P/E TTM ‏22.7, FCF yield ‏5.66% — FAIR."
+  "D5": "לא: P/E TTM ‏22.7, FCF yield ‏5.66% — FAIR.",
+  "2026-12-19": "אין קוד. הכתבה (24/7 Wall St, 18.12) עוסקת בהורדת דירוג של General Dynamics, לא של Lockheed; הנתונים בה על LMT כבר ידועים מדוח Q3. CR נחתם 12.12.2026 (עד 19.3.2027) — אין קיצוץ שנחקק, לא D4. אין הנחיה חדשה מאז 22.10 (EPS 30.35–30.75$, FCF 7.8–8.0B$). D2 (Q2+Q3/26): הכנסות +10.9%, רווח תפעולי +62.6%. D3: ND/EBITDA 1.32. להמשיך לעקוב: עלויות F-35 Lot 20 מעל ההרשאה החוזית (כבר צוין ב-Q3)."
  },
  "trigger": [
-  "news: Lockheed Martin to Pay $29.5 Million to Settle Federal Probe Over Diversity Efforts (WSJ)"
+  "חדשות מהותיות רעות: General Dynamics Just Suffered a Double Downgrade While Lockheed Martin Extends "
  ],
- "review_date": "2026-12-13",
+ "review_date": "2026-12-19",
  "review_round": "v2",
  "protocol": "v2",
  "checks": [
@@ -117,6 +128,7 @@
   "2026-11-22 weekly: nothing new — checked news.lockheedmartin.com (16/17/19.11 releases: Greenville center dedication, F-35 simulator training, F-35C carrier launch — operational only), searched for charges/legal/guidance since 15.11: none; last 8-K 22.10 (Q3); DOJ/EEOC 29.5M$ settlement already in 04.11 review; D2/D3 unchanged (no new quarter); no code",
   "2026-11-29 weekly: minor news, no code — (1) OMB submission to Congress (reported 27.11.2026, IBTimes) warns of >$10B potential cancellation fees if Congress does not fund planned LMT/RTX missile buys (JASSM, SM-3 IIA) in the CR due 11.12 — a funding request/warning, not an enacted cut or company guidance change, so not D4; (2) Navy long-lead award for F-35 Lot 22 (reported 28.11.2026) — positive, operational; (3) news.lockheedmartin.com 20–24.11: Peru Indago 4, JR3 test, UBS conference notice — operational. No new 8-K since 22.10 (Q3), no charge/guidance change; D2/D3 unchanged (no new quarter). Watch: CR deadline 11.12.",
   "2026-12-06 weekly: nothing new — EDGAR: no 8-K since 22.10 (Q3); news: Navy eCASS contract $827M (reported 03.12.2026, ad-hoc-news.de) and F-35/missile items are operational; CR funding deadline 11.12 still pending (OMB fee warning 25-27.11 already noted) — no enacted cut/guidance change -> not D4; D2/D3 unchanged (no new quarter); no code.",
-  "2026-12-13 weekly: nothing new — CR deadline 11.12.2026: House passed CR 09.12.2026 (344-74) funding gov't to 19.03.2027 with anomalies incl. JASSM-ER 967M and LRASM 1.1B (both LMT; breakingdefense.com 09.12.2026); Senate moved to the House bill (rollcall.com 10.12.2026); no enacted program cut/termination and no LMT 8-K/guidance change since 22.10 (2026 guide EPS mid 30.55, FCF 7.9B stands) -> not D4; no code, CORE stays."
+  "2026-12-13 weekly: nothing new — CR deadline 11.12.2026: House passed CR 09.12.2026 (344-74) funding gov't to 19.03.2027 with anomalies incl. JASSM-ER 967M and LRASM 1.1B (both LMT; breakingdefense.com 09.12.2026); Senate moved to the House bill (rollcall.com 10.12.2026); no enacted program cut/termination and no LMT 8-K/guidance change since 22.10 (2026 guide EPS mid 30.55, FCF 7.9B stands) -> not D4; no code, CORE stays.",
+  "2026-12-19 daily: חדשות מהותיות רעות: General Dynamics Just Suffered a Double Downgrade While Lockheed Martin Extends  -> CORE unchanged, codes none"
  ]
 }

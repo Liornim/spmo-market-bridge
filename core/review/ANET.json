@@ -10,11 +10,11 @@
  "capital_allocation": "רכישות עצמיות 1.6B ב-2025; מספר מניות יציב ~1.28B (ללא דילול נטו). ללא דיבידנד ו-M&A משמעותי.",
  "cyclicality": "yes — ההכנסות תלויות ב-capex AI של hyperscalers ($600–700B ב-2026 מול ~$400B ב-2025, הערכה). הרווחים כנראה ליד שיא מחזור capex; אבל המכפיל גבוה ולא 'זול בגלל שיא' – הסיכון הוא דחיסת מכפיל + רווחים בירידה יחד.",
  "structural_risks": "ריכוז לקוחות: Microsoft 26% + Meta 16% = 42% מההכנסות; קנייה בפרץ של hyperscalers; Nvidia Spectrum-X ו-white-box; תלות בשרשרת אספקה/מכסים.",
- "valuation": "EXPENSIVE — current_state 10.11.2026: מחיר 185.05, P/E TTM 49.8, FCF yield 2.12%, שווי 236.5B; מול צמיחת הכנסות +48% — יקר, לא UNJUSTIFIABLE.",
+ "valuation": "EXPENSIVE — current_state 18.12.2026: מחיר 226.32$, P/E TTM 60.9, FCF yield 1.73%, שווי 289.3B$ (~15.6x יעד מכירות 2027 של כ-18.5B$); מול צמיחת הכנסות +48% — יקר, לא UNJUSTIFIABLE.",
  "red_flags": "none — אבל הצירוף ריכוז לקוחות + שיא capex + מכפיל ~50x הוא סיכון drawdown חמור (תואם Tier EXTREME).",
  "final_quality": "CORE",
  "override": false,
- "reason": "CORE נשמר: הטריגר הוא כתבת שוק כללית ללא עובדה חדשה על החברה.",
+ "reason": "CORE נשמר: העלייה של 19% היא תזוזת מחיר בראלי ענפי, ללא עובדה חדשה על החברה.",
  "sources": [
   {
    "title": "Arista Q2 2026 Earnings Call Transcript (Quartr) – 2026 guide $12.6B",
@@ -75,6 +75,11 @@
    "title": "Arista Grew 58.5% Last Quarter (TIKR) — no new company event",
    "date": "2026-11",
    "url": "https://www.tikr.com/blog/arista-grew-58-5-last-quarter-does-nvidias-ceo-exit-make-it-a-buy-or-a-risk"
+  },
+  {
+   "title": "Trefis — Why Did Arista Stock Jump?",
+   "date": "2026-12-17",
+   "url": "https://www.trefis.com/stock/anet/articles/635921/why-did-arista-stock-jump/2026-12-17"
   }
  ],
  "previous_final": "CORE",
@@ -83,13 +88,14 @@
  "override_evidence": {
   "D-checks": "אין קוד. D2 (Q2+Q3/26 מול Q2+Q3/25): הכנסות 6.69B מול 4.51B (+48%), רווח תפעולי 3.02B מול 1.96B (+54%), מרווח 45.1% מול 43.5%. D3: FCF חיובי, מזומן נטו 14.4B, מניות 1,278M מול 1,277M. D1: ציוד רשת אינו ברשימה הסגורה — לא הופעל. D5: יקר, לא UNJUSTIFIABLE.",
   "2026-11-11": "אין קוד חדש. תזוזת מחיר בלבד (+16% מאז 5.11) אחרי דוח Q3/26 והעלאת תחזית 2026 שכבר נבדקו ב-5.11; אין 8-K/אירוע מהותי חדש. D2/D3 כמו בסקירה 5.11.",
-  "2026-12-04": "אין קוד. הטריגר: כתבת דעה על ירידת שוק (לא אירוע חברה). חיפוש 4.12: אין 8-K חדש מאז דוח Q3 (3.11), אין שינוי הנחיה. D2: Q2+Q3/26 הכנסות 6.69B מול 4.51B (+48%), רווח תפעולי +54%. D3: מזומן נטו 14.4B, מניות יציבות. מחיר אינו קוד."
+  "2026-12-04": "אין קוד. הטריגר: כתבת דעה על ירידת שוק (לא אירוע חברה). חיפוש 4.12: אין 8-K חדש מאז דוח Q3 (3.11), אין שינוי הנחיה. D2: Q2+Q3/26 הכנסות 6.69B מול 4.51B (+48%), רווח תפעולי +54%. D3: מזומן נטו 14.4B, מניות יציבות. מחיר אינו קוד.",
+  "2026-12-19": "אין קוד. תזוזת מחיר בלבד (+19%): ראלי ענפי ב-16.12, ללא 8-K, הנחיה או דוח חדשים (Trefis 17.12: אין הגשות ב-13–16.12). D2 (Q2+Q3/26 מול Q2+Q3/25): הכנסות +48%, רווח תפעולי +54%. D3: מזומן נטו 14.4B$, מניות יציבות. D5: יקר יותר, אך לא UNJUSTIFIABLE."
  },
- "review_date": "2026-12-13",
+ "review_date": "2026-12-19",
  "review_round": "v2",
  "protocol": "v2",
  "trigger": [
-  "חדשות מהותיות רעות: Market Sell-Off: 1 Reason to Buy Arista Networks Stock"
+  "תזוזה +19% מאז הסקירה"
  ],
  "checks": [
   "2026-10-23 v2 re-review (move trigger): D1/D2/D3/D4/D5 checked; codes: none",
@@ -99,6 +105,7 @@
   "2026-11-22 weekly: nothing new — no new 8-K since 03.11 Q3 8-K (already reviewed); only product PR 17.11 (Etherlink distributed inferencing, arista.com); no guidance change; no code",
   "2026-11-29 weekly: nothing new — no 8-K since Q3 8-K 03.11 (already reviewed); no guidance change; no code",
   "2026-12-04 news re-review: אין קוד. הטריגר: כתבת דעה על ירידת שוק (לא אירוע חברה). חיפוש 4.12: אין 8-K חדש מאז דוח Q3 (3.11), אין שינוי הנחיה. D2: Q2+Q3/26 הכנסות 6.69B מול 4.51B (+48%), רווח תפעולי +54%. D3: מזומן נטו 14.4B, מניות יציבות. מחיר אינו קוד.",
-  "2026-12-13 weekly: nothing new — no new 8-K since Q3 8-K 03.11 (already reviewed); no guidance change; only product PRs (arista.com); no code."
+  "2026-12-13 weekly: nothing new — no new 8-K since Q3 8-K 03.11 (already reviewed); no guidance change; only product PRs (arista.com); no code.",
+  "2026-12-19 daily: תזוזה +19% מאז הסקירה -> CORE unchanged, codes none"
  ]
 }

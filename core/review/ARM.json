@@ -10,11 +10,11 @@
  "capital_allocation": "אין רכישות חוזרות ואין דיבידנד. מספר המניות עלה מ-1,026M ל-1,068M. ה-SBC לא מקוזז. ISS ו-Glass Lewis המליצו להצביע נגד מענק של עד 800M$ למנכ\"ל.",
  "cyclicality": "partly — החשיפה לסמארטפונים מחזורית וכבר נחלשת (מחירי זיכרון), וחלק מהצמיחה תלוי בבנייה הנוכחית של AI בדאטה-סנטר. עם זאת, הרווחים לא בשיא מחזורי: המכפיל גבוה כי הרווח נמוך, לא כי הוא מנופח.",
  "structural_risks": "משפט מול Qualcomm שדורשת לעצור תשלומי תמלוגים עד 5 שנים. Arm מתחרה בלקוחותיה עם שבב AGI CPU משלה. RISC-V. תלות ב-Arm China. ל-SoftBank יש margin loan של 25B$ מגובה במניות Arm. | 6.11.2026: Qualcomm: לא נמצאה פסיקה על הסעד אחרי פסק המושבעים מ-13.10; Yahoo 5.11: הסכסוך לא נפתר. התחייבות רכש שבבים 672M עד 2027 ומקדמות 200M לקיבולת (247 Wall St).",
- "valuation": "UNJUSTIFIABLE — current_state 4.11: מחיר 192.28$, שווי שוק 207.3B; P/E TTM 198.5; FCF yield 0.73% (0.53% על FCF TTM 1.1B); צמיחה 24–27% ותמלוגים +8% לא מצדיקים. המחיר לפני תגובת הדוח.",
+ "valuation": "UNJUSTIFIABLE — current_state 18.12.2026: מחיר 195.30$, שווי 210.7B$, P/E TTM 225.1, FCF yield 0.58%; צמיחת הכנסות 24–27% ותמלוגים +8% לא מצדיקים.",
  "red_flags": "SBC גדול מה-FCF בלי קיזוז (דילול כלכלי מתמשך); מחלוקת משפטית עם לקוח מרכזי; ממשל תאגידי (מענק מנכ\"ל, משכון מניות של SoftBank); הערכת שווי קיצונית",
  "final_quality": "WATCH",
  "override": false,
- "reason": "דוח Q2 FY27 לא מפעיל קוד ולא מתקן את כשל הדילול; הערכה UNJUSTIFIABLE (P/E 198.5) ו-WATCH נשמרים.",
+ "reason": "WATCH נשמר: עליית מחיר ושיתוף פעולה ללא תנאים כספיים אינם מתקנים את כשל הדילול, והשווי עדיין UNJUSTIFIABLE (P/E 225).",
  "sources": [
   {
    "title": "Arm Holdings plc: Q1 2027 Earnings Call - Transcript (Quartr via Bigdata.com)",
@@ -70,17 +70,22 @@
    "title": "ARM Holdings earnings analysis: questions answered (Yahoo Finance)",
    "date": "2026-11-05",
    "url": "https://sg.finance.yahoo.com/news/arm-holdings-earnings-analysis-questions-204828907.html"
+  },
+  {
+   "title": "Arm Newsroom — Model Hardware Standard with Anthropic",
+   "date": "2026-12-16",
+   "url": "https://newsroom.arm.com/blog/arm-anthropic-model-hardware-standard"
   }
  ],
  "previous_final": "WATCH",
  "default_label": "WATCH",
  "override_code": [],
- "override_evidence": "אין קוד חדש. D2 לא: Jun+Sep/26 מול Jun+Sep/25 — הכנסות 2,732M מול 2,188M (+24.9%); רווח תפעולי GAAP ‏292M מול 277M (+5.4%); מרווח 10.7% מול 12.7% (‎-2.0pp, פחות מ-5pp). מקור: EDGAR + Arm Newsroom 4.11.2026. D3 לא: FCF TTM 1.1B חיובי; share_chg3 +3.9%. D4 לא: אין פסיקה על תמלוגי Qualcomm; הירידה בתמלוגים מיוחסת לסמארטפונים ולא לגורם קבוע. כשל הדילול (חומרה 2, SBC 22.4% מההכנסות) ללא קוד U נשאר. D5 כבר מוביל ל-WATCH.",
- "review_date": "2026-12-13",
+ "override_evidence": "אין קוד חדש. D2 לא: Jun+Sep/26 מול Jun+Sep/25 — הכנסות 2,732M מול 2,188M (+24.9%); רווח תפעולי GAAP ‏292M מול 277M (+5.4%); מרווח 10.7% מול 12.7% (‎-2.0pp, פחות מ-5pp). מקור: EDGAR + Arm Newsroom 4.11.2026. D3 לא: FCF TTM 1.1B חיובי; share_chg3 +3.9%. D4 לא: אין פסיקה על תמלוגי Qualcomm; הירידה בתמלוגים מיוחסת לסמארטפונים ולא לגורם קבוע. כשל הדילול (חומרה 2, SBC 22.4% מההכנסות) ללא קוד U נשאר. D5 כבר מוביל ל-WATCH. | 2026-12-19: אין קוד. תזוזה +24%: ראלי שבבים והודעת Arm/Anthropic/Janelia על Model Hardware Standard (16.12) — ללא תנאים כספיים. כשל הדילול (חומרה 2, SBC 22.4% מההכנסות) נשאר ללא קוד U. D2: ללא דוח חדש מאז 4.11 (הכנסות +24.9%, מרווח -2.0pp). D4: לא נמצאה פסיקת סעד ב-Qualcomm. D5: P/E TTM 225.1 — תומך ב-WATCH שכבר קיים.",
+ "review_date": "2026-12-19",
  "review_round": "v2",
  "protocol": "v2",
  "trigger": [
-  "דוח 2026-11-04 (Q2 FY27)"
+  "תזוזה +24% מאז הסקירה"
  ],
  "checks": [
   "2026-10-25 weekly: new event — Delaware jury verdict in Qualcomm v. Arm (13.10.2026): Arm found in breach on 2 counts (tools/patches, interference re Meta), won 5; damages $2 total. Royalty-halt remedy still pending before Judge Noreika — no court ruling hitting royalties yet, so no D4. D2 (EDGAR Mar+Jun/26 vs Mar+Jun/25): revenue 2.78B vs 2.29B (+21%), op. income 529M vs 524M (+1%), margin 19.0% vs 22.8% (-3.8pp, <5pp) — no D2. Label already WATCH (dilution fail + D5 valuation).",
@@ -90,6 +95,7 @@
   "2026-11-22 weekly: nothing new — no remedy (royalty-suspension) ruling in Qualcomm v. Arm found since 15.11; no new 6-K/guidance change; no code.",
   "2026-11-29 weekly: nothing new — no remedy (royalty-suspension) ruling in Qualcomm v. Arm found since 22.11; no new 6-K/guidance change; no code",
   "2026-12-06 weekly: nothing new — 02.12 -3% was sector sentiment, no company announcement (aktiencheck 02.12.2026); no remedy ruling in Qualcomm v. Arm found; no 6-K/guidance change; no code",
-  "2026-12-13 weekly: nothing new — no remedy ruling in Qualcomm v. Arm found; no 6-K/guidance change. Noted: Hunterbrook short-seller report (~07.12.2026; author holds a short) alleging SoftBank-related revenue (~$800M annualized) and cost absorption by Graphcore/Ampere; Arm and SoftBank rebutted (Arm: $7.4M Ampere expense) (benzinga.com 10.12.2026, wisevoter.com 10.12.2026) = unproven allegation, no restatement/regulator probe/filing-documented governance abuse -> not D3; 10.12 -3% = sector selloff (price); no code; WATCH stands."
+  "2026-12-13 weekly: nothing new — no remedy ruling in Qualcomm v. Arm found; no 6-K/guidance change. Noted: Hunterbrook short-seller report (~07.12.2026; author holds a short) alleging SoftBank-related revenue (~$800M annualized) and cost absorption by Graphcore/Ampere; Arm and SoftBank rebutted (Arm: $7.4M Ampere expense) (benzinga.com 10.12.2026, wisevoter.com 10.12.2026) = unproven allegation, no restatement/regulator probe/filing-documented governance abuse -> not D3; 10.12 -3% = sector selloff (price); no code; WATCH stands.",
+  "2026-12-19 daily: תזוזה +24% מאז הסקירה -> WATCH unchanged, codes none"
  ]
 }

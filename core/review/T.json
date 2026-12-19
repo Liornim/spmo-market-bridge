@@ -9,12 +9,12 @@
  "balance_sheet": "חוב נטו 149.8B ב-30.9.2026 (126.4B ב-30.6) אחרי סגירת עסקת הספקטרום של EchoStar; ND/EBITDA EDGAR 2.75 (לפני הסגירה, יעלה), כיסוי ריבית 3.56 (נכשל). יעד החברה 2.5x כ-3 שנים אחרי העסקה.",
  "capital_allocation": "Q3 2026: רכישות 2.8B, החזר כולל ~4.8B; תוכנית ~10B רכישות ב-2026 ו-24B+ ב-2026–2028. share_chg3 -3.3%.",
  "cyclicality": "no — הכנסות שירות חוזרות. הרווח של 2025 כלל חד-פעמיים ואינו שיא מחזורי.",
- "structural_risks": "תחרות סלולר חריפה (T-Mobile, Verizon, כבלים), שחיקת copper (Legacy -26% ב-Q2, EBITDA שלילי אחרי 2027), מינוף גבוה אחרי EchoStar.",
- "valuation": "ATTRACTIVE — מחיר 20.725$ (current_state 28.10): P/E TTM 10.8 (עלה מ-7.1 בגלל הפחתת מקסיקו 2.6B ב-Q3), FCF yield 12.6%, שווי 141.8B; הנחיית FCF 2026 18B+. לא משפיע (NON-CORE).",
+ "structural_risks": "תחרות סלולר חריפה (T-Mobile, Verizon, כבלים), שחיקת copper (Legacy -26% ב-Q2, EBITDA שלילי אחרי 2027), מינוף גבוה אחרי EchoStar. | 18.12.2026: הסדר FCC על חשיפת נתוני לקוחות (15M$ + השקעת 75M$ באבטחה).",
+ "valuation": "ATTRACTIVE — current_state 18.12.2026: מחיר 23.60$, P/E TTM 12.3, FCF yield 11.0%, שווי 161.5B$. לא משפיע (NON-CORE).",
  "red_flags": "none קשה — מינוף גבוה אחרי EchoStar (לעקוב). אבל שלושה כשלים אמיתיים במסך.",
  "final_quality": "NON-CORE",
  "override": false,
- "reason": "אין עובדה חדשה שמפעילה קוד מאז 22.10 (רק תזוזת מחיר ודיווח על SpaceX); נשאר NON-CORE עם שלושה כשלים אמיתיים (ROIC 8.0%, כיסוי ריבית 3.56, צמיחה 1.6%).",
+ "reason": "NON-CORE נשמר: הסדר FCC של 15M$ זניח, ושלושת הכשלים (ROIC 8.0%, כיסוי ריבית 3.56, צמיחה 1.6%) נשארים.",
  "sources": [
   {
    "title": "AT&T Delivers Strong Second-Quarter Results (AT&T IR)",
@@ -75,18 +75,28 @@
    "title": "Motley Fool — AT&T raises 2026 adj. EBITDA growth outlook (UBS conf)",
    "date": "2026-12-08",
    "url": "https://fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-att-holds-steady-after-raising-2026-adjusted-ebitda-growth-outlook"
+  },
+  {
+   "title": "Benton Institute / FCC — AT&T CPNI settlement",
+   "date": "2026-12-18",
+   "url": "https://www.benton.org/headlines/fcc-settles-att-largest-known-cpni-exposure-history"
+  },
+  {
+   "title": "AT&T 8-K (officers)",
+   "date": "2026-12-09",
+   "url": "https://last10k.com/sec-filings/t/0001193125-26-492125.htm"
   }
  ],
- "review_date": "2026-12-13",
+ "review_date": "2026-12-19",
  "review_round": "v2",
  "default_source": "SEC EDGAR screen",
  "previous_final": "NON-CORE",
  "default_v2": "NON-CORE",
  "override_code": [],
- "override_evidence": "אין קוד. ברירת מחדל מדורגת NON-CORE (חומרה 6: returns 2, balance 2, growth 2), אין U. הטריגר הוא תזוזת מחיר -9% בלבד — לא קוד. חיפוש עובדות חדשות מאז 22.10: אין 8-K, שינוי הנחיה או אירוע חברה; הירידה של 8% ב-23.10.2026 יוחסה לדיווח תקשורתי שלפיו SpaceX מבקשת גישה ל-80,000+ אתרי סלולר בארה\"ב (Trefis 25.10.2026) — זה דיווח, לא פסיקה/רגולציה שנחקקה/אובדן לקוח → לא D4; הורדת אנליסט (23.10) אסורה כקוד. D2 (EDGAR, Q2+Q3 2026 מול Q2+Q3 2025): הכנסות 63,880M מול 61,556M (+3.8%); רווח תפעולי GAAP 11,133M מול 12,620M (-11.8%), ובניכוי הפחתת מקסיקו 2.6B (U2-סימטרי) ~13.7B (+8.8%); מרווח מתואם ~21.5% מול 20.5% — לא. D3: חוב נטו 149.8B (30.9.2026), ND/EBITDA ~3.2x לפי EBITDA מתואם ~47B (הערכה) <4; FCF חיובי בכל 4 הרבעונים; מניות יורדות — לא. ממילא NON-CORE.",
+ "override_evidence": "אין קוד. ברירת מחדל מדורגת NON-CORE (חומרה 6: returns 2, balance 2, growth 2), אין U. הטריגר הוא תזוזת מחיר -9% בלבד — לא קוד. חיפוש עובדות חדשות מאז 22.10: אין 8-K, שינוי הנחיה או אירוע חברה; הירידה של 8% ב-23.10.2026 יוחסה לדיווח תקשורתי שלפיו SpaceX מבקשת גישה ל-80,000+ אתרי סלולר בארה\"ב (Trefis 25.10.2026) — זה דיווח, לא פסיקה/רגולציה שנחקקה/אובדן לקוח → לא D4; הורדת אנליסט (23.10) אסורה כקוד. D2 (EDGAR, Q2+Q3 2026 מול Q2+Q3 2025): הכנסות 63,880M מול 61,556M (+3.8%); רווח תפעולי GAAP 11,133M מול 12,620M (-11.8%), ובניכוי הפחתת מקסיקו 2.6B (U2-סימטרי) ~13.7B (+8.8%); מרווח מתואם ~21.5% מול 20.5% — לא. D3: חוב נטו 149.8B (30.9.2026), ND/EBITDA ~3.2x לפי EBITDA מתואם ~47B (הערכה) <4; FCF חיובי בכל 4 הרבעונים; מניות יורדות — לא. ממילא NON-CORE. | 2026-12-19: אין קוד. הסדר FCC (18.12.2026) על חשיפת CPNI: תשלום 15M$ + התחייבות להשקיע לפחות 75M$ באבטחה + תוכנית ציות; יחד 90M$ = ~0.07% מהכנסות TTM ‏(127.2B$). לא D4: אין פגיעה בסגמנט ליבה, לקוח או הנחיה. 8-K מ-9.12: ה-CFO Desroches פורש 31.12.2026, Jennifer Biry מחליפה מ-1.1.2027 — לא קוד. D2: ללא דוח חדש (הכנסות Q2+Q3/26 +3.8%, רווח תפעולי מתואם +8.8%). ברירת המחדל NON-CORE (חומרה 6) נשארת, אין U.",
  "protocol": "v2",
  "trigger": [
-  "תזוזה -9% מאז הסקירה"
+  "חדשות מהותיות רעות: Update: AT&T to Pay $15 Million to Settle FCC Data Breach Probe"
  ],
  "checks": [
   "2026-10-29 move re-review: no new company fact since 2026-10-22; D2/D3 checked on Q2+Q3 2026 — no code",
@@ -95,6 +105,7 @@
   "2026-11-22 weekly: nothing new — no new 8-K/guidance change since 15.11; no code",
   "2026-11-29 weekly: nothing new — only 19.11 release (CEO fireside chat at UBS conf 08.12); no 8-K/guidance change; no code.",
   "2026-12-06 weekly: nothing new — no 8-K/guidance change since 29.11; UBS conf fireside 08.12 still ahead; no code",
-  "2026-12-13 weekly: nothing new — UBS conf 08.12.2026: 2026 adj. EBITDA growth raised to ~4% (from 3-4%), Q4 FCF ~$6B held (fool.com 08.12.2026) — positive guidance tweak, no measurement correction (no U code) and no cut; no code."
+  "2026-12-13 weekly: nothing new — UBS conf 08.12.2026: 2026 adj. EBITDA growth raised to ~4% (from 3-4%), Q4 FCF ~$6B held (fool.com 08.12.2026) — positive guidance tweak, no measurement correction (no U code) and no cut; no code.",
+  "2026-12-19 daily: חדשות מהותיות רעות: Update: AT&T to Pay $15 Million to Settle FCC Data Breach Probe -> NON-CORE unchanged, codes none"
  ]
 }

@@ -9,12 +9,12 @@
  "balance_sheet": "חוב נטו/EBITDA 1.34, כיסוי ריבית 15.0 (EDGAR TTM 6/2026). Net accrued performance revenue ירד ל-7.3B$ מ-7.5B$ (בעיקר חלוקות ממומשות).",
  "capital_allocation": "מחלק את רוב ה-DE (דיבידנד 1.12$ ל-Q3, תשלום 9.11.2026). סך מניות DE (מניות+יחידות): 1,229.2M (3Q25) -> 1,243.4M (3Q26) = +1.2% בשנה.",
  "cyclicality": "partly — רווחי מימושים וביצועים מחזוריים (2021 היה שיא, 2023 שפל). כיום DE ב-+26% עם רווחי AI, והם בנויים בחלקם על שווקים חמים. FRE החוזר הוא החלק העיקרי ויציב יותר.",
- "structural_risks": "לחץ על private credit: פדיונות ב-BCRED וסימוני ירידה באשראי בודד. תלות בזרימות Wealth. רגולציה על הון פרטי. חשיפה לתמחור נכסי AI ודאטה-סנטר.",
- "valuation": "FAIR — מחיר 118.85$ (22.10) = כ-20x LTM DE (5.95$), P/E TTM 27 (current_state). לצמיחת FRE חד-ספרתית-גבוהה עד דו-ספרתית זה סביר; לא UNJUSTIFIABLE.",
+ "structural_risks": "לחץ על private credit: פדיונות ב-BCRED וסימוני ירידה באשראי בודד. תלות בזרימות Wealth. רגולציה על הון פרטי. חשיפה לתמחור נכסי AI ודאטה-סנטר. | 4.12.2026: בקשות פדיון ב-BCRED (74.5B$) ~9% מול ~10% ברבעון הקודם, הקרן רוכשת 5%; מכירות חדשות חלשות.",
+ "valuation": "FAIR — current_state 18.12.2026: מחיר 113.72$ = ~19.1x LTM DE (5.95$), P/E TTM 25.6; לא UNJUSTIFIABLE.",
  "red_flags": "none",
  "final_quality": "CORE",
  "override": false,
- "reason": "ברירת המחדל המדורגת CORE נשארת: הדוח של 22.10 (DE -9% ברבעון אך YTD +12%, רווח נקי מיוחס +36% בשני הרבעונים האחרונים) לא מפעיל אף קוד D, והמחיר לבדו לא משנה תווית.",
+ "reason": "CORE נשמר: עזיבת מנהל בכיר באירופה אינה אירוע מבני, ואין דוח או הנחיה חדשים.",
  "sources": [
   {
    "title": "Blackstone Inc. Form 10-Q Q2 FY2026 - shares/units eligible for distributions (Edgar via Bigdata.com)",
@@ -35,13 +35,25 @@
    "title": "Blackstone Q3 2026 results — Form 8-K Ex.99.1 (SEC EDGAR)",
    "date": "2026-10-22",
    "url": "https://www.sec.gov/Archives/edgar/data/0001393818/000119312526428297/d160590dex991.htm"
+  },
+  {
+   "title": "Investing.com/Bloomberg — European infrastructure lending head leaves",
+   "date": "2026-12-18",
+   "url": "https://ca.investing.com/news/stock-market-news/blackstone-loses-european-infrastructure-lending-head--bloomberg-93CH-5021445"
+  },
+  {
+   "title": "Reuters via Euronext — BCRED redemption requests",
+   "date": "2026-12-04",
+   "url": "https://live.euronext.com/en/financial-news/blackstones-75-billion-private-credit-fund-sees-redemption-requests-dip-new-sales"
   }
  ],
  "override_code": [],
- "override_evidence": "אין קוד. ברירת המחדל המדורגת היא CORE-ELIGIBLE (quality_severity: dilution חומרה 1 בלבד). D2 (FIN, רווח נקי מיוחס, 2 רבעונים מצטבר): Q2+Q3 2026 = 1,229+662 = 1,891M$ מול Q2+Q3 2025 = 764+625 = 1,389M$ (+36%) — לא מופעל. D3: OCF חיובי בכל 4 הרבעונים האחרונים, ND/EBITDA 1.34, סך מניות+יחידות +1.2%/שנה — לא מופעל. D1 לא חל (לא בענף ברשימה). מקור: 8-K Q3 2026 (22.10.2026) + EDGAR.",
- "trigger": "בדיקה שבועית",
+ "override_evidence": "אין קוד. ברירת המחדל המדורגת היא CORE-ELIGIBLE (quality_severity: dilution חומרה 1 בלבד). D2 (FIN, רווח נקי מיוחס, 2 רבעונים מצטבר): Q2+Q3 2026 = 1,229+662 = 1,891M$ מול Q2+Q3 2025 = 764+625 = 1,389M$ (+36%) — לא מופעל. D3: OCF חיובי בכל 4 הרבעונים האחרונים, ND/EBITDA 1.34, סך מניות+יחידות +1.2%/שנה — לא מופעל. D1 לא חל (לא בענף ברשימה). מקור: 8-K Q3 2026 (22.10.2026) + EDGAR. | 2026-12-19: אין קוד. עזיבת Christopher Yonan, ראש הלוואות תשתית באירופה (Bloomberg, 18.12.2026), היא שינוי כוח אדם; לא דווח על חקירה, ומונה מחליף חלקי (Dominic Ashcroft). BCRED (Reuters 4.12): בקשות פדיון ~9% מול ~10% ברבעון הקודם, תקרת רכישה 5% — שיפור, לא D4. D2 (רווח נקי מיוחס Q2+Q3/26): 1,891M$ מול 1,389M$ (+36%). D3: ND/EBITDA 1.34.",
+ "trigger": [
+  "חדשות מהותיות רעות: Market Chatter: Blackstone's Head of European Infrastructure at Credit and Insur"
+ ],
  "previous_final": "CORE",
- "review_date": "2026-12-13",
+ "review_date": "2026-12-19",
  "review_round": "v2",
  "protocol": "v2",
  "checks": [
@@ -51,6 +63,7 @@
   "2026-11-22 weekly: nothing new — no new 8-K beyond the senior-notes offering already noted; no guidance change; no code.",
   "2026-11-29 weekly: nothing new — no new 8-K/guidance change (only conference-presentation notice); no code.",
   "2026-12-06 weekly: nothing new — no new 8-K since 02.11 debt issuance; no guidance change; no code.",
-  "2026-12-13 weekly: nothing new — no new 8-K since senior-notes offering (8-K dated 27.10, filed ~02.11) per sec.gov search; no guidance change; no code; CORE stands."
+  "2026-12-13 weekly: nothing new — no new 8-K since senior-notes offering (8-K dated 27.10, filed ~02.11) per sec.gov search; no guidance change; no code; CORE stands.",
+  "2026-12-19 daily: חדשות מהותיות רעות: Market Chatter: Blackstone's Head of European Infrastructure at Credit and Insur -> CORE unchanged, codes none"
  ]
 }
