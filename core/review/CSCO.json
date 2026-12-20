@@ -61,7 +61,7 @@
  "default_label": "CORE",
  "override_code": [],
  "override_evidence": "none — no U/D code. Q1 FY27 (quarter ended 24.10.2026, 8-K 12.11.2026): revenue 18,517M +24% YoY, GAAP op. income 5,598M vs 3,363M (+66%), GAAP diluted EPS 1.14 vs 0.72; FY27 guidance raised (rev 74.8–75.8B, non-GAAP EPS 5.47–5.53). No D2/D3/D4. Valuation EXPENSIVE (P/E TTM 30.6, FCF yield 3.1%, ~18.5x FY27 non-GAAP EPS midpoint 5.50).",
- "review_date": "2026-12-13",
+ "review_date": "2026-12-20",
  "review_round": "v2",
  "protocol": "v2",
  "trigger": [
@@ -75,6 +75,7 @@
   "2026-11-22 weekly: nothing new — no new 8-K/guidance change since Q1 FY27 report 12.11 (product/partner news only); no code.",
   "2026-11-29 weekly: nothing new (only partner-program/product news; no 8-K/guidance change; no code)",
   "2026-12-06 weekly: nothing new — only investor-conference / annual-meeting scheduling PRs; no 8-K/guidance change; no code.",
-  "2026-12-13 weekly: nothing new — no new 8-K/guidance change since Q1 FY27 report 12.11 (only December financial-community events PR; +2.1% 09.12 = price, kalkine.com); no code; CORE stands."
+  "2026-12-13 weekly: nothing new — no new 8-K/guidance change since Q1 FY27 report 12.11 (only December financial-community events PR; +2.1% 09.12 = price, kalkine.com); no code; CORE stands.",
+  "2026-12-20 weekly: new fact, no code - 16.12.2026 Cisco advisory: CVE-2026-131524 (CVSS 10.0, remote code execution in ASA/FTD firewall VPN web server) actively exploited, known to Cisco since 11.2026; fix released in 09.2026; CISA added it to its exploited list 16.12; Censys ~132,000 ASA/FTD hosts exposed online, ~88,000 with the VPN web server (Help Net Security 17.12.2026, https://helpnetsecurity.com/2026/12/17/cve-2026-131524-cisco-firewalls-dos). No financial, customer-loss or regulatory impact reported -> no D4. Otherwise headline feed 18.12 only; EDGAR not checked; CORE stands."
  ]
 }
