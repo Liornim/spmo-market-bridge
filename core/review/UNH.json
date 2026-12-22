@@ -10,11 +10,11 @@
  "capital_allocation": "עובדה: רכישות עצמיות של 5.0B ודיבידנדים של 6.2B מתחילת 2026. מספר המניות ירד (share_chg3 −3.6%) ו-SBC זניח.",
  "cyclicality": "partly — זה מחזור תמחור ועלויות רפואיות: רווחי 2026 עולים מתוך השפל של 2025 ולא נמצאים בשיא, וה-MCR עדיין גבוה מההיסטוריה. השיפור ב-Q3 נשען בחלקו על עתודות חד-פעמיות.",
  "structural_risks": "תביעת מעסיקים (Aramark, Kraft ואחרים) על טיפול בתביעות (חדשות, אוקטובר 2026); חקירות DOJ ב-Medicare Advantage; ביקורות CMS; לחץ מימון Medicaid/MA; רגולציה על PBM.",
- "valuation": "ATTRACTIVE — current_state 20.11.2026: price 339.86, P/E TTM 19.3, about 16.6x 2026 adj EPS (>= $20.50), FCF yield 7.45%, market cap 306.6B. The regulatory risk (RADV proposal, star ratings) is not quantified at the company level.",
+ "valuation": "ATTRACTIVE — current_state 18.12.2026: מחיר 347.17$, P/E TTM 19.7, ≈16.9x adj EPS 2026 (≥20.50$), FCF yield 7.3%, שווי 313B$. סיכון רגולטורי (הצעת RADV, דירוגי כוכבים) לא מכומת ברמת החברה.",
  "red_flags": "פעולות DOJ פתוחות בעניין Medicare; אמינות ההנחיות נפגעה ב-2025 (ההנחיה הושעתה)",
  "final_quality": "CORE",
  "override": true,
- "reason": "UNH's own lawsuit against CMS over 2027 star ratings (19.11) is not a ruling, enacted regulation or guidance cut. D2/D3 not met. U1 (combined ratio) still corrects the profitability failure, so CORE stays.",
+ "reason": "קנס CMS של 2M$ (17.12) זניח ואינו אירוע מבני — אין קוד חדש, U1 נשאר, CORE נשאר.",
  "sources": [
   {
    "title": "SEC EDGAR companyfacts UNH (core/sec/UNH.json, core/screen_sec.csv)",
@@ -105,9 +105,14 @@
    "title": "SEC EDGAR companyfacts UNH (core/sec/UNH.json fetched 2026-11-21, incl. Q3 2026 10-Q) — D2/D3",
    "date": "2026-11-21",
    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000731766.json"
+  },
+  {
+   "title": "Becker's: CMS fines UnitedHealth $2M, 6 other payers for Medicare Advantage violations",
+   "date": "2026-12-18",
+   "url": "https://www.beckerspayer.com/payer/medicare-advantage/cms-fines-unitedhealth-2m-6-other-payers-for-medicare-advantage-violations/"
   }
  ],
- "review_date": "2026-12-20",
+ "review_date": "2026-12-22",
  "review_round": "v2",
  "default_source": "SEC EDGAR screen",
  "previous_final": "CORE",
@@ -119,11 +124,12 @@
   "U1 (מבטח → combined ratio < 100% ב-4 מ-5 שנים): MCR + operating cost ratio — 2021: 82.6%+14.8%=97.4% (MCR 2021 מחושב: הוצאות רפואיות 186.9B / פרמיות 226.2B); 2022: 82.0%+14.7%=96.7%; 2023: 83.2%+14.7%=97.9%; 2024: 85.5%+12.9%=98.4%; 2025: 89.1%+13.3%=102.4%. ארבע מחמש מתחת ל-100% → עובר. 9 חודשים 2026: ~86.3%+13.1%≈99.4%. מקורות: הודעות תוצאות 8-K לשנים 2022 (2023-01-13), 2023 (2024-01-12), 2025 (2026-01-27), Q3 2026 (2026-10-13). גם רווח התפעול של מגזר UnitedHealthcare חיובי בכל 5 השנים (12.0/14.4/16.4/15.6/9.4 מיליארד $).",
   "בדיקת D2 (לא חל, אין רבעון חדש מאז 13.10): Q3 2026 רווח תפעולי $6.6B מול $4.3B, מרווח 5.8% מול 3.8%; Q2 2026 +55% YoY. הכנסות Q3 −0.4% YoY, Q2 +0.4% (current_state). D3 לא חל: FCF חיובי, חוב נטו/EBITDA 1.5x, מספר מניות יורד.",
   "D4 נבדק ולא חל (2026-11-20): הירידה (−5.4% ב-17.11, −10.2% ב-18.11 ל-$349.92) יוחסה להצעת חוק של CMS (CMS-6098-P / CRUSH, הוכרזה ע\"י HHS ב-16.11.2026): אקסטרפולציה בביקורות RADV ב-Medicare Advantage משנת תשלום 2018, הערכת CMS ~$9B החזרים לשנת ביקורת לכל הענף. זו הצעה (proposed rule), ולא רגולציה שנחקקה — ההערות פתוחות עד 19.01.2027, ובית משפט פדרלי בצפון טקסס כבר ביטל הוראות דומות בכלל הסופי של 2023. אין 8-K, אין שינוי הנחיה, ואין פסק דין או פעולת DOJ חדשים מאז 15.11 (Trefis 2026-11-19: 'no announcement, earnings report or filing'). דברי Warren על פירוק הם רטוריקה פוליטית ולא חקיקה. אם הכלל ייכנס לתוקף כסופי, לבדוק D4 מחדש.",
-  "2026-11-25 news re-review: UnitedHealth sued CMS on 19.11.2026 in federal court in Brunswick, GA (STAT, 24/7 Wall St. 20–21.11). It challenges the 2027 Medicare Advantage star ratings of 45 contracts (26 measures) and seeks +0.5 to +1.5 stars. UNH is the plaintiff. This is not a court ruling or an enacted regulation against a core segment. No $ figure was disclosed and the 2026 guidance (adj EPS >= $20.50) is unchanged. It is the 15th plan to sue; in May the same judge ruled for Clover. The star ratings for 2027 were published in October, before the previous review. Not D4. D2 not met (EDGAR Q2+Q3 2026 vs 2025): revenue 224,726M vs 224,777M (-0.02%); operating income 14,554M vs 9,465M (+53.8%); margin 6.5% vs 4.2%. D3 not met: quarterly FCF positive 4/4 (Q4'25 0.16B, Q1 8.15B, Q2 10.25B, Q3 4.26B); ND/EBITDA 1.43; share_chg3 -3.6%. U1 unchanged (combined ratio <100% in 4 of 5 years)."
+  "2026-11-25 news re-review: UnitedHealth sued CMS on 19.11.2026 in federal court in Brunswick, GA (STAT, 24/7 Wall St. 20–21.11). It challenges the 2027 Medicare Advantage star ratings of 45 contracts (26 measures) and seeks +0.5 to +1.5 stars. UNH is the plaintiff. This is not a court ruling or an enacted regulation against a core segment. No $ figure was disclosed and the 2026 guidance (adj EPS >= $20.50) is unchanged. It is the 15th plan to sue; in May the same judge ruled for Clover. The star ratings for 2027 were published in October, before the previous review. Not D4. D2 not met (EDGAR Q2+Q3 2026 vs 2025): revenue 224,726M vs 224,777M (-0.02%); operating income 14,554M vs 9,465M (+53.8%); margin 6.5% vs 4.2%. D3 not met: quarterly FCF positive 4/4 (Q4'25 0.16B, Q1 8.15B, Q2 10.25B, Q3 4.26B); ND/EBITDA 1.43; share_chg3 -3.6%. U1 unchanged (combined ratio <100% in 4 of 5 years).",
+  "22.12.2026 (news): קנס CMS של 2M$ (17.12.2026) על חריגה מתקרת ההשתתפות העצמית (MOOP) בביקורת שנת 2023 — זניח (~0.0005% מהכנסות ~450B$); קנס מנהלי, לא פסיקה/רגולציה שנחקקה/קיצוץ הנחיה (לא D4); לא חקירה חשבונאית (לא D3). D2 לא חל (אין רבעון חדש מאז 13.10). U1 (combined ratio 4/5 שנים <100%) עדיין מתקן את כשל הרווחיות."
  ],
  "protocol": "v2",
  "trigger": [
-  "חדשות מהותיות רעות: UnitedHealth Sues Trump’s Medicare Agency Over Star Ratings. Stephanie Link Call"
+  "חדשות מהותיות רעות: UnitedHealth hit with $2M fine for overcharging MA patients"
  ],
  "checks": [
   "2026-11-01 weekly: nothing new (Q3 reported 13.10, already in review; no new dated ruling/regulation since the 21.10 employer lawsuits headline — no D4).",
@@ -133,6 +139,7 @@
   "2026-11-25 news re-review (UNH sued CMS 19.11 over 2027 star ratings, 45 contracts): UNH is the plaintiff, no ruling, guidance unchanged, so not D4. D2/D3 not met (OI Q2+Q3 +54%). CORE stands (U1).",
   "2026-12-06 weekly: nothing new",
   "2026-12-13 weekly: nothing new — no 8-K since 09.11 (EDGAR); −3.1% on 10.12 on proposed CMS RADV/star-rating changes (tradingkey 10.12.2026) — still proposed, already covered 20.11; no guidance change/ruling/DOJ action; no code, CORE stands (U1).",
-  "2026-12-20 weekly: new fact, no code - 2027 outlook (15.12.2026; investor day 16.12): revenue >$457B (consensus $463.3B), adj EPS >$23.50 (consensus $23.45), GAAP EPS >$22.30, operating cash flow >$25B; 2026 adj EPS raised to ~$20.75 (from >=$20.50), 2026 GAAP EPS trimmed to ~$19.40 (from >=$19.50) (stockanalysis.com/news/unitedhealth-2027-outlook-profit-beats-revenue-trails/). Medicare Advantage enrollment 2027 flat to -250k; Optum Rx margin 4.1%->2.3% as specialty/infusion/home-delivery pharmacies move to Optum Health from 1.1.2027 (beckerspayer.com, 16.12.2026). The small GAAP trim has no lasting cause attributed in these pages, so not D4; 2027 medical care ratio not found; 8-K itself not opened; CORE stands (U1)."
+  "2026-12-20 weekly: new fact, no code - 2027 outlook (15.12.2026; investor day 16.12): revenue >$457B (consensus $463.3B), adj EPS >$23.50 (consensus $23.45), GAAP EPS >$22.30, operating cash flow >$25B; 2026 adj EPS raised to ~$20.75 (from >=$20.50), 2026 GAAP EPS trimmed to ~$19.40 (from >=$19.50) (stockanalysis.com/news/unitedhealth-2027-outlook-profit-beats-revenue-trails/). Medicare Advantage enrollment 2027 flat to -250k; Optum Rx margin 4.1%->2.3% as specialty/infusion/home-delivery pharmacies move to Optum Health from 1.1.2027 (beckerspayer.com, 16.12.2026). The small GAAP trim has no lasting cause attributed in these pages, so not D4; 2027 medical care ratio not found; 8-K itself not opened; CORE stands (U1).",
+  "2026-12-22 news (CMS civil money penalty $2M, 17.12, MOOP overcharges in PY2023 audit): immaterial, not a ruling/enacted regulation/guidance cut — no code"
  ]
 }

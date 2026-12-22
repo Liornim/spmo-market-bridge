@@ -10,11 +10,11 @@
  "capital_allocation": "רכישות חוזרות YTD 26M$ בלבד (מול 2,679M$ ב-2025) — ההון נשמר למיזוג NSC; דיבידנד ממשיך לעלות. מניות מדוללות 594M.",
  "cyclicality": "partly — נפחים תלויי כלכלה (פחם -17%, אינטרמודל בינ\"ל -14% ב-Q2), אבל הרווחים אינם בשיא — נפחים שטוחים שנים.",
  "structural_risks": "אישור STB למיזוג NSC (החלטה ב-2027, השלמה H2 2027) והתנגדות שולחים/מתחרים, סיכון אינטגרציה (היסטוריית UP-SP), ירידת פחם, רגולציה. | 25.11.2026: STB (Decision No. 50, FD 36873) אישר ל-DOJ/DOT להגיש הערה משלימה עד 15.1.2027; 3–4.12 DOJ הגיש הערה מקדמית ללא עמדה מהותית (צריך לעבור על 200+ הערות). לוח הזמנים של STB לא השתנה (תגובות 16.2.2027, דיון אחרי 29.3.2027). התנגדות שולחים (ACC, AFPM, TFI, Farm Bureau, BLET). CFO Hamann (כנס גולדמן, 12.2026) אישרה את התזמון; אין שינוי הנחיה.",
- "valuation": "FAIR — 287.29$ (current_state): P/E TTM 22.4, FCF yield 3.9%; ~22x EPS 2026 (~13$).",
+ "valuation": "FAIR — current_state 18.12.2026: מחיר 281.59$, P/E TTM 22.0, FCF yield 4.0%; ~21.7x EPS 2026 (~13$).",
  "red_flags": "none (אירוע מיזוג בינארי גדול — לא דגל אדום אבל סיכון מהותי)",
  "final_quality": "WATCH",
  "override": false,
- "reason": "דחיית הערת DOJ על המיזוג היא צעד פרוצדורלי בלי פסיקה או שינוי הנחיה — WATCH נשאר.",
+ "reason": "צו הגילוי של ה-STB (18.12) הוא צעד פרוצדורלי בבדיקת המיזוג, בלי פסיקה או שינוי הנחיה — WATCH נשאר.",
  "sources": [
   {
    "title": "Union Pacific Corporation: Q2 2026 Earnings Call - Transcript",
@@ -50,15 +50,20 @@
    "title": "UP-NS Rail Merger Faces Uphill Battle as Opposition Grows (DTN)",
    "date": "2026-12-07",
    "url": "https://www.dtnpf.com/agriculture/web/AG/columns/cash-market-moves/article/2026/12/07/ns-rail-merger-faces-uphill-battle"
+  },
+  {
+   "title": "STB orders Union Pacific to complete probe into CEO's retaliation threats (FreightWaves)",
+   "date": "2026-12-21",
+   "url": "https://www.freightwaves.com/news/stb-orders-union-pacific-to-complete-probe-into-ceos-retaliation-threats"
   }
  ],
  "override_code": [],
- "override_evidence": "אין קוד. העובדה החדשה: דחיית הערת DOJ על מיזוג NSC ל-15.1.2027 (FreightWaves 7.12.2026; צו STB 25.11.2026) — עניין פרוצדורלי, לא פסיקה/רגולציה שנחקקה (לא D4), ואין שינוי הנחיה. כשל הצמיחה עדיין ללא קוד U (ראו קודם: CAGR 3 שנים TTM 2.98%). D2 לא מופעל (Q2+Q3/26 רווח תפעולי +12%), D1/D3 לא מופעלים.",
+ "override_evidence": "אין קוד. העובדה החדשה: צו STB מ-18.12.2026 — UP לא עמדה במלואה בצו 4.11 (גילוי מסמכים בנושא איומי התגמול של המנכ\"ל); נדרשים הצהרות מתוקנות ל-32 אנשים, חיפוש מלא ויומן חיסיון עד 8.1.2027; UP/NS מושכות חלק ממכתבי התמיכה במיזוג. זהו צו גילוי פרוצדורלי — לא פסיקה על המיזוג ולא דחייתו, לא רגולציה שנחקקה, לא שינוי הנחיה (לא D4), ולא חקירה חשבונאית (לא D3). כשל הצמיחה עדיין ללא קוד U (CAGR 3 שנים TTM 2.98%). D2 לא מופעל (Q2+Q3/26 רווח תפעולי +12%), D1 לא מופעל.",
  "trigger": [
-  "חדשות מהותיות רעות: DOJ delays comment on high-stakes Union Pacific-Norfolk Southern railroad merger"
+  "חדשות מהותיות רעות: STB orders Union Pacific to complete probe into CEO’s retaliation threats"
  ],
  "previous_final": "WATCH",
- "review_date": "2026-12-20",
+ "review_date": "2026-12-22",
  "review_round": "v2",
  "protocol": "v2",
  "checks": [
@@ -69,6 +74,7 @@
   "2026-11-29 weekly: nothing new (NS merger still under STB review, no new dated ruling found; no code)",
   "2026-12-06 weekly: nothing new",
   "2026-12-08 v2 re-review (news trigger: DOJ delays merger comment): procedural extension to 15.01.2027, no STB merits ruling, no guidance change; no code; stays WATCH.",
-  "2026-12-20 weekly: new fact, no code - STB Decision No. 51 (08.12.2026): UP and NS must verify all merger support statements and certify by 17.12.2026, after two people said they had not authorized theirs (railwayage.com/regulatory/up-ns-merger-fraudulent-support-letters/, 11.12.2026); headline 18.12 says some statements were withdrawn after the review (number not found, article not opened). Procedural, no STB merits ruling or guidance change found, so not D4; not an accounting investigation, so not D3; headline feed 13-18.12, EDGAR not checked; WATCH stands."
+  "2026-12-20 weekly: new fact, no code - STB Decision No. 51 (08.12.2026): UP and NS must verify all merger support statements and certify by 17.12.2026, after two people said they had not authorized theirs (railwayage.com/regulatory/up-ns-merger-fraudulent-support-letters/, 11.12.2026); headline 18.12 says some statements were withdrawn after the review (number not found, article not opened). Procedural, no STB merits ruling or guidance change found, so not D4; not an accounting investigation, so not D3; headline feed 13-18.12, EDGAR not checked; WATCH stands.",
+  "2026-12-22 news (STB order 18.12: UP must complete retaliation-probe discovery by 08.01.2027): procedural, no merger ruling/guidance change — no code"
  ]
 }
