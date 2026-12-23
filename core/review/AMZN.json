@@ -14,7 +14,7 @@
  "red_flags": "FCF שלילי TTM — יש לו הסבר (capex AI) ולכן אינו דגל אדום קשיח לפי הפרוטוקול, אבל התוצאה לא ודאית; גידול מהיר בחוב",
  "final_quality": "NON-CORE",
  "override": false,
- "reason": "ירידת המחיר סביב תחילת המסחר במניות Anthropic היא תזוזת שוק בלבד; כשל ה-FCF (‏-42.4B TTM) נשאר ואין קוד U — NON-CORE.",
+ "reason": "צו המניעה נגד חוק ההשבתות של NYC (17.12) לטובת אמזון אינו קוד D; כשל ה-FCF (‏-42.4B TTM) נשאר ללא קוד U — NON-CORE.",
  "sources": [
   {
    "title": "AWS revenue growth outruns available AI capacity; capex raised to ~$220B (Let's Data Science)",
@@ -75,16 +75,21 @@
    "title": "www.heygotrade.com",
    "date": "2026-11-12",
    "url": "https://www.heygotrade.com/en/news/amazon-amzn-stock-news-november-12-2026/"
+  },
+  {
+   "title": "Streetsblog NYC: Judge blocks city from enforcing deactivation law against apps like Amazon",
+   "date": "2026-12-17",
+   "url": "https://nyc.streetsblog.org/2026/12/17/judge-blocks-city-from-enforcing-deactivation-law-against-apps-like-amazon"
   }
  ],
- "review_date": "2026-12-20",
+ "review_date": "2026-12-23",
  "review_round": "v2",
  "default_source": "SEC EDGAR screen",
  "previous_final": "NON-CORE",
  "override_code": [],
- "override_evidence": "אין קוד. עובדה חדשה: הנפקת Anthropic (תשקיף 11.11, דיווחי TechCrunch 17.11.2026) — אמזון מחזיקה נתח משמעותי; זה רווח/הפסד השקעה מחוץ לפעילות, לא מתקן את כשל התזרים (FCF TTM 9/2026 ‏-42.4B, חומרה 3) ולא מפעיל D. אין דוח/8-K/שינוי הנחיה חדש מאז 29.10. D2 ללא שינוי (Q2+Q3/26: הכנסות +15.7%, רווח תפעולי +51.8%).",
+ "override_evidence": "אין קוד. עובדה חדשה: הנפקת Anthropic (תשקיף 11.11, דיווחי TechCrunch 17.11.2026) — אמזון מחזיקה נתח משמעותי; זה רווח/הפסד השקעה מחוץ לפעילות, לא מתקן את כשל התזרים (FCF TTM 9/2026 ‏-42.4B, חומרה 3) ולא מפעיל D. אין דוח/8-K/שינוי הנחיה חדש מאז 29.10. D2 ללא שינוי (Q2+Q3/26: הכנסות +15.7%, רווח תפעולי +51.8%). | 2026-12-23: none — new fact — SDNY Judge Valerie Caproni enjoined (17.12.2026) NYC's delivery-worker deactivation law (due 17.01) in the suit by Uber/Amazon/Instacart, finding they are likely to prevail; law on hold pen",
  "trigger": [
-  "חדשות מהותיות רעות: Amazon Stocks Fall 3.87% as Its $188 Billion Anthropic Stake Starts Trading Dail"
+  "חדשות מהותיות רעות: Judge Halts NYC Delivery Driver Law After Amazon, Uber Challenge"
  ],
  "default_v2": "NON-CORE",
  "protocol": "v2",
@@ -96,6 +101,7 @@
   "2026-11-29 weekly: nothing new — no new 8-K (latest 2026 8-Ks found Sep/Oct) or guidance change since 21.11; FCF failure sev 3 unchanged; no code.",
   "2026-12-06 weekly: nothing new — re:Invent product news (Trainium 4 roadmap, Ergo model; IBTimes 04.12.2026), no 8-K/guidance change; FCF failure sev 3 unchanged; no code",
   "2026-12-13 weekly: nothing new — no new 8-K/guidance change; NYC delivery-business bill agreed 09.12 but not enacted (final Council vote pending; trefis 11.12.2026), satellite launch contracts news; FCF failure sev 3 unchanged; no code.",
-  "2026-12-20 weekly: new fact, no label change - NYC Council passed the Delivery Protection Act 41-8 on 17.12.2026: licensing and training rules, and Amazon must hire directly, use common carriers or Flex, or give up control over contractors' routes/quotas; most rules take effect in about a year; mayor supports it, signature not confirmed; Amazon claims up to $5 per order, supporters cite ~$0.15; legal challenge expected (https://www.cityandstateny.com/policy/2026/12/nyc-council-voted-overhaul-amazon-deliveries-whats-next/417876/). One city, not confirmed as enacted -> D4 not applied; label is already NON-CORE (FCF failure). Checked: Yahoo headline feed (11 newest headlines, dated 18-19.12 only), one web search, that page; EDGAR not checked."
+  "2026-12-20 weekly: new fact, no label change - NYC Council passed the Delivery Protection Act 41-8 on 17.12.2026: licensing and training rules, and Amazon must hire directly, use common carriers or Flex, or give up control over contractors' routes/quotas; most rules take effect in about a year; mayor supports it, signature not confirmed; Amazon claims up to $5 per order, supporters cite ~$0.15; legal challenge expected (https://www.cityandstateny.com/policy/2026/12/nyc-council-voted-overhaul-amazon-deliveries-whats-next/417876/). One city, not confirmed as enacted -> D4 not applied; label is already NON-CORE (FCF failure). Checked: Yahoo headline feed (11 newest headlines, dated 18-19.12 only), one web search, that page; EDGAR not checked.",
+  "2026-12-23 news re-review (Judge halts NYC delivery driver law): new fact — SDNY Judge Valerie Caproni enjoined (17.12.2026) NYC's delivery-worker deactivation law (due 17.01) in the suit by Uber/Amazon/Instacart, finding they are likely to prevail; law on hold pending the case. Favourable to Amazon, not an adverse ruling -> no D4; false alarm. No new report/8-K/guidance; FCF failure (TTM 9/2026 -42.4B, sev 3) unchanged; no code -> NON-CORE."
  ]
 }

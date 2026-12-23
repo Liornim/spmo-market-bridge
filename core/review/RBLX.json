@@ -9,12 +9,12 @@
  "balance_sheet": "מזומן 3.06 מיליארד מול חוב 1.8 מיליארד (נטו מזומן); הון עצמי זעיר בגלל הפסדים מצטברים — ה-D/E המטעה, אבל המאזן לא מסוכן.",
  "capital_allocation": "מניות מדוללות 506M (2021) → 690M (2025); 752M fully diluted ב-Q2 2026 (+2%). רכישה עצמית החלה ב-2026 (~380 מיליון ב-Q2) — מקזזת חלקית.",
  "cyclicality": "partly — 2025 היה שיא bookings מונע להיטים ויראליים; 2026 מראה ירידה עם מעבר מעורבות למשחקים פחות רווחיים ושינויי אלגוריתם/אימות גיל.",
- "structural_risks": "רגולציה ובטיחות ילדים: הסדרים עם מדינות בארה\"ב (91 מיליון YTD), אימות גיל פוגע במונטיזציה מתחת לגיל 13; תחרות על זמן (GTA VI); תלות בלהיטים.",
+ "structural_risks": "רגולציה ובטיחות ילדים: הסדרים עם מדינות בארה\"ב (91 מיליון YTD), אימות גיל פוגע במונטיזציה מתחת לגיל 13; תחרות על זמן (GTA VI); תלות בלהיטים. | 23.12.2026: FTC (עם מדינות לפי דיווחים) תבעה את Roblox ואת המנכ\"ל בבית משפט פדרלי ביוטה (~21.12) על הטעיית הורים בבטיחות ילדים; ללא פסיקה וללא סכום.",
  "valuation": "EXPENSIVE — מחיר 42.98$ (current_state 30.10), אין P/E (הפסד), FCF yield 5.3% לפני SBC (כמעט אפס אחרי SBC), שווי 30.8B.",
  "red_flags": "דילול מתמשך משמעותי; הפסדי GAAP כרוניים; bookings בירידה (הנחיה) ללא מסלול הפוך מוכח; חשיפה משפטית לבטיחות ילדים",
  "final_quality": "NON-CORE",
  "override": false,
- "reason": "דוח Q3/26 (29.10): bookings ‏-12% ו-DAU ‏-9% אך אין עובדה שמתקנת הפסד/דילול — NON-CORE נשאר.",
+ "reason": "תביעת ה-FTC (‏~21.12) מחמירה את סיכון בטיחות הילדים אך אין פסיקה — אין קוד; NON-CORE נשאר (הפסד GAAP ודילול).",
  "sources": [
   {
    "title": "Roblox Q2 2026 shareholder letter (8-K ex99.1)",
@@ -40,19 +40,30 @@
    "title": "Roblox Q3 Earnings: Daily Users Fall 9% as Bookings Drop 12% (ShiftDelete)",
    "date": "2026-10-30",
    "url": "https://en.shiftdelete.net/roblox-q3-earnings/"
+  },
+  {
+   "title": "ABC News: FTC sues Roblox, alleging it misled parents on child safety",
+   "date": "2026-12-22",
+   "url": "https://abcnews.com/GMA/News/FTC-sues-roblox-parents-child-safety/story?id=139120121"
+  },
+  {
+   "title": "FTC case page: Roblox Corporation (not fetched)",
+   "date": "2026-12-22",
+   "url": "https://www.ftc.gov/legal-library/browse/cases-proceedings/2523015-roblox-corporation"
   }
  ],
  "previous_final": "NON-CORE",
  "default_v2": "NON-CORE",
  "override_code": [],
  "override_evidence": {
-  "D-checks": "אין קוד; ברירת המחדל NON-CORE (חומרה 10) — אין U-קוד: הפסד GAAP נמשך (Q3/26 ‏-230M) והדילול לא תוקן. D2 (Q2+Q3/26 מול Q2+Q3/25): הכנסות 3,041M (1,469+1,572) מול 2,441M (1,081+1,360) = +24.6%; הפסד נקי Q3 הצטמצם — לא חל (ירידת bookings ‏-12% ו-DAU ‏-9% הן הנחיה שהתממשה, אבל הספים במדידה הם על הכנסות/רווח תפעולי). D3: FCF חיובי ב-Q4/25–Q3/26; Q4/26 מונחה שלילי = רבעון אחד, לא 3 מ-4. מקור: מכתב בעלי המניות 8-K 29.10.2026 (דרך shiftdelete 30.10)."
+  "D-checks": "אין קוד; ברירת המחדל NON-CORE (חומרה 10) — אין U-קוד: הפסד GAAP נמשך (Q3/26 ‏-230M) והדילול לא תוקן. D2 (Q2+Q3/26 מול Q2+Q3/25): הכנסות 3,041M (1,469+1,572) מול 2,441M (1,081+1,360) = +24.6%; הפסד נקי Q3 הצטמצם — לא חל (ירידת bookings ‏-12% ו-DAU ‏-9% הן הנחיה שהתממשה, אבל הספים במדידה הם על הכנסות/רווח תפעולי). D3: FCF חיובי ב-Q4/25–Q3/26; Q4/26 מונחה שלילי = רבעון אחד, לא 3 מ-4. מקור: מכתב בעלי המניות 8-K 29.10.2026 (דרך shiftdelete 30.10).",
+  "2026-12-23": "2026-12-23: none — new fact — FTC filed suit in Utah federal court ~21.12.2026 against Roblox and CEO Baszucki, alleging it failed to protect children from predators and misled parents (state co-plaintiffs reported as U"
  },
- "review_date": "2026-12-20",
+ "review_date": "2026-12-23",
  "review_round": "v2",
  "protocol": "v2",
  "trigger": [
-  "דוח 2026-10-29"
+  "חדשות מהותיות רעות: The FTC Sues Roblox and Its CEO, Over Child Safety. What’s at Stake for RBLX Sto"
  ],
  "checks": [
   "2026-10-25 weekly + initial-v2: no new report/8-K/guidance since 2026-10-13; D2/D3 checked — no code (next report 2026-10-29)",
@@ -63,6 +74,7 @@
   "2026-11-29 weekly: nothing new — child-safety suits continue with procedural rulings only (public-case/arbitration); no dated ruling hitting the core segment; no 8-K/guidance change; no code.",
   "2026-12-06 weekly: nothing new — child-safety suits continue with procedural rulings only; no dated ruling hitting the core segment; no 8-K/guidance change; no code.",
   "2026-12-13 weekly: nothing new — EDGAR submissions checked 13.12: no 8-K/10-Q filed 05-13.12.2026; web news search: child-safety suits continue with procedural steps only; no dated ruling hitting the core segment; no guidance change; no code.",
-  "2026-12-20 weekly: nothing new - headline feed only (11 items, 16-18.12; partnerships, commentary, analyst target), EDGAR and child-safety litigation not checked, no web search; no ruling or guidance headline; NON-CORE stands."
+  "2026-12-20 weekly: nothing new - headline feed only (11 items, 16-18.12; partnerships, commentary, analyst target), EDGAR and child-safety litigation not checked, no web search; no ruling or guidance headline; NON-CORE stands.",
+  "2026-12-23 news re-review (FTC sues Roblox and CEO): new fact — FTC filed suit in Utah federal court ~21.12.2026 against Roblox and CEO Baszucki, alleging it failed to protect children from predators and misled parents (state co-plaintiffs reported as Utah and Pennsylvania by conandaily 22.12, not verified); no penalty amount reported, no ruling/order/settlement; Roblox disputes it. A filed regulator suit is not a court ruling or enacted regulation (D4) and is not an accounting investigation (D3). Material risk noted in structural_risks. Label already NON-CORE (sev 10); no code."
  ]
 }

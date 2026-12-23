@@ -14,7 +14,7 @@
  "red_flags": "none",
  "final_quality": "CORE",
  "override": false,
- "reason": "דוח Q3/26 חזק (הכנסות +9%, EPS מתואם +13%, הנחיה הועלתה), אין עובדה חדשה שמפעילה קוד — נשאר CORE.",
+ "reason": "תביעת עובד פרטית נגד המנכ\"ל (הוגשה ~21.12, טענות בלבד, ללא רגולטור/פסיקה) אינה D3/D4 — נשאר CORE.",
  "sources": [
   {
    "title": "American Express Q2 2026 Earnings Call Transcript (Quartr)",
@@ -40,15 +40,22 @@
    "title": "AXP 8-K notes issuance",
    "date": "2026-10-30",
    "url": "https://www.sec.gov/Archives/edgar/data/0000004962/000000496226000411/axp-20261030.htm"
+  },
+  {
+   "title": "Insurance Journal (Bloomberg): Amex CEO sued by bodyguard over alleged racist, antisemitic remarks",
+   "date": "2026-12-22",
+   "url": "https://www.insurancejournal.com/news/national/2026/12/22/896721.htm"
   }
  ],
  "previous_final": "CORE",
  "override_code": [],
- "override_evidence": "אין קוד. D2 (FIN, רווח נקי מיוחס): Q2+Q3/26 = 3.11+3.70 = 6.81B מול Q2+Q3/25 = 2.885+2.902 = 5.79B (+18%; גם בניכוי רווח GBTG נטו ~0.5B ושינויי מס חד-פעמיים — עדיין עלייה). D3: מניות מדוללות 674M (-3% YoY), ND/EBITDA 0.8 — אין דגל. מקור: הודעת Q3 2026 (8-K, 23.10.2026).",
- "review_date": "2026-12-20",
+ "override_evidence": "אין קוד. D2 (FIN, רווח נקי מיוחס): Q2+Q3/26 = 3.11+3.70 = 6.81B מול Q2+Q3/25 = 2.885+2.902 = 5.79B (+18%; גם בניכוי רווח GBTG נטו ~0.5B ושינויי מס חד-פעמיים — עדיין עלייה). D3: מניות מדוללות 674M (-3% YoY), ND/EBITDA 0.8 — אין דגל. מקור: הודעת Q3 2026 (8-K, 23.10.2026). | 2026-12-23: none — new fact — Martinez v. American Express Co., NY State Supreme Court (NY County), filed ~21.12.2026 by a former executive-protection agent against Amex, CEO Squeri personally and the VP global security",
+ "review_date": "2026-12-23",
  "review_round": "v2",
  "protocol": "v2",
- "trigger": "בדיקה שבועית",
+ "trigger": [
+  "חדשות מהותיות רעות: American Express CEO Steve Squeri sued by his bodyguard, who alleges he heard ra"
+ ],
  "checks": [
   "2026-11-01 weekly: nothing new since Q3 report (23.10.2026, already in review); no 8-K/guidance change found; no code",
   "2026-11-08 weekly: nothing new (only 8-K 30.10.2026 = routine issuance of $3.0B senior notes, Item 8.01); no code",
@@ -57,6 +64,7 @@
   "2026-11-29 weekly: nothing new — no 8-K/guidance change since Q3 (FY26 EPS guide 18.30-18.60 GAAP); only investor-conference notices; no code",
   "2026-12-06 weekly: nothing new — 8-K 25.11.2026: director Michael Angelakis resigned from board eff. 02.12 (Item 5.02, routine; not governance abuse); no guidance change; no code",
   "2026-12-13 weekly: nothing new — 8-K 03.12.2026 (5.02: Kathryn Mikells elected director, routine) and 8-K 10.12.2026 (5.04: 401k plan blackout from 04.12 due to security incident at third-party plan recordkeeper — not AXP systems, not accounting/governance) — no code; FY26 guidance unchanged",
-  "2026-12-20 weekly: nothing new - headline feed 17-18.12 only (capped at 12 items, EDGAR not checked): expanded Fiserv tie-up, new small-business card; no guidance headline; no code."
+  "2026-12-20 weekly: nothing new - headline feed 17-18.12 only (capped at 12 items, EDGAR not checked): expanded Fiserv tie-up, new small-business card; no guidance headline; no code.",
+  "2026-12-23 news re-review (CEO sued by bodyguard): new fact — Martinez v. American Express Co., NY State Supreme Court (NY County), filed ~21.12.2026 by a former executive-protection agent against Amex, CEO Squeri personally and the VP global security; hostile-work-environment claims alleging racist/antisemitic/sexist remarks; compensatory+punitive damages, no amount; Amex says allegations are false and will defend. A private employment suit with allegations only: not accounting/regulator investigation or governance abuse documented in filings (D3), not a ruling hitting a core segment (D4). No 8-K/guidance change found; no code -> CORE."
  ]
 }
