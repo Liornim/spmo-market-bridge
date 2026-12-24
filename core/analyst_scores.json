@@ -1,5 +1,5 @@
 {
-"built": "2026-12-24 17:48Z",
+"built": "2026-12-24 19:38Z",
 "price_data": "2021-10-01..2026-10-12",
 "n_targets_scored": 25224,
 "n_calls_scored": 2548,
@@ -1711,9 +1711,25 @@
 ]
 },
 "ABBV": {
-"w_target": 323.54,
-"n": 12,
+"w_target": 321.25,
+"n": 13,
 "firms": [
+{
+"firm": "Evercore ISI Group",
+"date": "2026-12-08",
+"target": 300.0,
+"w": 1.279,
+"score": 81.8,
+"reliable": true
+},
+{
+"firm": "Barclays",
+"date": "2026-11-16",
+"target": 335.0,
+"w": 0.887,
+"score": 79.6,
+"reliable": true
+},
 {
 "firm": "RBC Capital",
 "date": "2026-11-02",
@@ -1771,14 +1787,6 @@
 "reliable": true
 },
 {
-"firm": "Barclays",
-"date": "2026-10-21",
-"target": 325.0,
-"w": 0.594,
-"score": 79.6,
-"reliable": true
-},
-{
 "firm": "Goldman Sachs",
 "date": "2026-10-23",
 "target": 294.0,
@@ -1813,9 +1821,33 @@
 ]
 },
 "ABNB": {
-"w_target": 212.5,
-"n": 19,
+"w_target": 209.76,
+"n": 22,
 "firms": [
+{
+"firm": "Guggenheim",
+"date": "2026-12-08",
+"target": 205.0,
+"w": 1.236,
+"score": 79.1,
+"reliable": true
+},
+{
+"firm": "Truist Securities",
+"date": "2026-12-01",
+"target": 164.0,
+"w": 1.17,
+"score": 83.4,
+"reliable": true
+},
+{
+"firm": "Bernstein",
+"date": "2026-11-20",
+"target": 234.0,
+"w": 0.941,
+"score": 79.4,
+"reliable": true
+},
 {
 "firm": "RBC Capital",
 "date": "2026-11-06",
@@ -1971,8 +2003,8 @@
 ]
 },
 "ABT": {
-"w_target": 121.66,
-"n": 9,
+"w_target": 121.91,
+"n": 10,
 "firms": [
 {
 "firm": "TD Cowen",
@@ -2023,6 +2055,14 @@
 "reliable": true
 },
 {
+"firm": "Leerink Partners",
+"date": "2026-11-19",
+"target": 124.0,
+"w": 0.583,
+"score": 77.1,
+"reliable": false
+},
+{
 "firm": "BTIG",
 "date": "2026-10-22",
 "target": 125.0,
@@ -2049,15 +2089,23 @@
 ]
 },
 "ADBE": {
-"w_target": 257.13,
-"n": 4,
+"w_target": 251.27,
+"n": 5,
 "firms": [
 {
 "firm": "RBC Capital",
-"date": "2026-11-11",
-"target": 315.0,
-"w": 0.848,
+"date": "2026-12-03",
+"target": 280.0,
+"w": 1.19,
 "score": 82.2,
+"reliable": true
+},
+{
+"firm": "Barclays",
+"date": "2026-12-02",
+"target": 255.0,
+"w": 1.134,
+"score": 79.6,
 "reliable": true
 },
 {
@@ -2087,29 +2135,117 @@
 ]
 },
 "ADI": {
-"w_target": 475.0,
-"n": 1,
+"w_target": 422.48,
+"n": 10,
 "firms": [
 {
+"firm": "Argus Research",
+"date": "2026-12-01",
+"target": 460.0,
+"w": 1.154,
+"score": 82.2,
+"reliable": true
+},
+{
 "firm": "TD Cowen",
-"date": "2026-10-19",
-"target": 475.0,
-"w": 0.605,
+"date": "2026-11-25",
+"target": 375.0,
+"w": 1.07,
 "score": 83.6,
 "reliable": true
+},
+{
+"firm": "Truist Securities",
+"date": "2026-11-25",
+"target": 323.0,
+"w": 1.067,
+"score": 83.4,
+"reliable": true
+},
+{
+"firm": "Citigroup",
+"date": "2026-11-25",
+"target": 400.0,
+"w": 1.044,
+"score": 81.6,
+"reliable": true
+},
+{
+"firm": "Morgan Stanley",
+"date": "2026-11-25",
+"target": 403.0,
+"w": 1.033,
+"score": 80.7,
+"reliable": true
+},
+{
+"firm": "Wells Fargo",
+"date": "2026-11-25",
+"target": 420.0,
+"w": 1.017,
+"score": 79.5,
+"reliable": true
+},
+{
+"firm": "Bernstein",
+"date": "2026-11-25",
+"target": 410.0,
+"w": 1.016,
+"score": 79.4,
+"reliable": true
+},
+{
+"firm": "Needham",
+"date": "2026-11-25",
+"target": 400.0,
+"w": 0.965,
+"score": 75.4,
+"reliable": true
+},
+{
+"firm": "Cantor Fitzgerald",
+"date": "2026-11-23",
+"target": 575.0,
+"w": 0.927,
+"score": 74.7,
+"reliable": true
+},
+{
+"firm": "Roth Capital",
+"date": "2026-11-25",
+"target": 505.0,
+"w": 0.64,
+"score": 62.0,
+"reliable": false
 }
 ]
 },
 "ADP": {
-"w_target": 300.44,
-"n": 7,
+"w_target": 323.05,
+"n": 9,
 "firms": [
 {
+"firm": "JP Morgan",
+"date": "2026-12-09",
+"target": 335.0,
+"w": 1.3,
+"score": 81.9,
+"reliable": true
+},
+{
 "firm": "RBC Capital",
-"date": "2026-10-29",
-"target": 290.0,
-"w": 0.694,
+"date": "2026-12-08",
+"target": 330.0,
+"w": 1.285,
 "score": 82.2,
+"reliable": true
+},
+{
+"firm": "Wedbush",
+"date": "2026-12-09",
+"target": 370.0,
+"w": 1.249,
+"score": 78.7,
 "reliable": true
 },
 {
@@ -2163,9 +2299,17 @@
 ]
 },
 "ALAB": {
-"w_target": 318.98,
-"n": 8,
+"w_target": 315.96,
+"n": 9,
 "firms": [
+{
+"firm": "Canaccord Genuity",
+"date": "2026-12-09",
+"target": 300.0,
+"w": 1.133,
+"score": 71.4,
+"reliable": true
+},
 {
 "firm": "BMO Capital",
 "date": "2026-11-05",
@@ -2391,9 +2535,41 @@
 ]
 },
 "AMGN": {
-"w_target": 463.37,
-"n": 20,
+"w_target": 472.96,
+"n": 23,
 "firms": [
+{
+"firm": "Wells Fargo",
+"date": "2026-12-02",
+"target": 550.0,
+"w": 1.133,
+"score": 79.5,
+"reliable": true
+},
+{
+"firm": "Mizuho",
+"date": "2026-11-23",
+"target": 388.0,
+"w": 0.957,
+"score": 77.1,
+"reliable": true
+},
+{
+"firm": "Piper Sandler",
+"date": "2026-11-19",
+"target": 542.0,
+"w": 0.926,
+"score": 79.4,
+"reliable": true
+},
+{
+"firm": "Barclays",
+"date": "2026-11-16",
+"target": 430.0,
+"w": 0.887,
+"score": 79.6,
+"reliable": true
+},
 {
 "firm": "Argus Research",
 "date": "2026-11-12",
@@ -2475,14 +2651,6 @@
 "reliable": true
 },
 {
-"firm": "Wells Fargo",
-"date": "2026-11-04",
-"target": 460.0,
-"w": 0.736,
-"score": 79.5,
-"reliable": true
-},
-{
 "firm": "Bernstein",
 "date": "2026-11-04",
 "target": 400.0,
@@ -2515,19 +2683,19 @@
 "reliable": true
 },
 {
+"firm": "CICC",
+"date": "2026-11-24",
+"target": 550.0,
+"w": 0.63,
+"score": 72.6,
+"reliable": false
+},
+{
 "firm": "Oppenheimer",
 "date": "2026-10-23",
 "target": 480.0,
 "w": 0.626,
 "score": 81.3,
-"reliable": true
-},
-{
-"firm": "Barclays",
-"date": "2026-10-21",
-"target": 400.0,
-"w": 0.594,
-"score": 79.6,
 "reliable": true
 },
 {
@@ -2557,9 +2725,17 @@
 ]
 },
 "AMT": {
-"w_target": 212.95,
+"w_target": 217.36,
 "n": 7,
 "firms": [
+{
+"firm": "Barclays",
+"date": "2026-12-04",
+"target": 223.0,
+"w": 1.17,
+"score": 79.6,
+"reliable": true
+},
 {
 "firm": "Argus Research",
 "date": "2026-11-05",
@@ -2602,26 +2778,50 @@
 },
 {
 "firm": "Bernstein",
-"date": "2026-10-20",
-"target": 212.0,
-"w": 0.583,
+"date": "2026-10-28",
+"target": 221.0,
+"w": 0.66,
 "score": 79.4,
-"reliable": true
-},
-{
-"firm": "Barclays",
-"date": "2026-09-30",
-"target": 199.0,
-"w": 0.43,
-"score": 79.6,
 "reliable": true
 }
 ]
 },
 "AMZN": {
-"w_target": 325.32,
-"n": 18,
+"w_target": 326.77,
+"n": 20,
 "firms": [
+{
+"firm": "TD Cowen",
+"date": "2026-12-07",
+"target": 360.0,
+"w": 1.287,
+"score": 83.6,
+"reliable": true
+},
+{
+"firm": "Stifel",
+"date": "2026-12-08",
+"target": 325.0,
+"w": 1.236,
+"score": 79.1,
+"reliable": true
+},
+{
+"firm": "RBC Capital",
+"date": "2026-12-02",
+"target": 330.0,
+"w": 1.171,
+"score": 82.2,
+"reliable": true
+},
+{
+"firm": "Oppenheimer",
+"date": "2026-11-20",
+"target": 310.0,
+"w": 0.963,
+"score": 81.3,
+"reliable": true
+},
 {
 "firm": "Telsey Advisory Group",
 "date": "2026-10-30",
@@ -2631,27 +2831,11 @@
 "reliable": true
 },
 {
-"firm": "TD Cowen",
-"date": "2026-10-30",
-"target": 340.0,
-"w": 0.717,
-"score": 83.6,
-"reliable": true
-},
-{
 "firm": "Scotiabank",
 "date": "2026-10-30",
 "target": 300.0,
 "w": 0.707,
 "score": 82.5,
-"reliable": true
-},
-{
-"firm": "RBC Capital",
-"date": "2026-10-30",
-"target": 330.0,
-"w": 0.705,
-"score": 82.2,
 "reliable": true
 },
 {
@@ -2769,9 +2953,17 @@
 ]
 },
 "ANET": {
-"w_target": 251.92,
+"w_target": 251.15,
 "n": 12,
 "firms": [
+{
+"firm": "TD Cowen",
+"date": "2026-12-08",
+"target": 225.0,
+"w": 1.307,
+"score": 83.6,
+"reliable": true
+},
 {
 "firm": "Truist Securities",
 "date": "2026-11-04",
@@ -2845,14 +3037,6 @@
 "reliable": true
 },
 {
-"firm": "TD Cowen",
-"date": "2026-10-19",
-"target": 205.0,
-"w": 0.605,
-"score": 83.6,
-"reliable": true
-},
-{
 "firm": "Citigroup",
 "date": "2026-10-08",
 "target": 248.0,
@@ -2871,9 +3055,17 @@
 ]
 },
 "APH": {
-"w_target": 111.88,
-"n": 8,
+"w_target": 108.13,
+"n": 9,
 "firms": [
+{
+"firm": "Baird",
+"date": "2026-11-23",
+"target": 90.0,
+"w": 1.009,
+"score": 81.3,
+"reliable": true
+},
 {
 "firm": "Barclays",
 "date": "2026-11-02",
@@ -2941,9 +3133,41 @@
 ]
 },
 "APP": {
-"w_target": 460.61,
-"n": 15,
+"w_target": 481.12,
+"n": 18,
 "firms": [
+{
+"firm": "Stifel",
+"date": "2026-12-08",
+"target": 550.0,
+"w": 1.236,
+"score": 79.1,
+"reliable": true
+},
+{
+"firm": "Susquehanna",
+"date": "2026-12-01",
+"target": 550.0,
+"w": 1.096,
+"score": 78.1,
+"reliable": true
+},
+{
+"firm": "BTIG",
+"date": "2026-11-24",
+"target": 450.0,
+"w": 0.907,
+"score": 72.0,
+"reliable": true
+},
+{
+"firm": "Jefferies",
+"date": "2026-11-16",
+"target": 500.0,
+"w": 0.871,
+"score": 78.2,
+"reliable": true
+},
 {
 "firm": "Scotiabank",
 "date": "2026-11-05",
@@ -3025,14 +3249,6 @@
 "reliable": true
 },
 {
-"firm": "BTIG",
-"date": "2026-11-05",
-"target": 450.0,
-"w": 0.677,
-"score": 72.0,
-"reliable": true
-},
-{
 "firm": "UBS",
 "date": "2026-10-28",
 "target": 414.0,
@@ -3049,19 +3265,19 @@
 "reliable": true
 },
 {
+"firm": "StoneX",
+"date": "2026-11-19",
+"target": 469.0,
+"w": 0.583,
+"score": null,
+"reliable": false
+},
+{
 "firm": "Morgan Stanley",
 "date": "2026-10-13",
 "target": 400.0,
 "w": 0.532,
 "score": 80.7,
-"reliable": true
-},
-{
-"firm": "Jefferies",
-"date": "2026-10-08",
-"target": 375.0,
-"w": 0.478,
-"score": 78.2,
 "reliable": true
 }
 ]
@@ -3143,9 +3359,17 @@
 ]
 },
 "AVGO": {
-"w_target": 529.6,
-"n": 3,
+"w_target": 491.96,
+"n": 5,
 "firms": [
+{
+"firm": "Mizuho",
+"date": "2026-12-02",
+"target": 475.0,
+"w": 1.099,
+"score": 77.1,
+"reliable": true
+},
 {
 "firm": "DA Davidson",
 "date": "2026-10-27",
@@ -3169,12 +3393,20 @@
 "w": 0.58,
 "score": 70.9,
 "reliable": true
+},
+{
+"firm": "Rothschild & Co",
+"date": "2026-11-13",
+"target": 398.0,
+"w": 0.532,
+"score": 47.3,
+"reliable": false
 }
 ]
 },
 "AXP": {
-"w_target": 355.09,
-"n": 9,
+"w_target": 355.08,
+"n": 10,
 "firms": [
 {
 "firm": "UBS",
@@ -3183,6 +3415,14 @@
 "w": 0.722,
 "score": 80.4,
 "reliable": true
+},
+{
+"firm": "Rothschild & Co",
+"date": "2026-11-30",
+"target": 355.0,
+"w": 0.691,
+"score": 47.3,
+"reliable": false
 },
 {
 "firm": "Citigroup",
@@ -3251,9 +3491,25 @@
 ]
 },
 "BAC": {
-"w_target": 61.01,
-"n": 12,
+"w_target": 59.48,
+"n": 13,
 "firms": [
+{
+"firm": "Wells Fargo",
+"date": "2026-12-08",
+"target": 58.0,
+"w": 1.243,
+"score": 79.5,
+"reliable": true
+},
+{
+"firm": "Morgan Stanley",
+"date": "2026-12-04",
+"target": 58.0,
+"w": 1.186,
+"score": 80.7,
+"reliable": true
+},
 {
 "firm": "UBS",
 "date": "2026-11-02",
@@ -3269,6 +3525,14 @@
 "w": 0.702,
 "score": 81.9,
 "reliable": true
+},
+{
+"firm": "Rothschild & Co",
+"date": "2026-11-30",
+"target": 54.0,
+"w": 0.691,
+"score": 47.3,
+"reliable": false
 },
 {
 "firm": "Keefe, Bruyette & Woods",
@@ -3327,35 +3591,43 @@
 "reliable": true
 },
 {
-"firm": "Morgan Stanley",
-"date": "2026-10-15",
-"target": 61.0,
-"w": 0.549,
-"score": 80.7,
-"reliable": true
-},
-{
 "firm": "Barclays",
 "date": "2026-10-15",
 "target": 68.0,
 "w": 0.542,
 "score": 79.6,
 "reliable": true
-},
-{
-"firm": "Wells Fargo",
-"date": "2026-10-15",
-"target": 64.0,
-"w": 0.541,
-"score": 79.5,
-"reliable": true
 }
 ]
 },
 "BKNG": {
-"w_target": 212.31,
-"n": 17,
+"w_target": 208.83,
+"n": 19,
 "firms": [
+{
+"firm": "Guggenheim",
+"date": "2026-12-08",
+"target": 195.0,
+"w": 1.236,
+"score": 79.1,
+"reliable": true
+},
+{
+"firm": "Bernstein",
+"date": "2026-11-20",
+"target": 172.0,
+"w": 0.941,
+"score": 79.4,
+"reliable": true
+},
+{
+"firm": "BTIG",
+"date": "2026-11-24",
+"target": 250.0,
+"w": 0.907,
+"score": 72.0,
+"reliable": true
+},
 {
 "firm": "RBC Capital",
 "date": "2026-11-04",
@@ -3461,14 +3733,6 @@
 "reliable": true
 },
 {
-"firm": "BTIG",
-"date": "2026-11-04",
-"target": 250.0,
-"w": 0.667,
-"score": 72.0,
-"reliable": true
-},
-{
 "firm": "Rosenblatt",
 "date": "2026-11-04",
 "target": 210.0,
@@ -3495,9 +3759,17 @@
 ]
 },
 "BLK": {
-"w_target": 1366.78,
-"n": 9,
+"w_target": 1378.53,
+"n": 10,
 "firms": [
+{
+"firm": "Mizuho",
+"date": "2026-11-17",
+"target": 1450.0,
+"w": 0.872,
+"score": 77.1,
+"reliable": true
+},
 {
 "firm": "Evercore ISI Group",
 "date": "2026-11-06",
@@ -3573,9 +3845,17 @@
 ]
 },
 "BMY": {
-"w_target": 57.77,
-"n": 5,
+"w_target": 59.52,
+"n": 6,
 "firms": [
+{
+"firm": "RBC Capital",
+"date": "2026-11-23",
+"target": 64.0,
+"w": 1.02,
+"score": 82.2,
+"reliable": true
+},
 {
 "firm": "Morgan Stanley",
 "date": "2026-10-30",
@@ -3633,9 +3913,17 @@
 ]
 },
 "BSX": {
-"w_target": 49.0,
+"w_target": 49.09,
 "n": 15,
 "firms": [
+{
+"firm": "Citigroup",
+"date": "2026-12-09",
+"target": 47.0,
+"w": 1.295,
+"score": 81.6,
+"reliable": true
+},
 {
 "firm": "TD Cowen",
 "date": "2026-10-30",
@@ -3650,14 +3938,6 @@
 "target": 52.0,
 "w": 0.694,
 "score": 82.2,
-"reliable": true
-},
-{
-"firm": "Citigroup",
-"date": "2026-10-29",
-"target": 44.0,
-"w": 0.689,
-"score": 81.6,
 "reliable": true
 },
 {
@@ -3759,9 +4039,17 @@
 ]
 },
 "BX": {
-"w_target": 134.6,
-"n": 7,
+"w_target": 135.39,
+"n": 8,
 "firms": [
+{
+"firm": "Mizuho",
+"date": "2026-11-17",
+"target": 139.0,
+"w": 0.872,
+"score": 77.1,
+"reliable": true
+},
 {
 "firm": "JP Morgan",
 "date": "2026-10-23",
@@ -3821,9 +4109,49 @@
 ]
 },
 "C": {
-"w_target": 144.57,
-"n": 6,
+"w_target": 147.59,
+"n": 11,
 "firms": [
+{
+"firm": "Wells Fargo",
+"date": "2026-12-08",
+"target": 157.0,
+"w": 1.243,
+"score": 79.5,
+"reliable": true
+},
+{
+"firm": "Morgan Stanley",
+"date": "2026-12-04",
+"target": 154.0,
+"w": 1.186,
+"score": 80.7,
+"reliable": true
+},
+{
+"firm": "Baird",
+"date": "2026-12-03",
+"target": 145.0,
+"w": 1.177,
+"score": 81.3,
+"reliable": true
+},
+{
+"firm": "TD Cowen",
+"date": "2026-11-30",
+"target": 148.0,
+"w": 1.155,
+"score": 83.6,
+"reliable": true
+},
+{
+"firm": "Jefferies",
+"date": "2026-12-01",
+"target": 140.0,
+"w": 1.097,
+"score": 78.2,
+"reliable": true
+},
 {
 "firm": "JP Morgan",
 "date": "2026-10-30",
@@ -3833,12 +4161,12 @@
 "reliable": true
 },
 {
-"firm": "TD Cowen",
-"date": "2026-10-14",
-"target": 148.0,
-"w": 0.56,
-"score": 83.6,
-"reliable": true
+"firm": "Rothschild & Co",
+"date": "2026-11-30",
+"target": 150.0,
+"w": 0.691,
+"score": 47.3,
+"reliable": false
 },
 {
 "firm": "RBC Capital",
@@ -3875,9 +4203,17 @@
 ]
 },
 "CAT": {
-"w_target": 829.58,
+"w_target": 825.89,
 "n": 11,
 "firms": [
+{
+"firm": "DA Davidson",
+"date": "2026-11-18",
+"target": 685.0,
+"w": 0.901,
+"score": 78.4,
+"reliable": true
+},
 {
 "firm": "Evercore ISI Group",
 "date": "2026-11-10",
@@ -3900,14 +4236,6 @@
 "target": 722.0,
 "w": 0.705,
 "score": 82.2,
-"reliable": true
-},
-{
-"firm": "DA Davidson",
-"date": "2026-11-02",
-"target": 685.0,
-"w": 0.704,
-"score": 78.4,
 "reliable": true
 },
 {
@@ -3969,23 +4297,31 @@
 ]
 },
 "CB": {
-"w_target": 371.42,
+"w_target": 375.89,
 "n": 8,
 "firms": [
+{
+"firm": "Mizuho",
+"date": "2026-11-20",
+"target": 368.0,
+"w": 0.913,
+"score": 77.1,
+"reliable": true
+},
+{
+"firm": "Morgan Stanley",
+"date": "2026-11-16",
+"target": 380.0,
+"w": 0.899,
+"score": 80.7,
+"reliable": true
+},
 {
 "firm": "TD Cowen",
 "date": "2026-10-28",
 "target": 379.0,
 "w": 0.695,
 "score": 83.6,
-"reliable": true
-},
-{
-"firm": "Morgan Stanley",
-"date": "2026-10-27",
-"target": 360.0,
-"w": 0.661,
-"score": 80.7,
 "reliable": true
 },
 {
@@ -4021,14 +4357,6 @@
 "reliable": true
 },
 {
-"firm": "Mizuho",
-"date": "2026-10-22",
-"target": 350.0,
-"w": 0.584,
-"score": 77.1,
-"reliable": true
-},
-{
 "firm": "Keefe, Bruyette & Woods",
 "date": "2026-10-12",
 "target": 387.0,
@@ -4039,9 +4367,25 @@
 ]
 },
 "CME": {
-"w_target": 332.48,
-"n": 7,
+"w_target": 333.75,
+"n": 8,
 "firms": [
+{
+"firm": "RBC Capital",
+"date": "2026-12-08",
+"target": 330.0,
+"w": 1.285,
+"score": 82.2,
+"reliable": true
+},
+{
+"firm": "UBS",
+"date": "2026-12-04",
+"target": 330.0,
+"w": 1.182,
+"score": 80.4,
+"reliable": true
+},
 {
 "firm": "JP Morgan",
 "date": "2026-10-22",
@@ -4056,14 +4400,6 @@
 "target": 359.0,
 "w": 0.612,
 "score": 80.7,
-"reliable": true
-},
-{
-"firm": "UBS",
-"date": "2026-10-22",
-"target": 310.0,
-"w": 0.609,
-"score": 80.4,
 "reliable": true
 },
 {
@@ -4101,9 +4437,25 @@
 ]
 },
 "COIN": {
-"w_target": 192.79,
-"n": 19,
+"w_target": 185.96,
+"n": 20,
 "firms": [
+{
+"firm": "Wedbush",
+"date": "2026-11-25",
+"target": 127.0,
+"w": 1.007,
+"score": 78.7,
+"reliable": true
+},
+{
+"firm": "Goldman Sachs",
+"date": "2026-11-24",
+"target": 181.0,
+"w": 0.942,
+"score": 74.8,
+"reliable": true
+},
 {
 "firm": "Keefe, Bruyette & Woods",
 "date": "2026-11-03",
@@ -4185,14 +4537,6 @@
 "reliable": true
 },
 {
-"firm": "Goldman Sachs",
-"date": "2026-10-30",
-"target": 210.0,
-"w": 0.641,
-"score": 74.8,
-"reliable": true
-},
-{
 "firm": "Canaccord Genuity",
 "date": "2026-10-31",
 "target": 275.0,
@@ -4259,9 +4603,33 @@
 ]
 },
 "COP": {
-"w_target": 154.63,
-"n": 7,
+"w_target": 161.16,
+"n": 9,
 "firms": [
+{
+"firm": "Piper Sandler",
+"date": "2026-12-03",
+"target": 184.0,
+"w": 1.149,
+"score": 79.4,
+"reliable": true
+},
+{
+"firm": "Morgan Stanley",
+"date": "2026-11-18",
+"target": 160.0,
+"w": 0.927,
+"score": 80.7,
+"reliable": true
+},
+{
+"firm": "Barclays",
+"date": "2026-11-13",
+"target": 165.0,
+"w": 0.847,
+"score": 79.6,
+"reliable": true
+},
 {
 "firm": "Truist Securities",
 "date": "2026-11-09",
@@ -4295,14 +4663,6 @@
 "reliable": true
 },
 {
-"firm": "Morgan Stanley",
-"date": "2026-10-15",
-"target": 159.0,
-"w": 0.549,
-"score": 80.7,
-"reliable": true
-},
-{
 "firm": "Freedom Broker",
 "date": "2026-11-11",
 "target": 138.0,
@@ -4321,9 +4681,65 @@
 ]
 },
 "COST": {
-"w_target": 1078.37,
-"n": 14,
+"w_target": 1116.7,
+"n": 17,
 "firms": [
+{
+"firm": "Evercore ISI Group",
+"date": "2026-12-08",
+"target": 1170.0,
+"w": 1.279,
+"score": 81.8,
+"reliable": true
+},
+{
+"firm": "RBC Capital",
+"date": "2026-12-04",
+"target": 1003.0,
+"w": 1.208,
+"score": 82.2,
+"reliable": true
+},
+{
+"firm": "Truist Securities",
+"date": "2026-12-03",
+"target": 1027.0,
+"w": 1.207,
+"score": 83.4,
+"reliable": true
+},
+{
+"firm": "Baird",
+"date": "2026-12-03",
+"target": 1200.0,
+"w": 1.177,
+"score": 81.3,
+"reliable": true
+},
+{
+"firm": "Wells Fargo",
+"date": "2026-12-03",
+"target": 1050.0,
+"w": 1.151,
+"score": 79.5,
+"reliable": true
+},
+{
+"firm": "BTIG",
+"date": "2026-11-30",
+"target": 1275.0,
+"w": 0.995,
+"score": 72.0,
+"reliable": true
+},
+{
+"firm": "Mizuho",
+"date": "2026-11-17",
+"target": 1150.0,
+"w": 0.872,
+"score": 77.1,
+"reliable": true
+},
 {
 "firm": "Bernstein",
 "date": "2026-11-11",
@@ -4349,27 +4765,11 @@
 "reliable": true
 },
 {
-"firm": "RBC Capital",
-"date": "2026-10-09",
-"target": 1000.0,
-"w": 0.51,
-"score": 82.2,
-"reliable": true
-},
-{
 "firm": "Argus Research",
 "date": "2026-09-28",
 "target": 1230.0,
 "w": 0.43,
 "score": 82.2,
-"reliable": true
-},
-{
-"firm": "Truist Securities",
-"date": "2026-09-25",
-"target": 955.0,
-"w": 0.417,
-"score": 83.4,
 "reliable": true
 },
 {
@@ -4389,27 +4789,11 @@
 "reliable": true
 },
 {
-"firm": "Wells Fargo",
-"date": "2026-09-25",
-"target": 950.0,
-"w": 0.398,
-"score": 79.5,
-"reliable": true
-},
-{
 "firm": "DA Davidson",
 "date": "2026-09-25",
 "target": 1040.0,
 "w": 0.392,
 "score": 78.4,
-"reliable": true
-},
-{
-"firm": "Mizuho",
-"date": "2026-09-25",
-"target": 1065.0,
-"w": 0.385,
-"score": 77.1,
 "reliable": true
 },
 {
@@ -4439,45 +4823,261 @@
 ]
 },
 "CRDO": {
-"w_target": 271.66,
-"n": 2,
+"w_target": 190.47,
+"n": 8,
 "firms": [
 {
-"firm": "Rosenblatt",
-"date": "2026-10-15",
-"target": 235.0,
-"w": 0.482,
-"score": 70.9,
+"firm": "JP Morgan",
+"date": "2026-12-02",
+"target": 250.0,
+"w": 1.167,
+"score": 81.9,
+"reliable": true
+},
+{
+"firm": "B of A Securities",
+"date": "2026-12-02",
+"target": 140.0,
+"w": 1.156,
+"score": 81.1,
 "reliable": true
 },
 {
 "firm": "Stifel",
-"date": "2026-10-05",
-"target": 310.0,
-"w": 0.461,
+"date": "2026-12-02",
+"target": 200.0,
+"w": 1.127,
 "score": 79.1,
+"reliable": true
+},
+{
+"firm": "Susquehanna",
+"date": "2026-12-02",
+"target": 170.0,
+"w": 1.113,
+"score": 78.1,
+"reliable": true
+},
+{
+"firm": "Mizuho",
+"date": "2026-12-02",
+"target": 200.0,
+"w": 1.099,
+"score": 77.1,
+"reliable": true
+},
+{
+"firm": "Needham",
+"date": "2026-12-02",
+"target": 200.0,
+"w": 1.075,
+"score": 75.4,
+"reliable": true
+},
+{
+"firm": "Rosenblatt",
+"date": "2026-12-02",
+"target": 140.0,
+"w": 1.01,
+"score": 70.9,
+"reliable": true
+},
+{
+"firm": "Craig-Hallum",
+"date": "2026-12-02",
+"target": 225.0,
+"w": 0.902,
+"score": 63.3,
 "reliable": true
 }
 ]
 },
 "CRM": {
-"w_target": 277.74,
-"n": 3,
+"w_target": 234.75,
+"n": 24,
 "firms": [
+{
+"firm": "TD Cowen",
+"date": "2026-12-03",
+"target": 250.0,
+"w": 1.21,
+"score": 83.6,
+"reliable": true
+},
+{
+"firm": "Truist Securities",
+"date": "2026-12-03",
+"target": 240.0,
+"w": 1.207,
+"score": 83.4,
+"reliable": true
+},
+{
+"firm": "BMO Capital",
+"date": "2026-12-03",
+"target": 200.0,
+"w": 1.201,
+"score": 83.0,
+"reliable": true
+},
+{
+"firm": "RBC Capital",
+"date": "2026-12-03",
+"target": 200.0,
+"w": 1.19,
+"score": 82.2,
+"reliable": true
+},
+{
+"firm": "JP Morgan",
+"date": "2026-12-03",
+"target": 260.0,
+"w": 1.185,
+"score": 81.9,
+"reliable": true
+},
+{
+"firm": "Oppenheimer",
+"date": "2026-12-03",
+"target": 225.0,
+"w": 1.177,
+"score": 81.3,
+"reliable": true
+},
+{
+"firm": "Baird",
+"date": "2026-12-03",
+"target": 220.0,
+"w": 1.177,
+"score": 81.3,
+"reliable": true
+},
+{
+"firm": "UBS",
+"date": "2026-12-03",
+"target": 222.0,
+"w": 1.164,
+"score": 80.4,
+"reliable": true
+},
+{
+"firm": "Barclays",
+"date": "2026-12-03",
+"target": 237.0,
+"w": 1.152,
+"score": 79.6,
+"reliable": true
+},
+{
+"firm": "Wells Fargo",
+"date": "2026-12-03",
+"target": 200.0,
+"w": 1.151,
+"score": 79.5,
+"reliable": true
+},
+{
+"firm": "Bernstein",
+"date": "2026-12-03",
+"target": 174.0,
+"w": 1.149,
+"score": 79.4,
+"reliable": true
+},
+{
+"firm": "Piper Sandler",
+"date": "2026-12-03",
+"target": 230.0,
+"w": 1.149,
+"score": 79.4,
+"reliable": true
+},
+{
+"firm": "Deutsche Bank",
+"date": "2026-12-03",
+"target": 265.0,
+"w": 1.146,
+"score": 79.2,
+"reliable": true
+},
+{
+"firm": "Stifel",
+"date": "2026-12-03",
+"target": 260.0,
+"w": 1.145,
+"score": 79.1,
+"reliable": true
+},
+{
+"firm": "Guggenheim",
+"date": "2026-12-03",
+"target": 300.0,
+"w": 1.145,
+"score": 79.1,
+"reliable": true
+},
+{
+"firm": "Jefferies",
+"date": "2026-12-03",
+"target": 230.0,
+"w": 1.132,
+"score": 78.2,
+"reliable": true
+},
+{
+"firm": "Mizuho",
+"date": "2026-12-03",
+"target": 240.0,
+"w": 1.116,
+"score": 77.1,
+"reliable": true
+},
+{
+"firm": "Macquarie",
+"date": "2026-12-03",
+"target": 185.0,
+"w": 1.113,
+"score": 76.9,
+"reliable": true
+},
+{
+"firm": "Needham",
+"date": "2026-12-03",
+"target": 250.0,
+"w": 1.091,
+"score": 75.4,
+"reliable": true
+},
+{
+"firm": "Cantor Fitzgerald",
+"date": "2026-12-03",
+"target": 300.0,
+"w": 1.081,
+"score": 74.7,
+"reliable": true
+},
+{
+"firm": "BTIG",
+"date": "2026-12-03",
+"target": 250.0,
+"w": 1.042,
+"score": 72.0,
+"reliable": true
+},
+{
+"firm": "Citigroup",
+"date": "2026-11-23",
+"target": 198.0,
+"w": 1.012,
+"score": 81.6,
+"reliable": true
+},
 {
 "firm": "DA Davidson",
 "date": "2026-10-21",
 "target": 250.0,
 "w": 0.585,
 "score": 78.4,
-"reliable": true
-},
-{
-"firm": "Cantor Fitzgerald",
-"date": "2026-10-21",
-"target": 300.0,
-"w": 0.557,
-"score": 74.7,
 "reliable": true
 },
 {
@@ -4491,15 +5091,151 @@
 ]
 },
 "CRWD": {
-"w_target": 277.45,
-"n": 13,
+"w_target": 268.92,
+"n": 25,
 "firms": [
 {
+"firm": "Wedbush",
+"date": "2026-12-08",
+"target": 300.0,
+"w": 1.23,
+"score": 78.7,
+"reliable": true
+},
+{
+"firm": "Mizuho",
+"date": "2026-12-07",
+"target": 300.0,
+"w": 1.187,
+"score": 77.1,
+"reliable": true
+},
+{
+"firm": "Keybanc",
+"date": "2026-12-04",
+"target": 290.0,
+"w": 1.151,
+"score": 78.3,
+"reliable": true
+},
+{
+"firm": "TD Cowen",
+"date": "2026-11-23",
+"target": 280.0,
+"w": 1.037,
+"score": 83.6,
+"reliable": true
+},
+{
+"firm": "Argus Research",
+"date": "2026-11-24",
+"target": 350.0,
+"w": 1.036,
+"score": 82.2,
+"reliable": true
+},
+{
+"firm": "RBC Capital",
+"date": "2026-11-24",
+"target": 260.0,
+"w": 1.036,
+"score": 82.2,
+"reliable": true
+},
+{
+"firm": "Baird",
+"date": "2026-11-24",
+"target": 245.0,
+"w": 1.024,
+"score": 81.3,
+"reliable": true
+},
+{
+"firm": "JP Morgan",
+"date": "2026-11-23",
+"target": 240.0,
+"w": 1.016,
+"score": 81.9,
+"reliable": true
+},
+{
+"firm": "Wells Fargo",
+"date": "2026-11-24",
+"target": 265.0,
+"w": 1.002,
+"score": 79.5,
+"reliable": true
+},
+{
 "firm": "Bernstein",
-"date": "2026-11-09",
-"target": 177.0,
-"w": 0.794,
+"date": "2026-11-24",
+"target": 174.0,
+"w": 1.0,
 "score": 79.4,
+"reliable": true
+},
+{
+"firm": "Stifel",
+"date": "2026-11-24",
+"target": 245.0,
+"w": 0.997,
+"score": 79.1,
+"reliable": true
+},
+{
+"firm": "Guggenheim",
+"date": "2026-11-24",
+"target": 280.0,
+"w": 0.997,
+"score": 79.1,
+"reliable": true
+},
+{
+"firm": "Barclays",
+"date": "2026-11-23",
+"target": 265.0,
+"w": 0.988,
+"score": 79.6,
+"reliable": true
+},
+{
+"firm": "DA Davidson",
+"date": "2026-11-23",
+"target": 245.0,
+"w": 0.973,
+"score": 78.4,
+"reliable": true
+},
+{
+"firm": "Needham",
+"date": "2026-11-23",
+"target": 260.0,
+"w": 0.935,
+"score": 75.4,
+"reliable": true
+},
+{
+"firm": "BTIG",
+"date": "2026-11-24",
+"target": 239.0,
+"w": 0.907,
+"score": 72.0,
+"reliable": true
+},
+{
+"firm": "Rosenblatt",
+"date": "2026-11-24",
+"target": 275.0,
+"w": 0.893,
+"score": 70.9,
+"reliable": true
+},
+{
+"firm": "Cantor Fitzgerald",
+"date": "2026-11-16",
+"target": 275.0,
+"w": 0.832,
+"score": 74.7,
 "reliable": true
 },
 {
@@ -4511,12 +5247,20 @@
 "reliable": true
 },
 {
-"firm": "Mizuho",
-"date": "2026-10-22",
-"target": 275.0,
-"w": 0.584,
-"score": 77.1,
-"reliable": true
+"firm": "StoneX",
+"date": "2026-11-24",
+"target": 250.0,
+"w": 0.63,
+"score": null,
+"reliable": false
+},
+{
+"firm": "Citizens",
+"date": "2026-11-24",
+"target": 260.0,
+"w": 0.63,
+"score": null,
+"reliable": false
 },
 {
 "firm": "Citigroup",
@@ -4527,51 +5271,11 @@
 "reliable": true
 },
 {
-"firm": "Keybanc",
-"date": "2026-10-16",
-"target": 265.0,
-"w": 0.541,
-"score": 78.3,
-"reliable": true
-},
-{
-"firm": "Wells Fargo",
-"date": "2026-10-13",
-"target": 300.0,
-"w": 0.525,
-"score": 79.5,
-"reliable": true
-},
-{
 "firm": "BMO Capital",
 "date": "2026-10-08",
 "target": 295.0,
 "w": 0.507,
 "score": 83.0,
-"reliable": true
-},
-{
-"firm": "BTIG",
-"date": "2026-10-14",
-"target": 312.0,
-"w": 0.482,
-"score": 72.0,
-"reliable": true
-},
-{
-"firm": "Needham",
-"date": "2026-10-09",
-"target": 310.0,
-"w": 0.468,
-"score": 75.4,
-"reliable": true
-},
-{
-"firm": "TD Cowen",
-"date": "2026-10-02",
-"target": 280.0,
-"w": 0.466,
-"score": 83.6,
 "reliable": true
 },
 {
@@ -4589,21 +5293,77 @@
 "w": 0.305,
 "score": null,
 "reliable": false
-},
-{
-"firm": "StoneX",
-"date": "2026-10-06",
-"target": 325.0,
-"w": 0.296,
-"score": null,
-"reliable": false
 }
 ]
 },
 "CSCO": {
-"w_target": 116.39,
-"n": 2,
+"w_target": 124.05,
+"n": 10,
 "firms": [
+{
+"firm": "Evercore ISI Group",
+"date": "2026-11-24",
+"target": 130.0,
+"w": 1.031,
+"score": 81.8,
+"reliable": true
+},
+{
+"firm": "HSBC",
+"date": "2026-11-17",
+"target": 133.0,
+"w": 0.938,
+"score": 82.9,
+"reliable": true
+},
+{
+"firm": "Truist Securities",
+"date": "2026-11-13",
+"target": 127.0,
+"w": 0.887,
+"score": 83.4,
+"reliable": true
+},
+{
+"firm": "Citigroup",
+"date": "2026-11-13",
+"target": 120.0,
+"w": 0.868,
+"score": 81.6,
+"reliable": true
+},
+{
+"firm": "Barclays",
+"date": "2026-11-13",
+"target": 109.0,
+"w": 0.847,
+"score": 79.6,
+"reliable": true
+},
+{
+"firm": "Wells Fargo",
+"date": "2026-11-13",
+"target": 130.0,
+"w": 0.846,
+"score": 79.5,
+"reliable": true
+},
+{
+"firm": "Piper Sandler",
+"date": "2026-11-13",
+"target": 112.0,
+"w": 0.844,
+"score": 79.4,
+"reliable": true
+},
+{
+"firm": "Rosenblatt",
+"date": "2026-11-20",
+"target": 140.0,
+"w": 0.84,
+"score": 70.9,
+"reliable": true
+},
 {
 "firm": "Morgan Stanley",
 "date": "2026-11-05",
@@ -4623,9 +5383,33 @@
 ]
 },
 "CVX": {
-"w_target": 243.52,
-"n": 9,
+"w_target": 247.92,
+"n": 10,
 "firms": [
+{
+"firm": "Wells Fargo",
+"date": "2026-12-04",
+"target": 266.0,
+"w": 1.168,
+"score": 79.5,
+"reliable": true
+},
+{
+"firm": "Piper Sandler",
+"date": "2026-12-03",
+"target": 262.0,
+"w": 1.149,
+"score": 79.4,
+"reliable": true
+},
+{
+"firm": "Barclays",
+"date": "2026-11-13",
+"target": 248.0,
+"w": 0.847,
+"score": 79.6,
+"reliable": true
+},
 {
 "firm": "Bernstein",
 "date": "2026-11-12",
@@ -4656,22 +5440,6 @@
 "target": 265.0,
 "w": 0.722,
 "score": 80.4,
-"reliable": true
-},
-{
-"firm": "Barclays",
-"date": "2026-11-02",
-"target": 244.0,
-"w": 0.715,
-"score": 79.6,
-"reliable": true
-},
-{
-"firm": "Wells Fargo",
-"date": "2026-11-02",
-"target": 268.0,
-"w": 0.714,
-"score": 79.5,
 "reliable": true
 },
 {
@@ -4867,23 +5635,135 @@
 ]
 },
 "DE": {
-"w_target": 625.0,
-"n": 1,
+"w_target": 750.83,
+"n": 3,
 "firms": [
 {
 "firm": "JP Morgan",
-"date": "2026-10-08",
-"target": 625.0,
-"w": 0.5,
+"date": "2026-11-30",
+"target": 640.0,
+"w": 1.132,
 "score": 81.9,
+"reliable": true
+},
+{
+"firm": "Evercore ISI Group",
+"date": "2026-11-30",
+"target": 853.0,
+"w": 1.13,
+"score": 81.8,
+"reliable": true
+},
+{
+"firm": "DA Davidson",
+"date": "2026-11-30",
+"target": 760.0,
+"w": 1.083,
+"score": 78.4,
 "reliable": true
 }
 ]
 },
 "DELL": {
-"w_target": 590.76,
-"n": 3,
+"w_target": 482.43,
+"n": 13,
 "firms": [
+{
+"firm": "Morgan Stanley",
+"date": "2026-12-07",
+"target": 435.0,
+"w": 1.242,
+"score": 80.7,
+"reliable": true
+},
+{
+"firm": "TD Cowen",
+"date": "2026-11-25",
+"target": 325.0,
+"w": 1.07,
+"score": 83.6,
+"reliable": true
+},
+{
+"firm": "RBC Capital",
+"date": "2026-11-25",
+"target": 550.0,
+"w": 1.052,
+"score": 82.2,
+"reliable": true
+},
+{
+"firm": "B of A Securities",
+"date": "2026-11-25",
+"target": 500.0,
+"w": 1.038,
+"score": 81.1,
+"reliable": true
+},
+{
+"firm": "Evercore ISI Group",
+"date": "2026-11-24",
+"target": 400.0,
+"w": 1.031,
+"score": 81.8,
+"reliable": true
+},
+{
+"firm": "Raymond James",
+"date": "2026-11-25",
+"target": 570.0,
+"w": 1.027,
+"score": 80.3,
+"reliable": true
+},
+{
+"firm": "Wells Fargo",
+"date": "2026-11-25",
+"target": 400.0,
+"w": 1.017,
+"score": 79.5,
+"reliable": true
+},
+{
+"firm": "Bernstein",
+"date": "2026-11-25",
+"target": 580.0,
+"w": 1.016,
+"score": 79.4,
+"reliable": true
+},
+{
+"firm": "Piper Sandler",
+"date": "2026-11-25",
+"target": 555.0,
+"w": 1.016,
+"score": 79.4,
+"reliable": true
+},
+{
+"firm": "Deutsche Bank",
+"date": "2026-11-25",
+"target": 400.0,
+"w": 1.013,
+"score": 79.2,
+"reliable": true
+},
+{
+"firm": "Mizuho",
+"date": "2026-11-25",
+"target": 500.0,
+"w": 0.986,
+"score": 77.1,
+"reliable": true
+},
+{
+"firm": "Citigroup",
+"date": "2026-11-16",
+"target": 550.0,
+"w": 0.909,
+"score": 81.6,
+"reliable": true
+},
 {
 "firm": "Barclays",
 "date": "2026-10-14",
@@ -4891,29 +5771,77 @@
 "w": 0.533,
 "score": 79.6,
 "reliable": true
-},
-{
-"firm": "Mizuho",
-"date": "2026-10-06",
-"target": 650.0,
-"w": 0.457,
-"score": 77.1,
-"reliable": true
-},
-{
-"firm": "TD Cowen",
-"date": "2026-09-29",
-"target": 550.0,
-"w": 0.445,
-"score": 83.6,
-"reliable": true
 }
 ]
 },
 "DIS": {
-"w_target": 126.87,
-"n": 4,
+"w_target": 136.49,
+"n": 10,
 "firms": [
+{
+"firm": "Morgan Stanley",
+"date": "2026-11-19",
+"target": 138.0,
+"w": 0.941,
+"score": 80.7,
+"reliable": true
+},
+{
+"firm": "JP Morgan",
+"date": "2026-11-18",
+"target": 140.0,
+"w": 0.941,
+"score": 81.9,
+"reliable": true
+},
+{
+"firm": "B of A Securities",
+"date": "2026-11-18",
+"target": 135.0,
+"w": 0.932,
+"score": 81.1,
+"reliable": true
+},
+{
+"firm": "Barclays",
+"date": "2026-11-18",
+"target": 135.0,
+"w": 0.914,
+"score": 79.6,
+"reliable": true
+},
+{
+"firm": "Wells Fargo",
+"date": "2026-11-18",
+"target": 140.0,
+"w": 0.913,
+"score": 79.5,
+"reliable": true
+},
+{
+"firm": "Guggenheim",
+"date": "2026-11-18",
+"target": 135.0,
+"w": 0.909,
+"score": 79.1,
+"reliable": true
+},
+{
+"firm": "Needham",
+"date": "2026-11-18",
+"target": 135.0,
+"w": 0.866,
+"score": 75.4,
+"reliable": true
+},
+{
+"firm": "Rosenblatt",
+"date": "2026-11-18",
+"target": 141.0,
+"w": 0.814,
+"score": 70.9,
+"reliable": true
+},
 {
 "firm": "Citigroup",
 "date": "2026-10-16",
@@ -4923,57 +5851,57 @@
 "reliable": true
 },
 {
-"firm": "Needham",
-"date": "2026-10-09",
-"target": 125.0,
-"w": 0.468,
-"score": 75.4,
-"reliable": true
-},
-{
 "firm": "Raymond James",
 "date": "2026-10-05",
 "target": 119.0,
 "w": 0.468,
 "score": 80.3,
 "reliable": true
-},
-{
-"firm": "Guggenheim",
-"date": "2026-09-28",
-"target": 120.0,
-"w": 0.414,
-"score": 79.1,
-"reliable": true
 }
 ]
 },
 "DUK": {
-"w_target": 127.11,
-"n": 6,
+"w_target": 134.93,
+"n": 8,
 "firms": [
+{
+"firm": "Truist Securities",
+"date": "2026-11-25",
+"target": 142.0,
+"w": 1.067,
+"score": 83.4,
+"reliable": true
+},
+{
+"firm": "Morgan Stanley",
+"date": "2026-11-23",
+"target": 138.0,
+"w": 1.001,
+"score": 80.7,
+"reliable": true
+},
+{
+"firm": "BMO Capital",
+"date": "2026-11-19",
+"target": 138.0,
+"w": 0.968,
+"score": 83.0,
+"reliable": true
+},
+{
+"firm": "Evercore ISI Group",
+"date": "2026-11-16",
+"target": 141.0,
+"w": 0.911,
+"score": 81.8,
+"reliable": true
+},
 {
 "firm": "HSBC",
 "date": "2026-10-22",
 "target": 123.0,
 "w": 0.628,
 "score": 82.9,
-"reliable": true
-},
-{
-"firm": "Morgan Stanley",
-"date": "2026-10-21",
-"target": 128.0,
-"w": 0.602,
-"score": 80.7,
-"reliable": true
-},
-{
-"firm": "Truist Securities",
-"date": "2026-10-12",
-"target": 130.0,
-"w": 0.542,
-"score": 83.4,
 "reliable": true
 },
 {
@@ -5003,9 +5931,17 @@
 ]
 },
 "ELV": {
-"w_target": 472.27,
-"n": 8,
+"w_target": 478.31,
+"n": 9,
 "firms": [
+{
+"firm": "Argus Research",
+"date": "2026-11-18",
+"target": 510.0,
+"w": 0.944,
+"score": 82.2,
+"reliable": true
+},
 {
 "firm": "Wells Fargo",
 "date": "2026-10-27",
@@ -5073,9 +6009,33 @@
 ]
 },
 "ETN": {
-"w_target": 490.17,
-"n": 4,
+"w_target": 444.58,
+"n": 7,
 "firms": [
+{
+"firm": "JP Morgan",
+"date": "2026-12-07",
+"target": 382.0,
+"w": 1.261,
+"score": 81.9,
+"reliable": true
+},
+{
+"firm": "BMO Capital",
+"date": "2026-12-04",
+"target": 460.0,
+"w": 1.22,
+"score": 83.0,
+"reliable": true
+},
+{
+"firm": "Baird",
+"date": "2026-11-23",
+"target": 375.0,
+"w": 1.009,
+"score": 81.3,
+"reliable": true
+},
 {
 "firm": "Evercore ISI Group",
 "date": "2026-11-10",
@@ -5111,9 +6071,41 @@
 ]
 },
 "FISV": {
-"w_target": 64.46,
-"n": 14,
+"w_target": 66.85,
+"n": 17,
 "firms": [
+{
+"firm": "Piper Sandler",
+"date": "2026-12-08",
+"target": 59.0,
+"w": 1.241,
+"score": 79.4,
+"reliable": true
+},
+{
+"firm": "Cantor Fitzgerald",
+"date": "2026-12-04",
+"target": 57.0,
+"w": 1.098,
+"score": 74.7,
+"reliable": true
+},
+{
+"firm": "Tigress Financial",
+"date": "2026-11-24",
+"target": 95.0,
+"w": 0.999,
+"score": 79.3,
+"reliable": true
+},
+{
+"firm": "Baird",
+"date": "2026-11-16",
+"target": 85.0,
+"w": 0.906,
+"score": 81.3,
+"reliable": true
+},
 {
 "firm": "Truist Securities",
 "date": "2026-11-10",
@@ -5179,14 +6171,6 @@
 "reliable": true
 },
 {
-"firm": "Cantor Fitzgerald",
-"date": "2026-11-09",
-"target": 65.0,
-"w": 0.747,
-"score": 74.7,
-"reliable": true
-},
-{
 "firm": "Morgan Stanley",
 "date": "2026-11-04",
 "target": 61.0,
@@ -5229,9 +6213,17 @@
 ]
 },
 "GE": {
-"w_target": 370.87,
-"n": 7,
+"w_target": 375.73,
+"n": 8,
 "firms": [
+{
+"firm": "Evercore ISI Group",
+"date": "2026-12-09",
+"target": 390.0,
+"w": 1.298,
+"score": 81.8,
+"reliable": true
+},
 {
 "firm": "RBC Capital",
 "date": "2026-10-21",
@@ -5291,9 +6283,33 @@
 ]
 },
 "GILD": {
-"w_target": 181.67,
-"n": 12,
+"w_target": 180.23,
+"n": 14,
 "firms": [
+{
+"firm": "Wells Fargo",
+"date": "2026-12-02",
+"target": 190.0,
+"w": 1.133,
+"score": 79.5,
+"reliable": true
+},
+{
+"firm": "Mizuho",
+"date": "2026-11-23",
+"target": 182.0,
+"w": 0.957,
+"score": 77.1,
+"reliable": true
+},
+{
+"firm": "Barclays",
+"date": "2026-11-16",
+"target": 160.0,
+"w": 0.887,
+"score": 79.6,
+"reliable": true
+},
 {
 "firm": "TD Cowen",
 "date": "2026-10-30",
@@ -5356,14 +6372,6 @@
 "target": 183.0,
 "w": 0.692,
 "score": 80.7,
-"reliable": true
-},
-{
-"firm": "Wells Fargo",
-"date": "2026-10-30",
-"target": 190.0,
-"w": 0.682,
-"score": 79.5,
 "reliable": true
 },
 {
@@ -5559,14 +6567,22 @@
 ]
 },
 "GS": {
-"w_target": 1026.49,
+"w_target": 1011.61,
 "n": 11,
 "firms": [
 {
+"firm": "Wells Fargo",
+"date": "2026-12-08",
+"target": 990.0,
+"w": 1.243,
+"score": 79.5,
+"reliable": true
+},
+{
 "firm": "UBS",
-"date": "2026-11-02",
-"target": 1000.0,
-"w": 0.722,
+"date": "2026-11-30",
+"target": 1010.0,
+"w": 1.111,
 "score": 80.4,
 "reliable": true
 },
@@ -5635,14 +6651,6 @@
 "reliable": true
 },
 {
-"firm": "Wells Fargo",
-"date": "2026-09-25",
-"target": 1175.0,
-"w": 0.398,
-"score": 79.5,
-"reliable": true
-},
-{
 "firm": "Freedom Broker",
 "date": "2026-10-23",
 "target": 1100.0,
@@ -5653,9 +6661,97 @@
 ]
 },
 "HD": {
-"w_target": 362.7,
-"n": 3,
+"w_target": 382.27,
+"n": 12,
 "firms": [
+{
+"firm": "TD Cowen",
+"date": "2026-12-04",
+"target": 420.0,
+"w": 1.229,
+"score": 83.6,
+"reliable": true
+},
+{
+"firm": "Stifel",
+"date": "2026-11-30",
+"target": 320.0,
+"w": 1.093,
+"score": 79.1,
+"reliable": true
+},
+{
+"firm": "Telsey Advisory Group",
+"date": "2026-11-18",
+"target": 400.0,
+"w": 0.995,
+"score": 86.6,
+"reliable": true
+},
+{
+"firm": "Guggenheim",
+"date": "2026-11-23",
+"target": 400.0,
+"w": 0.981,
+"score": 79.1,
+"reliable": true
+},
+{
+"firm": "Truist Securities",
+"date": "2026-11-18",
+"target": 376.0,
+"w": 0.958,
+"score": 83.4,
+"reliable": true
+},
+{
+"firm": "RBC Capital",
+"date": "2026-11-18",
+"target": 334.0,
+"w": 0.944,
+"score": 82.2,
+"reliable": true
+},
+{
+"firm": "Evercore ISI Group",
+"date": "2026-11-18",
+"target": 385.0,
+"w": 0.94,
+"score": 81.8,
+"reliable": true
+},
+{
+"firm": "UBS",
+"date": "2026-11-18",
+"target": 417.0,
+"w": 0.924,
+"score": 80.4,
+"reliable": true
+},
+{
+"firm": "Bernstein",
+"date": "2026-11-18",
+"target": 360.0,
+"w": 0.912,
+"score": 79.4,
+"reliable": true
+},
+{
+"firm": "DA Davidson",
+"date": "2026-11-18",
+"target": 390.0,
+"w": 0.901,
+"score": 78.4,
+"reliable": true
+},
+{
+"firm": "Mizuho",
+"date": "2026-11-18",
+"target": 385.0,
+"w": 0.886,
+"score": 77.1,
+"reliable": true
+},
 {
 "firm": "JP Morgan",
 "date": "2026-11-09",
@@ -5663,43 +6759,43 @@
 "w": 0.819,
 "score": 81.9,
 "reliable": true
-},
-{
-"firm": "Bernstein",
-"date": "2026-11-10",
-"target": 357.0,
-"w": 0.806,
-"score": 79.4,
-"reliable": true
-},
-{
-"firm": "Stifel",
-"date": "2026-10-26",
-"target": 322.0,
-"w": 0.638,
-"score": 79.1,
-"reliable": true
 }
 ]
 },
 "HON": {
-"w_target": 257.9,
-"n": 6,
+"w_target": 263.08,
+"n": 8,
 "firms": [
+{
+"firm": "JP Morgan",
+"date": "2026-12-07",
+"target": 260.0,
+"w": 1.261,
+"score": 81.9,
+"reliable": true
+},
+{
+"firm": "BMO Capital",
+"date": "2026-12-04",
+"target": 278.0,
+"w": 1.22,
+"score": 83.0,
+"reliable": true
+},
+{
+"firm": "Deutsche Bank",
+"date": "2026-12-03",
+"target": 254.0,
+"w": 1.146,
+"score": 79.2,
+"reliable": true
+},
 {
 "firm": "RBC Capital",
 "date": "2026-10-23",
 "target": 269.0,
 "w": 0.633,
 "score": 82.2,
-"reliable": true
-},
-{
-"firm": "JP Morgan",
-"date": "2026-10-23",
-"target": 241.0,
-"w": 0.63,
-"score": 81.9,
 "reliable": true
 },
 {
@@ -5737,9 +6833,57 @@
 ]
 },
 "HOOD": {
-"w_target": 127.97,
-"n": 17,
+"w_target": 115.74,
+"n": 20,
 "firms": [
+{
+"firm": "Piper Sandler",
+"date": "2026-12-09",
+"target": 110.0,
+"w": 1.26,
+"score": 79.4,
+"reliable": true
+},
+{
+"firm": "Needham",
+"date": "2026-12-04",
+"target": 105.0,
+"w": 1.108,
+"score": 75.4,
+"reliable": true
+},
+{
+"firm": "Wedbush",
+"date": "2026-11-25",
+"target": 80.0,
+"w": 1.007,
+"score": 78.7,
+"reliable": true
+},
+{
+"firm": "Evercore ISI Group",
+"date": "2026-11-17",
+"target": 100.0,
+"w": 0.925,
+"score": 81.8,
+"reliable": true
+},
+{
+"firm": "Goldman Sachs",
+"date": "2026-11-13",
+"target": 115.0,
+"w": 0.796,
+"score": 74.8,
+"reliable": true
+},
+{
+"firm": "Rothschild & Co",
+"date": "2026-12-08",
+"target": 70.0,
+"w": 0.782,
+"score": 47.3,
+"reliable": false
+},
 {
 "firm": "Truist Securities",
 "date": "2026-10-30",
@@ -5797,22 +6941,6 @@
 "reliable": true
 },
 {
-"firm": "Needham",
-"date": "2026-10-28",
-"target": 116.0,
-"w": 0.627,
-"score": 75.4,
-"reliable": true
-},
-{
-"firm": "Goldman Sachs",
-"date": "2026-10-28",
-"target": 128.0,
-"w": 0.622,
-"score": 74.8,
-"reliable": true
-},
-{
 "firm": "BTIG",
 "date": "2026-10-28",
 "target": 135.0,
@@ -5826,14 +6954,6 @@
 "target": 135.0,
 "w": 0.589,
 "score": 70.9,
-"reliable": true
-},
-{
-"firm": "Evercore ISI Group",
-"date": "2026-10-12",
-"target": 130.0,
-"w": 0.531,
-"score": 81.8,
 "reliable": true
 },
 {
@@ -5879,23 +6999,39 @@
 ]
 },
 "IBM": {
-"w_target": 261.95,
-"n": 12,
+"w_target": 263.59,
+"n": 13,
 "firms": [
+{
+"firm": "RBC Capital",
+"date": "2026-12-08",
+"target": 300.0,
+"w": 1.285,
+"score": 82.2,
+"reliable": true
+},
+{
+"firm": "Morgan Stanley",
+"date": "2026-12-07",
+"target": 217.0,
+"w": 1.242,
+"score": 80.7,
+"reliable": true
+},
+{
+"firm": "Wedbush",
+"date": "2026-11-25",
+"target": 276.0,
+"w": 1.007,
+"score": 78.7,
+"reliable": true
+},
 {
 "firm": "BMO Capital",
 "date": "2026-10-22",
 "target": 265.0,
 "w": 0.629,
 "score": 83.0,
-"reliable": true
-},
-{
-"firm": "RBC Capital",
-"date": "2026-10-22",
-"target": 270.0,
-"w": 0.623,
-"score": 82.2,
 "reliable": true
 },
 {
@@ -5920,14 +7056,6 @@
 "target": 260.0,
 "w": 0.616,
 "score": 81.3,
-"reliable": true
-},
-{
-"firm": "Morgan Stanley",
-"date": "2026-10-22",
-"target": 240.0,
-"w": 0.612,
-"score": 80.7,
 "reliable": true
 },
 {
@@ -5981,9 +7109,33 @@
 ]
 },
 "ICE": {
-"w_target": 183.34,
-"n": 6,
+"w_target": 193.25,
+"n": 9,
 "firms": [
+{
+"firm": "RBC Capital",
+"date": "2026-12-08",
+"target": 208.0,
+"w": 1.285,
+"score": 82.2,
+"reliable": true
+},
+{
+"firm": "UBS",
+"date": "2026-12-04",
+"target": 205.0,
+"w": 1.182,
+"score": 80.4,
+"reliable": true
+},
+{
+"firm": "Argus Research",
+"date": "2026-11-16",
+"target": 198.0,
+"w": 0.916,
+"score": 82.2,
+"reliable": true
+},
 {
 "firm": "Keefe, Bruyette & Woods",
 "date": "2026-10-30",
@@ -6209,31 +7361,127 @@
 ]
 },
 "INTU": {
-"w_target": 362.38,
-"n": 2,
+"w_target": 349.45,
+"n": 13,
 "firms": [
 {
+"firm": "Susquehanna",
+"date": "2026-11-30",
+"target": 395.0,
+"w": 1.079,
+"score": 78.1,
+"reliable": true
+},
+{
+"firm": "Citigroup",
+"date": "2026-11-23",
+"target": 343.0,
+"w": 1.012,
+"score": 81.6,
+"reliable": true
+},
+{
 "firm": "TD Cowen",
-"date": "2026-11-09",
+"date": "2026-11-20",
 "target": 350.0,
-"w": 0.836,
+"w": 0.99,
 "score": 83.6,
 "reliable": true
 },
 {
+"firm": "BMO Capital",
+"date": "2026-11-20",
+"target": 375.0,
+"w": 0.983,
+"score": 83.0,
+"reliable": true
+},
+{
 "firm": "RBC Capital",
-"date": "2026-10-02",
-"target": 385.0,
-"w": 0.458,
+"date": "2026-11-20",
+"target": 330.0,
+"w": 0.974,
 "score": 82.2,
+"reliable": true
+},
+{
+"firm": "JP Morgan",
+"date": "2026-11-20",
+"target": 321.0,
+"w": 0.97,
+"score": 81.9,
+"reliable": true
+},
+{
+"firm": "Mizuho",
+"date": "2026-11-23",
+"target": 380.0,
+"w": 0.957,
+"score": 77.1,
+"reliable": true
+},
+{
+"firm": "Morgan Stanley",
+"date": "2026-11-20",
+"target": 310.0,
+"w": 0.956,
+"score": 80.7,
+"reliable": true
+},
+{
+"firm": "UBS",
+"date": "2026-11-20",
+"target": 315.0,
+"w": 0.952,
+"score": 80.4,
+"reliable": true
+},
+{
+"firm": "Barclays",
+"date": "2026-11-20",
+"target": 385.0,
+"w": 0.943,
+"score": 79.6,
+"reliable": true
+},
+{
+"firm": "Wells Fargo",
+"date": "2026-11-20",
+"target": 320.0,
+"w": 0.942,
+"score": 79.5,
+"reliable": true
+},
+{
+"firm": "Piper Sandler",
+"date": "2026-11-20",
+"target": 270.0,
+"w": 0.941,
+"score": 79.4,
+"reliable": true
+},
+{
+"firm": "Jefferies",
+"date": "2026-11-20",
+"target": 445.0,
+"w": 0.926,
+"score": 78.2,
 "reliable": true
 }
 ]
 },
 "ISRG": {
-"w_target": 478.52,
+"w_target": 485.55,
 "n": 10,
 "firms": [
+{
+"firm": "BTIG",
+"date": "2026-11-20",
+"target": 513.0,
+"w": 0.853,
+"score": 72.0,
+"reliable": true
+},
 {
 "firm": "TD Cowen",
 "date": "2026-10-21",
@@ -6299,14 +7547,6 @@
 "reliable": true
 },
 {
-"firm": "BTIG",
-"date": "2026-10-21",
-"target": 454.0,
-"w": 0.537,
-"score": 72.0,
-"reliable": true
-},
-{
 "firm": "Leerink Partners",
 "date": "2026-10-21",
 "target": 503.0,
@@ -6317,23 +7557,31 @@
 ]
 },
 "JNJ": {
-"w_target": 287.18,
+"w_target": 294.32,
 "n": 7,
 "firms": [
+{
+"firm": "JP Morgan",
+"date": "2026-12-09",
+"target": 305.0,
+"w": 1.3,
+"score": 81.9,
+"reliable": true
+},
+{
+"firm": "Wells Fargo",
+"date": "2026-12-09",
+"target": 296.0,
+"w": 1.262,
+"score": 79.5,
+"reliable": true
+},
 {
 "firm": "RBC Capital",
 "date": "2026-10-14",
 "target": 280.0,
 "w": 0.551,
 "score": 82.2,
-"reliable": true
-},
-{
-"firm": "Wells Fargo",
-"date": "2026-10-16",
-"target": 287.0,
-"w": 0.549,
-"score": 79.5,
 "reliable": true
 },
 {
@@ -6361,14 +7609,6 @@
 "reliable": true
 },
 {
-"firm": "JP Morgan",
-"date": "2026-09-29",
-"target": 285.0,
-"w": 0.436,
-"score": 81.9,
-"reliable": true
-},
-{
 "firm": "Leerink Partners",
 "date": "2026-10-14",
 "target": 272.0,
@@ -6379,9 +7619,25 @@
 ]
 },
 "JPM": {
-"w_target": 372.27,
-"n": 8,
+"w_target": 374.23,
+"n": 11,
 "firms": [
+{
+"firm": "Wells Fargo",
+"date": "2026-12-08",
+"target": 385.0,
+"w": 1.243,
+"score": 79.5,
+"reliable": true
+},
+{
+"firm": "Jefferies",
+"date": "2026-12-01",
+"target": 360.0,
+"w": 1.097,
+"score": 78.2,
+"reliable": true
+},
 {
 "firm": "UBS",
 "date": "2026-11-02",
@@ -6389,6 +7645,14 @@
 "w": 0.722,
 "score": 80.4,
 "reliable": true
+},
+{
+"firm": "Rothschild & Co",
+"date": "2026-11-30",
+"target": 390.0,
+"w": 0.691,
+"score": 47.3,
+"reliable": false
 },
 {
 "firm": "Truist Securities",
@@ -6449,15 +7713,23 @@
 ]
 },
 "KKR": {
-"w_target": 124.7,
-"n": 10,
+"w_target": 122.54,
+"n": 11,
 "firms": [
 {
 "firm": "RBC Capital",
-"date": "2026-11-10",
-"target": 134.0,
-"w": 0.835,
+"date": "2026-11-30",
+"target": 122.0,
+"w": 1.136,
 "score": 82.2,
+"reliable": true
+},
+{
+"firm": "Mizuho",
+"date": "2026-11-17",
+"target": 116.0,
+"w": 0.872,
+"score": 77.1,
 "reliable": true
 },
 {
@@ -6535,9 +7807,25 @@
 ]
 },
 "KLAC": {
-"w_target": 220.31,
+"w_target": 212.33,
 "n": 10,
 "firms": [
+{
+"firm": "Needham",
+"date": "2026-12-09",
+"target": 190.0,
+"w": 1.197,
+"score": 75.4,
+"reliable": true
+},
+{
+"firm": "Morgan Stanley",
+"date": "2026-12-03",
+"target": 190.0,
+"w": 1.168,
+"score": 80.7,
+"reliable": true
+},
 {
 "firm": "Argus Research",
 "date": "2026-10-30",
@@ -6595,40 +7883,32 @@
 "reliable": true
 },
 {
-"firm": "Needham",
-"date": "2026-10-29",
-"target": 200.0,
-"w": 0.636,
-"score": 75.4,
-"reliable": true
-},
-{
 "firm": "Cantor Fitzgerald",
 "date": "2026-10-29",
 "target": 225.0,
 "w": 0.631,
 "score": 74.7,
 "reliable": true
-},
-{
-"firm": "Morgan Stanley",
-"date": "2026-10-06",
-"target": 227.0,
-"w": 0.478,
-"score": 80.7,
-"reliable": true
 }
 ]
 },
 "KO": {
-"w_target": 100.48,
+"w_target": 102.72,
 "n": 10,
 "firms": [
 {
+"firm": "Morgan Stanley",
+"date": "2026-12-07",
+"target": 108.0,
+"w": 1.242,
+"score": 80.7,
+"reliable": true
+},
+{
 "firm": "TD Cowen",
-"date": "2026-10-28",
-"target": 104.0,
-"w": 0.695,
+"date": "2026-11-17",
+"target": 112.0,
+"w": 0.946,
 "score": 83.6,
 "reliable": true
 },
@@ -6654,14 +7934,6 @@
 "target": 103.0,
 "w": 0.678,
 "score": 81.6,
-"reliable": true
-},
-{
-"firm": "Morgan Stanley",
-"date": "2026-10-28",
-"target": 103.0,
-"w": 0.671,
-"score": 80.7,
 "reliable": true
 },
 {
@@ -6761,9 +8033,57 @@
 ]
 },
 "LLY": {
-"w_target": 1595.79,
-"n": 12,
+"w_target": 1621.27,
+"n": 15,
 "firms": [
+{
+"firm": "TD Cowen",
+"date": "2026-12-08",
+"target": 1700.0,
+"w": 1.307,
+"score": 83.6,
+"reliable": true
+},
+{
+"firm": "JP Morgan",
+"date": "2026-12-08",
+"target": 1750.0,
+"w": 1.28,
+"score": 81.9,
+"reliable": true
+},
+{
+"firm": "Guggenheim",
+"date": "2026-12-04",
+"target": 1553.0,
+"w": 1.163,
+"score": 79.1,
+"reliable": true
+},
+{
+"firm": "UBS",
+"date": "2026-11-30",
+"target": 1720.0,
+"w": 1.111,
+"score": 80.4,
+"reliable": true
+},
+{
+"firm": "RBC Capital",
+"date": "2026-11-17",
+"target": 1600.0,
+"w": 0.93,
+"score": 82.2,
+"reliable": true
+},
+{
+"firm": "Barclays",
+"date": "2026-11-16",
+"target": 1550.0,
+"w": 0.887,
+"score": 79.6,
+"reliable": true
+},
 {
 "firm": "Jefferies",
 "date": "2026-11-09",
@@ -6789,35 +8109,11 @@
 "reliable": true
 },
 {
-"firm": "RBC Capital",
-"date": "2026-10-30",
-"target": 1600.0,
-"w": 0.705,
-"score": 82.2,
-"reliable": true
-},
-{
 "firm": "Argus Research",
 "date": "2026-10-30",
 "target": 1550.0,
 "w": 0.705,
 "score": 82.2,
-"reliable": true
-},
-{
-"firm": "JP Morgan",
-"date": "2026-10-30",
-"target": 1650.0,
-"w": 0.702,
-"score": 81.9,
-"reliable": true
-},
-{
-"firm": "UBS",
-"date": "2026-10-31",
-"target": 1625.0,
-"w": 0.7,
-"score": 80.4,
 "reliable": true
 },
 {
@@ -6863,9 +8159,17 @@
 ]
 },
 "LMT": {
-"w_target": 667.49,
-"n": 11,
+"w_target": 683.99,
+"n": 12,
 "firms": [
+{
+"firm": "Mizuho",
+"date": "2026-11-24",
+"target": 765.0,
+"w": 0.971,
+"score": 77.1,
+"reliable": true
+},
 {
 "firm": "Guggenheim",
 "date": "2026-11-04",
@@ -6880,6 +8184,14 @@
 "target": 700.0,
 "w": 0.714,
 "score": 79.5,
+"reliable": true
+},
+{
+"firm": "Bernstein",
+"date": "2026-10-28",
+"target": 633.0,
+"w": 0.66,
+"score": 79.4,
 "reliable": true
 },
 {
@@ -6931,14 +8243,6 @@
 "reliable": true
 },
 {
-"firm": "Bernstein",
-"date": "2026-10-14",
-"target": 564.0,
-"w": 0.532,
-"score": 79.4,
-"reliable": true
-},
-{
 "firm": "TD Cowen",
 "date": "2026-10-09",
 "target": 570.0,
@@ -6957,9 +8261,81 @@
 ]
 },
 "LOW": {
-"w_target": 240.04,
-"n": 4,
+"w_target": 241.81,
+"n": 13,
 "firms": [
+{
+"firm": "Stifel",
+"date": "2026-12-08",
+"target": 200.0,
+"w": 1.236,
+"score": 79.1,
+"reliable": true
+},
+{
+"firm": "TD Cowen",
+"date": "2026-11-19",
+"target": 235.0,
+"w": 0.975,
+"score": 83.6,
+"reliable": true
+},
+{
+"firm": "Truist Securities",
+"date": "2026-11-19",
+"target": 240.0,
+"w": 0.973,
+"score": 83.4,
+"reliable": true
+},
+{
+"firm": "RBC Capital",
+"date": "2026-11-19",
+"target": 229.0,
+"w": 0.959,
+"score": 82.2,
+"reliable": true
+},
+{
+"firm": "Baird",
+"date": "2026-11-19",
+"target": 250.0,
+"w": 0.948,
+"score": 81.3,
+"reliable": true
+},
+{
+"firm": "UBS",
+"date": "2026-11-19",
+"target": 269.0,
+"w": 0.938,
+"score": 80.4,
+"reliable": true
+},
+{
+"firm": "Barclays",
+"date": "2026-11-19",
+"target": 255.0,
+"w": 0.929,
+"score": 79.6,
+"reliable": true
+},
+{
+"firm": "DA Davidson",
+"date": "2026-11-19",
+"target": 245.0,
+"w": 0.915,
+"score": 78.4,
+"reliable": true
+},
+{
+"firm": "Mizuho",
+"date": "2026-11-19",
+"target": 248.0,
+"w": 0.899,
+"score": 77.1,
+"reliable": true
+},
 {
 "firm": "JP Morgan",
 "date": "2026-11-09",
@@ -6977,27 +8353,43 @@
 "reliable": true
 },
 {
-"firm": "Stifel",
-"date": "2026-10-26",
-"target": 195.0,
-"w": 0.638,
-"score": 79.1,
-"reliable": true
-},
-{
 "firm": "Evercore ISI Group",
 "date": "2026-10-20",
 "target": 200.0,
 "w": 0.601,
 "score": 81.8,
 "reliable": true
+},
+{
+"firm": "KGI Securities",
+"date": "2026-11-20",
+"target": 231.0,
+"w": 0.592,
+"score": 63.7,
+"reliable": false
 }
 ]
 },
 "LRCX": {
-"w_target": 349.87,
+"w_target": 309.3,
 "n": 7,
 "firms": [
+{
+"firm": "Needham",
+"date": "2026-12-09",
+"target": 230.0,
+"w": 1.197,
+"score": 75.4,
+"reliable": true
+},
+{
+"firm": "Morgan Stanley",
+"date": "2026-12-03",
+"target": 248.0,
+"w": 1.168,
+"score": 80.7,
+"reliable": true
+},
 {
 "firm": "B. Riley Securities",
 "date": "2026-11-09",
@@ -7012,14 +8404,6 @@
 "target": 435.0,
 "w": 0.618,
 "score": 81.6,
-"reliable": true
-},
-{
-"firm": "Morgan Stanley",
-"date": "2026-10-22",
-"target": 339.0,
-"w": 0.612,
-"score": 80.7,
 "reliable": true
 },
 {
@@ -7045,21 +8429,61 @@
 "w": 0.584,
 "score": 77.1,
 "reliable": true
-},
-{
-"firm": "Needham",
-"date": "2026-10-22",
-"target": 290.0,
-"w": 0.571,
-"score": 75.4,
-"reliable": true
 }
 ]
 },
 "MA": {
-"w_target": 735.37,
-"n": 18,
+"w_target": 747.69,
+"n": 22,
 "firms": [
+{
+"firm": "TD Cowen",
+"date": "2026-12-07",
+"target": 781.0,
+"w": 1.287,
+"score": 83.6,
+"reliable": true
+},
+{
+"firm": "Keefe, Bruyette & Woods",
+"date": "2026-12-03",
+"target": 780.0,
+"w": 1.223,
+"score": 84.5,
+"reliable": true
+},
+{
+"firm": "Guggenheim",
+"date": "2026-12-01",
+"target": 795.0,
+"w": 1.11,
+"score": 79.1,
+"reliable": true
+},
+{
+"firm": "Tigress Financial",
+"date": "2026-11-25",
+"target": 770.0,
+"w": 1.015,
+"score": 79.3,
+"reliable": true
+},
+{
+"firm": "Wedbush",
+"date": "2026-11-25",
+"target": 751.0,
+"w": 1.007,
+"score": 78.7,
+"reliable": true
+},
+{
+"firm": "Seaport Global",
+"date": "2026-12-03",
+"target": 724.0,
+"w": 0.939,
+"score": 64.9,
+"reliable": true
+},
 {
 "firm": "Citigroup",
 "date": "2026-11-10",
@@ -7082,22 +8506,6 @@
 "target": 735.0,
 "w": 0.784,
 "score": 83.4,
-"reliable": true
-},
-{
-"firm": "Keefe, Bruyette & Woods",
-"date": "2026-10-30",
-"target": 750.0,
-"w": 0.724,
-"score": 84.5,
-"reliable": true
-},
-{
-"firm": "TD Cowen",
-"date": "2026-10-30",
-"target": 726.0,
-"w": 0.717,
-"score": 83.6,
 "reliable": true
 },
 {
@@ -7207,9 +8615,17 @@
 ]
 },
 "MCD": {
-"w_target": 289.6,
-"n": 14,
+"w_target": 297.27,
+"n": 15,
 "firms": [
+{
+"firm": "Tigress Financial",
+"date": "2026-12-02",
+"target": 360.0,
+"w": 1.13,
+"score": 79.3,
+"reliable": true
+},
 {
 "firm": "Argus Research",
 "date": "2026-11-06",
@@ -7379,39 +8795,111 @@
 ]
 },
 "MDT": {
-"w_target": 101.18,
-"n": 3,
+"w_target": 110.97,
+"n": 7,
 "firms": [
 {
-"firm": "Barclays",
-"date": "2026-10-07",
-"target": 95.0,
-"w": 0.479,
-"score": 79.6,
-"reliable": true
-},
-{
-"firm": "BTIG",
-"date": "2026-10-12",
-"target": 99.0,
-"w": 0.468,
-"score": 72.0,
+"firm": "RBC Capital",
+"date": "2026-11-30",
+"target": 115.0,
+"w": 1.136,
+"score": 82.2,
 "reliable": true
 },
 {
 "firm": "TD Cowen",
-"date": "2026-09-30",
-"target": 110.0,
-"w": 0.451,
+"date": "2026-11-23",
+"target": 115.0,
+"w": 1.037,
 "score": 83.6,
+"reliable": true
+},
+{
+"firm": "UBS",
+"date": "2026-11-25",
+"target": 109.0,
+"w": 1.029,
+"score": 80.4,
+"reliable": true
+},
+{
+"firm": "Barclays",
+"date": "2026-11-25",
+"target": 100.0,
+"w": 1.018,
+"score": 79.6,
+"reliable": true
+},
+{
+"firm": "Wells Fargo",
+"date": "2026-11-25",
+"target": 110.0,
+"w": 1.017,
+"score": 79.5,
+"reliable": true
+},
+{
+"firm": "BTIG",
+"date": "2026-11-24",
+"target": 108.0,
+"w": 0.907,
+"score": 72.0,
+"reliable": true
+},
+{
+"firm": "Piper Sandler",
+"date": "2026-11-17",
+"target": 120.0,
+"w": 0.898,
+"score": 79.4,
 "reliable": true
 }
 ]
 },
 "META": {
-"w_target": 859.29,
-"n": 27,
+"w_target": 839.55,
+"n": 28,
 "firms": [
+{
+"firm": "Stifel",
+"date": "2026-12-08",
+"target": 765.0,
+"w": 1.236,
+"score": 79.1,
+"reliable": true
+},
+{
+"firm": "Scotiabank",
+"date": "2026-12-01",
+"target": 750.0,
+"w": 1.158,
+"score": 82.5,
+"reliable": true
+},
+{
+"firm": "JP Morgan",
+"date": "2026-11-24",
+"target": 775.0,
+"w": 1.032,
+"score": 81.9,
+"reliable": true
+},
+{
+"firm": "Morgan Stanley",
+"date": "2026-11-23",
+"target": 720.0,
+"w": 1.001,
+"score": 80.7,
+"reliable": true
+},
+{
+"firm": "Citizens",
+"date": "2026-11-30",
+"target": 885.0,
+"w": 0.691,
+"score": null,
+"reliable": false
+},
 {
 "firm": "TD Cowen",
 "date": "2026-10-22",
@@ -7429,27 +8917,11 @@
 "reliable": true
 },
 {
-"firm": "Scotiabank",
-"date": "2026-10-22",
-"target": 650.0,
-"w": 0.625,
-"score": 82.5,
-"reliable": true
-},
-{
 "firm": "RBC Capital",
 "date": "2026-10-22",
 "target": 800.0,
 "w": 0.623,
 "score": 82.2,
-"reliable": true
-},
-{
-"firm": "JP Morgan",
-"date": "2026-10-22",
-"target": 940.0,
-"w": 0.621,
-"score": 81.9,
 "reliable": true
 },
 {
@@ -7557,14 +9029,6 @@
 "reliable": true
 },
 {
-"firm": "Morgan Stanley",
-"date": "2026-10-19",
-"target": 820.0,
-"w": 0.584,
-"score": 80.7,
-"reliable": true
-},
-{
 "firm": "Cantor Fitzgerald",
 "date": "2026-10-22",
 "target": 860.0,
@@ -7603,14 +9067,6 @@
 "w": 0.396,
 "score": 79.2,
 "reliable": true
-},
-{
-"firm": "Citizens",
-"date": "2026-10-22",
-"target": 885.0,
-"w": 0.379,
-"score": null,
-"reliable": false
 },
 {
 "firm": "Pivotal Research",
@@ -7709,9 +9165,33 @@
 ]
 },
 "MRSH": {
-"w_target": 207.64,
+"w_target": 218.92,
 "n": 8,
 "firms": [
+{
+"firm": "Wells Fargo",
+"date": "2026-11-19",
+"target": 235.0,
+"w": 0.927,
+"score": 79.5,
+"reliable": true
+},
+{
+"firm": "Morgan Stanley",
+"date": "2026-11-16",
+"target": 215.0,
+"w": 0.899,
+"score": 80.7,
+"reliable": true
+},
+{
+"firm": "Mizuho",
+"date": "2026-11-13",
+"target": 218.0,
+"w": 0.82,
+"score": 77.1,
+"reliable": true
+},
 {
 "firm": "BMO Capital",
 "date": "2026-11-03",
@@ -7745,30 +9225,6 @@
 "reliable": true
 },
 {
-"firm": "Mizuho",
-"date": "2026-10-19",
-"target": 200.0,
-"w": 0.558,
-"score": 77.1,
-"reliable": true
-},
-{
-"firm": "Wells Fargo",
-"date": "2026-10-16",
-"target": 197.0,
-"w": 0.549,
-"score": 79.5,
-"reliable": true
-},
-{
-"firm": "Morgan Stanley",
-"date": "2026-10-06",
-"target": 180.0,
-"w": 0.478,
-"score": 80.7,
-"reliable": true
-},
-{
 "firm": "UBS",
 "date": "2026-10-06",
 "target": 222.0,
@@ -7779,9 +9235,129 @@
 ]
 },
 "MRVL": {
-"w_target": 304.28,
-"n": 18,
+"w_target": 253.58,
+"n": 21,
 "firms": [
+{
+"firm": "RBC Capital",
+"date": "2026-12-02",
+"target": 250.0,
+"w": 1.171,
+"score": 82.2,
+"reliable": true
+},
+{
+"firm": "B of A Securities",
+"date": "2026-12-02",
+"target": 180.0,
+"w": 1.156,
+"score": 81.1,
+"reliable": true
+},
+{
+"firm": "Morgan Stanley",
+"date": "2026-12-02",
+"target": 210.0,
+"w": 1.15,
+"score": 80.7,
+"reliable": true
+},
+{
+"firm": "UBS",
+"date": "2026-12-02",
+"target": 210.0,
+"w": 1.146,
+"score": 80.4,
+"reliable": true
+},
+{
+"firm": "Raymond James",
+"date": "2026-12-02",
+"target": 280.0,
+"w": 1.144,
+"score": 80.3,
+"reliable": true
+},
+{
+"firm": "Wells Fargo",
+"date": "2026-12-02",
+"target": 220.0,
+"w": 1.133,
+"score": 79.5,
+"reliable": true
+},
+{
+"firm": "Piper Sandler",
+"date": "2026-12-02",
+"target": 245.0,
+"w": 1.132,
+"score": 79.4,
+"reliable": true
+},
+{
+"firm": "Stifel",
+"date": "2026-12-02",
+"target": 240.0,
+"w": 1.127,
+"score": 79.1,
+"reliable": true
+},
+{
+"firm": "Keybanc",
+"date": "2026-12-02",
+"target": 350.0,
+"w": 1.116,
+"score": 78.3,
+"reliable": true
+},
+{
+"firm": "Jefferies",
+"date": "2026-12-02",
+"target": 250.0,
+"w": 1.114,
+"score": 78.2,
+"reliable": true
+},
+{
+"firm": "Needham",
+"date": "2026-12-02",
+"target": 215.0,
+"w": 1.075,
+"score": 75.4,
+"reliable": true
+},
+{
+"firm": "Cantor Fitzgerald",
+"date": "2026-11-30",
+"target": 200.0,
+"w": 1.032,
+"score": 74.7,
+"reliable": true
+},
+{
+"firm": "Oppenheimer",
+"date": "2026-11-24",
+"target": 325.0,
+"w": 1.024,
+"score": 81.3,
+"reliable": true
+},
+{
+"firm": "Rosenblatt",
+"date": "2026-12-02",
+"target": 250.0,
+"w": 1.01,
+"score": 70.9,
+"reliable": true
+},
+{
+"firm": "Susquehanna",
+"date": "2026-11-23",
+"target": 225.0,
+"w": 0.969,
+"score": 78.1,
+"reliable": true
+},
 {
 "firm": "TD Cowen",
 "date": "2026-11-03",
@@ -7791,67 +9367,11 @@
 "reliable": true
 },
 {
-"firm": "RBC Capital",
-"date": "2026-11-03",
-"target": 250.0,
-"w": 0.749,
-"score": 82.2,
-"reliable": true
-},
-{
-"firm": "B of A Securities",
-"date": "2026-11-03",
-"target": 225.0,
-"w": 0.739,
-"score": 81.1,
-"reliable": true
-},
-{
-"firm": "Wells Fargo",
-"date": "2026-11-03",
-"target": 285.0,
-"w": 0.725,
-"score": 79.5,
-"reliable": true
-},
-{
-"firm": "Susquehanna",
-"date": "2026-11-03",
-"target": 300.0,
-"w": 0.712,
-"score": 78.1,
-"reliable": true
-},
-{
-"firm": "Needham",
-"date": "2026-11-03",
-"target": 300.0,
-"w": 0.687,
-"score": 75.4,
-"reliable": true
-},
-{
 "firm": "B. Riley Securities",
 "date": "2026-11-09",
 "target": 250.0,
 "w": 0.684,
 "score": 68.4,
-"reliable": true
-},
-{
-"firm": "Cantor Fitzgerald",
-"date": "2026-11-03",
-"target": 225.0,
-"w": 0.681,
-"score": 74.7,
-"reliable": true
-},
-{
-"firm": "Rosenblatt",
-"date": "2026-11-03",
-"target": 300.0,
-"w": 0.646,
-"score": 70.9,
 "reliable": true
 },
 {
@@ -7871,51 +9391,11 @@
 "reliable": true
 },
 {
-"firm": "Morgan Stanley",
-"date": "2026-10-07",
-"target": 300.0,
-"w": 0.485,
-"score": 80.7,
-"reliable": true
-},
-{
-"firm": "UBS",
-"date": "2026-10-07",
-"target": 350.0,
-"w": 0.484,
-"score": 80.4,
-"reliable": true
-},
-{
 "firm": "Wolfe Research",
 "date": "2026-10-07",
 "target": 375.0,
 "w": 0.482,
 "score": 80.1,
-"reliable": true
-},
-{
-"firm": "Piper Sandler",
-"date": "2026-10-07",
-"target": 400.0,
-"w": 0.478,
-"score": 79.4,
-"reliable": true
-},
-{
-"firm": "Stifel",
-"date": "2026-10-07",
-"target": 370.0,
-"w": 0.476,
-"score": 79.1,
-"reliable": true
-},
-{
-"firm": "Jefferies",
-"date": "2026-10-07",
-"target": 450.0,
-"w": 0.47,
-"score": 78.2,
 "reliable": true
 },
 {
@@ -7929,9 +9409,17 @@
 ]
 },
 "MS": {
-"w_target": 211.57,
+"w_target": 207.89,
 "n": 10,
 "firms": [
+{
+"firm": "Wells Fargo",
+"date": "2026-12-08",
+"target": 195.0,
+"w": 1.243,
+"score": 79.5,
+"reliable": true
+},
 {
 "firm": "UBS",
 "date": "2026-11-02",
@@ -7997,14 +9485,6 @@
 "reliable": true
 },
 {
-"firm": "Wells Fargo",
-"date": "2026-10-15",
-"target": 217.0,
-"w": 0.541,
-"score": 79.5,
-"reliable": true
-},
-{
 "firm": "HSBC",
 "date": "2026-09-28",
 "target": 219.0,
@@ -8015,14 +9495,30 @@
 ]
 },
 "MSFT": {
-"w_target": 645.55,
-"n": 22,
+"w_target": 650.68,
+"n": 23,
 "firms": [
 {
+"firm": "Tigress Financial",
+"date": "2026-12-08",
+"target": 710.0,
+"w": 1.24,
+"score": 79.3,
+"reliable": true
+},
+{
+"firm": "RBC Capital",
+"date": "2026-11-20",
+"target": 640.0,
+"w": 0.974,
+"score": 82.2,
+"reliable": true
+},
+{
 "firm": "TD Cowen",
-"date": "2026-10-29",
+"date": "2026-11-18",
 "target": 650.0,
-"w": 0.706,
+"w": 0.96,
 "score": 83.6,
 "reliable": true
 },
@@ -8040,14 +9536,6 @@
 "target": 650.0,
 "w": 0.696,
 "score": 82.5,
-"reliable": true
-},
-{
-"firm": "RBC Capital",
-"date": "2026-10-29",
-"target": 640.0,
-"w": 0.694,
-"score": 82.2,
 "reliable": true
 },
 {
@@ -8243,9 +9731,49 @@
 ]
 },
 "MU": {
-"w_target": 1728.34,
-"n": 10,
+"w_target": 1296.19,
+"n": 13,
 "firms": [
+{
+"firm": "RBC Capital",
+"date": "2026-12-09",
+"target": 1000.0,
+"w": 1.305,
+"score": 82.2,
+"reliable": true
+},
+{
+"firm": "Stifel",
+"date": "2026-12-08",
+"target": 1000.0,
+"w": 1.236,
+"score": 79.1,
+"reliable": true
+},
+{
+"firm": "Bernstein",
+"date": "2026-12-07",
+"target": 760.0,
+"w": 1.222,
+"score": 79.4,
+"reliable": true
+},
+{
+"firm": "Mizuho",
+"date": "2026-12-07",
+"target": 1100.0,
+"w": 1.187,
+"score": 77.1,
+"reliable": true
+},
+{
+"firm": "Goldman Sachs",
+"date": "2026-12-03",
+"target": 1100.0,
+"w": 1.083,
+"score": 74.8,
+"reliable": true
+},
 {
 "firm": "Needham",
 "date": "2026-10-22",
@@ -8279,14 +9807,6 @@
 "reliable": true
 },
 {
-"firm": "RBC Capital",
-"date": "2026-10-01",
-"target": 1500.0,
-"w": 0.451,
-"score": 82.2,
-"reliable": true
-},
-{
 "firm": "Morgan Stanley",
 "date": "2026-10-01",
 "target": 1200.0,
@@ -8300,14 +9820,6 @@
 "target": 1520.0,
 "w": 0.426,
 "score": 81.3,
-"reliable": true
-},
-{
-"firm": "Mizuho",
-"date": "2026-10-01",
-"target": 1400.0,
-"w": 0.423,
-"score": 77.1,
 "reliable": true
 },
 {
@@ -8329,23 +9841,23 @@
 ]
 },
 "NEE": {
-"w_target": 88.95,
+"w_target": 90.13,
 "n": 6,
 "firms": [
+{
+"firm": "BMO Capital",
+"date": "2026-12-09",
+"target": 92.0,
+"w": 1.318,
+"score": 83.0,
+"reliable": true
+},
 {
 "firm": "Barclays",
 "date": "2026-10-23",
 "target": 79.0,
 "w": 0.613,
 "score": 79.6,
-"reliable": true
-},
-{
-"firm": "BMO Capital",
-"date": "2026-10-20",
-"target": 88.0,
-"w": 0.61,
-"score": 83.0,
 "reliable": true
 },
 {
@@ -8383,9 +9895,17 @@
 ]
 },
 "NFLX": {
-"w_target": 85.6,
-"n": 19,
+"w_target": 83.49,
+"n": 20,
 "firms": [
+{
+"firm": "Stifel",
+"date": "2026-12-08",
+"target": 65.0,
+"w": 1.236,
+"score": 79.1,
+"reliable": true
+},
 {
 "firm": "TD Cowen",
 "date": "2026-10-21",
@@ -8541,9 +10061,25 @@
 ]
 },
 "NOW": {
-"w_target": 158.86,
+"w_target": 151.09,
 "n": 20,
 "firms": [
+{
+"firm": "Keybanc",
+"date": "2026-12-04",
+"target": 80.0,
+"w": 1.151,
+"score": 78.3,
+"reliable": true
+},
+{
+"firm": "UBS",
+"date": "2026-11-24",
+"target": 100.0,
+"w": 1.013,
+"score": 80.4,
+"reliable": true
+},
 {
 "firm": "Argus Research",
 "date": "2026-11-03",
@@ -8601,14 +10137,6 @@
 "reliable": true
 },
 {
-"firm": "UBS",
-"date": "2026-10-29",
-"target": 140.0,
-"w": 0.679,
-"score": 80.4,
-"reliable": true
-},
-{
 "firm": "Barclays",
 "date": "2026-10-29",
 "target": 152.0,
@@ -8630,14 +10158,6 @@
 "target": 175.0,
 "w": 0.67,
 "score": 79.4,
-"reliable": true
-},
-{
-"firm": "Keybanc",
-"date": "2026-10-29",
-"target": 110.0,
-"w": 0.661,
-"score": 78.3,
 "reliable": true
 },
 {
@@ -8707,9 +10227,161 @@
 ]
 },
 "NVDA": {
-"w_target": 230.02,
-"n": 17,
+"w_target": 215.49,
+"n": 30,
 "firms": [
+{
+"firm": "Argus Research",
+"date": "2026-12-08",
+"target": 175.0,
+"w": 1.285,
+"score": 82.2,
+"reliable": true
+},
+{
+"firm": "Citigroup",
+"date": "2026-12-07",
+"target": 190.0,
+"w": 1.256,
+"score": 81.6,
+"reliable": true
+},
+{
+"firm": "Baird",
+"date": "2026-12-07",
+"target": 154.0,
+"w": 1.251,
+"score": 81.3,
+"reliable": true
+},
+{
+"firm": "UBS",
+"date": "2026-12-07",
+"target": 170.0,
+"w": 1.238,
+"score": 80.4,
+"reliable": true
+},
+{
+"firm": "Canaccord Genuity",
+"date": "2026-12-09",
+"target": 180.0,
+"w": 1.133,
+"score": 71.4,
+"reliable": true
+},
+{
+"firm": "Bernstein",
+"date": "2026-11-23",
+"target": 200.0,
+"w": 0.985,
+"score": 79.4,
+"reliable": true
+},
+{
+"firm": "TD Cowen",
+"date": "2026-11-18",
+"target": 200.0,
+"w": 0.96,
+"score": 83.6,
+"reliable": true
+},
+{
+"firm": "RBC Capital",
+"date": "2026-11-18",
+"target": 230.0,
+"w": 0.944,
+"score": 82.2,
+"reliable": true
+},
+{
+"firm": "JP Morgan",
+"date": "2026-11-18",
+"target": 230.0,
+"w": 0.941,
+"score": 81.9,
+"reliable": true
+},
+{
+"firm": "Evercore ISI Group",
+"date": "2026-11-18",
+"target": 184.0,
+"w": 0.94,
+"score": 81.8,
+"reliable": true
+},
+{
+"firm": "Needham",
+"date": "2026-11-23",
+"target": 200.0,
+"w": 0.935,
+"score": 75.4,
+"reliable": true
+},
+{
+"firm": "Morgan Stanley",
+"date": "2026-11-18",
+"target": 260.0,
+"w": 0.927,
+"score": 80.7,
+"reliable": true
+},
+{
+"firm": "Wells Fargo",
+"date": "2026-11-18",
+"target": 250.0,
+"w": 0.913,
+"score": 79.5,
+"reliable": true
+},
+{
+"firm": "Piper Sandler",
+"date": "2026-11-18",
+"target": 230.0,
+"w": 0.912,
+"score": 79.4,
+"reliable": true
+},
+{
+"firm": "Wedbush",
+"date": "2026-11-18",
+"target": 293.0,
+"w": 0.904,
+"score": 78.7,
+"reliable": true
+},
+{
+"firm": "DA Davidson",
+"date": "2026-11-18",
+"target": 200.0,
+"w": 0.901,
+"score": 78.4,
+"reliable": true
+},
+{
+"firm": "Jefferies",
+"date": "2026-11-18",
+"target": 250.0,
+"w": 0.898,
+"score": 78.2,
+"reliable": true
+},
+{
+"firm": "Rosenblatt",
+"date": "2026-11-24",
+"target": 300.0,
+"w": 0.893,
+"score": 70.9,
+"reliable": true
+},
+{
+"firm": "Truist Securities",
+"date": "2026-11-13",
+"target": 174.0,
+"w": 0.887,
+"score": 83.4,
+"reliable": true
+},
 {
 "firm": "Melius Research",
 "date": "2026-11-12",
@@ -8727,35 +10399,19 @@
 "reliable": true
 },
 {
-"firm": "RBC Capital",
-"date": "2026-11-12",
-"target": 230.0,
-"w": 0.861,
-"score": 82.2,
+"firm": "Mizuho",
+"date": "2026-11-16",
+"target": 220.0,
+"w": 0.859,
+"score": 77.1,
 "reliable": true
 },
 {
-"firm": "Evercore ISI Group",
-"date": "2026-11-12",
-"target": 186.0,
-"w": 0.857,
-"score": 81.8,
-"reliable": true
-},
-{
-"firm": "Citigroup",
-"date": "2026-11-12",
-"target": 225.0,
-"w": 0.855,
-"score": 81.6,
-"reliable": true
-},
-{
-"firm": "Baird",
-"date": "2026-11-12",
-"target": 200.0,
-"w": 0.851,
-"score": 81.3,
+"firm": "Cantor Fitzgerald",
+"date": "2026-11-18",
+"target": 250.0,
+"w": 0.858,
+"score": 74.7,
 "reliable": true
 },
 {
@@ -8767,19 +10423,11 @@
 "reliable": true
 },
 {
-"firm": "Bernstein",
-"date": "2026-11-12",
-"target": 200.0,
-"w": 0.832,
-"score": 79.4,
-"reliable": true
-},
-{
-"firm": "Morgan Stanley",
-"date": "2026-11-11",
-"target": 300.0,
-"w": 0.832,
-"score": 80.7,
+"firm": "Barclays",
+"date": "2026-11-13",
+"target": 210.0,
+"w": 0.847,
+"score": 79.6,
 "reliable": true
 },
 {
@@ -8791,43 +10439,11 @@
 "reliable": true
 },
 {
-"firm": "DA Davidson",
-"date": "2026-11-12",
-"target": 200.0,
-"w": 0.821,
-"score": 78.4,
-"reliable": true
-},
-{
-"firm": "Wells Fargo",
-"date": "2026-11-10",
-"target": 300.0,
-"w": 0.807,
-"score": 79.5,
-"reliable": true
-},
-{
-"firm": "Needham",
-"date": "2026-11-12",
-"target": 200.0,
-"w": 0.79,
-"score": 75.4,
-"reliable": true
-},
-{
 "firm": "Goldman Sachs",
 "date": "2026-11-12",
 "target": 220.0,
 "w": 0.783,
 "score": 74.8,
-"reliable": true
-},
-{
-"firm": "Cantor Fitzgerald",
-"date": "2026-11-12",
-"target": 250.0,
-"w": 0.782,
-"score": 74.7,
 "reliable": true
 },
 {
@@ -8839,19 +10455,75 @@
 "reliable": true
 },
 {
-"firm": "Rosenblatt",
-"date": "2026-09-29",
-"target": 390.0,
-"w": 0.377,
-"score": 70.9,
-"reliable": true
+"firm": "StoneX",
+"date": "2026-11-24",
+"target": 270.0,
+"w": 0.63,
+"score": null,
+"reliable": false
+},
+{
+"firm": "Freedom Broker",
+"date": "2026-11-18",
+"target": 230.0,
+"w": 0.574,
+"score": null,
+"reliable": false
 }
 ]
 },
 "ORCL": {
-"w_target": 243.78,
-"n": 8,
+"w_target": 202.05,
+"n": 12,
 "firms": [
+{
+"firm": "Truist Securities",
+"date": "2026-12-09",
+"target": 150.0,
+"w": 1.324,
+"score": 83.4,
+"reliable": true
+},
+{
+"firm": "Oppenheimer",
+"date": "2026-12-09",
+"target": 225.0,
+"w": 1.291,
+"score": 81.3,
+"reliable": true
+},
+{
+"firm": "RBC Capital",
+"date": "2026-12-08",
+"target": 100.0,
+"w": 1.285,
+"score": 82.2,
+"reliable": true
+},
+{
+"firm": "Morgan Stanley",
+"date": "2026-12-09",
+"target": 180.0,
+"w": 1.281,
+"score": 80.7,
+"reliable": true
+},
+{
+"firm": "Citigroup",
+"date": "2026-12-08",
+"target": 270.0,
+"w": 1.276,
+"score": 81.6,
+"reliable": true
+},
+{
+"firm": "Cantor Fitzgerald",
+"date": "2026-12-07",
+"target": 207.0,
+"w": 1.15,
+"score": 74.7,
+"reliable": true
+},
 {
 "firm": "Stephens & Co.",
 "date": "2026-11-02",
@@ -8866,14 +10538,6 @@
 "target": 240.0,
 "w": 0.706,
 "score": 83.6,
-"reliable": true
-},
-{
-"firm": "Oppenheimer",
-"date": "2026-10-29",
-"target": 275.0,
-"w": 0.686,
-"score": 81.3,
 "reliable": true
 },
 {
@@ -8901,14 +10565,6 @@
 "reliable": true
 },
 {
-"firm": "Cantor Fitzgerald",
-"date": "2026-10-22",
-"target": 284.0,
-"w": 0.566,
-"score": 74.7,
-"reliable": true
-},
-{
 "firm": "Citizens",
 "date": "2026-10-02",
 "target": 285.0,
@@ -8919,9 +10575,177 @@
 ]
 },
 "PANW": {
-"w_target": 442.25,
-"n": 5,
+"w_target": 444.72,
+"n": 23,
 "firms": [
+{
+"firm": "Wedbush",
+"date": "2026-12-08",
+"target": 525.0,
+"w": 1.23,
+"score": 78.7,
+"reliable": true
+},
+{
+"firm": "Mizuho",
+"date": "2026-12-07",
+"target": 510.0,
+"w": 1.187,
+"score": 77.1,
+"reliable": true
+},
+{
+"firm": "BTIG",
+"date": "2026-12-04",
+"target": 517.0,
+"w": 1.058,
+"score": 72.0,
+"reliable": true
+},
+{
+"firm": "BMO Capital",
+"date": "2026-11-20",
+"target": 425.0,
+"w": 0.983,
+"score": 83.0,
+"reliable": true
+},
+{
+"firm": "TD Cowen",
+"date": "2026-11-19",
+"target": 440.0,
+"w": 0.975,
+"score": 83.6,
+"reliable": true
+},
+{
+"firm": "RBC Capital",
+"date": "2026-11-19",
+"target": 475.0,
+"w": 0.959,
+"score": 82.2,
+"reliable": true
+},
+{
+"firm": "JP Morgan",
+"date": "2026-11-19",
+"target": 415.0,
+"w": 0.955,
+"score": 81.9,
+"reliable": true
+},
+{
+"firm": "Citigroup",
+"date": "2026-11-19",
+"target": 445.0,
+"w": 0.952,
+"score": 81.6,
+"reliable": true
+},
+{
+"firm": "Baird",
+"date": "2026-11-19",
+"target": 465.0,
+"w": 0.948,
+"score": 81.3,
+"reliable": true
+},
+{
+"firm": "B of A Securities",
+"date": "2026-11-19",
+"target": 430.0,
+"w": 0.946,
+"score": 81.1,
+"reliable": true
+},
+{
+"firm": "UBS",
+"date": "2026-11-19",
+"target": 400.0,
+"w": 0.938,
+"score": 80.4,
+"reliable": true
+},
+{
+"firm": "Barclays",
+"date": "2026-11-19",
+"target": 385.0,
+"w": 0.929,
+"score": 79.6,
+"reliable": true
+},
+{
+"firm": "Wells Fargo",
+"date": "2026-11-19",
+"target": 510.0,
+"w": 0.927,
+"score": 79.5,
+"reliable": true
+},
+{
+"firm": "Piper Sandler",
+"date": "2026-11-19",
+"target": 450.0,
+"w": 0.926,
+"score": 79.4,
+"reliable": true
+},
+{
+"firm": "Bernstein",
+"date": "2026-11-19",
+"target": 368.0,
+"w": 0.926,
+"score": 79.4,
+"reliable": true
+},
+{
+"firm": "DA Davidson",
+"date": "2026-11-19",
+"target": 430.0,
+"w": 0.915,
+"score": 78.4,
+"reliable": true
+},
+{
+"firm": "Susquehanna",
+"date": "2026-11-19",
+"target": 425.0,
+"w": 0.911,
+"score": 78.1,
+"reliable": true
+},
+{
+"firm": "Keybanc",
+"date": "2026-11-17",
+"target": 450.0,
+"w": 0.886,
+"score": 78.3,
+"reliable": true
+},
+{
+"firm": "Needham",
+"date": "2026-11-19",
+"target": 425.0,
+"w": 0.88,
+"score": 75.4,
+"reliable": true
+},
+{
+"firm": "Cantor Fitzgerald",
+"date": "2026-11-19",
+"target": 425.0,
+"w": 0.871,
+"score": 74.7,
+"reliable": true
+},
+{
+"firm": "Rosenblatt",
+"date": "2026-11-19",
+"target": 460.0,
+"w": 0.827,
+"score": 70.9,
+"reliable": true
+},
 {
 "firm": "Jefferies",
 "date": "2026-11-12",
@@ -8931,43 +10755,27 @@
 "reliable": true
 },
 {
-"firm": "Citigroup",
-"date": "2026-10-15",
-"target": 440.0,
-"w": 0.555,
-"score": 81.6,
-"reliable": true
-},
-{
-"firm": "Wells Fargo",
-"date": "2026-10-13",
-"target": 525.0,
-"w": 0.525,
-"score": 79.5,
-"reliable": true
-},
-{
-"firm": "TD Cowen",
-"date": "2026-10-02",
-"target": 440.0,
-"w": 0.466,
-"score": 83.6,
-"reliable": true
-},
-{
-"firm": "BTIG",
-"date": "2026-09-28",
-"target": 425.0,
-"w": 0.377,
-"score": 72.0,
+"firm": "Northland Capital Markets",
+"date": "2026-11-19",
+"target": 379.0,
+"w": 0.71,
+"score": 60.9,
 "reliable": true
 }
 ]
 },
 "PEP": {
-"w_target": 138.59,
-"n": 11,
+"w_target": 136.99,
+"n": 12,
 "firms": [
+{
+"firm": "Bernstein",
+"date": "2026-11-17",
+"target": 128.0,
+"w": 0.898,
+"score": 79.4,
+"reliable": true
+},
 {
 "firm": "Barclays",
 "date": "2026-10-12",
@@ -9059,15 +10867,47 @@
 ]
 },
 "PG": {
-"w_target": 177.41,
-"n": 12,
+"w_target": 183.88,
+"n": 13,
 "firms": [
 {
 "firm": "TD Cowen",
-"date": "2026-10-23",
-"target": 166.0,
-"w": 0.643,
+"date": "2026-11-30",
+"target": 193.0,
+"w": 1.155,
 "score": 83.6,
+"reliable": true
+},
+{
+"firm": "B of A Securities",
+"date": "2026-11-23",
+"target": 190.0,
+"w": 1.006,
+"score": 81.1,
+"reliable": true
+},
+{
+"firm": "Morgan Stanley",
+"date": "2026-11-23",
+"target": 192.0,
+"w": 1.001,
+"score": 80.7,
+"reliable": true
+},
+{
+"firm": "Citigroup",
+"date": "2026-11-20",
+"target": 190.0,
+"w": 0.967,
+"score": 81.6,
+"reliable": true
+},
+{
+"firm": "Wells Fargo",
+"date": "2026-11-18",
+"target": 188.0,
+"w": 0.913,
+"score": 79.5,
 "reliable": true
 },
 {
@@ -9111,35 +10951,11 @@
 "reliable": true
 },
 {
-"firm": "Citigroup",
-"date": "2026-10-23",
-"target": 187.0,
-"w": 0.628,
-"score": 81.6,
-"reliable": true
-},
-{
-"firm": "Morgan Stanley",
-"date": "2026-10-23",
-"target": 185.0,
-"w": 0.621,
-"score": 80.7,
-"reliable": true
-},
-{
 "firm": "UBS",
 "date": "2026-10-23",
 "target": 190.0,
 "w": 0.619,
 "score": 80.4,
-"reliable": true
-},
-{
-"firm": "Wells Fargo",
-"date": "2026-10-23",
-"target": 180.0,
-"w": 0.612,
-"score": 79.5,
 "reliable": true
 },
 {
@@ -9161,39 +10977,71 @@
 ]
 },
 "PGR": {
-"w_target": 233.02,
-"n": 5,
+"w_target": 238.33,
+"n": 9,
 "firms": [
+{
+"firm": "Keefe, Bruyette & Woods",
+"date": "2026-11-30",
+"target": 264.0,
+"w": 1.168,
+"score": 84.5,
+"reliable": true
+},
+{
+"firm": "Barclays",
+"date": "2026-12-03",
+"target": 251.0,
+"w": 1.152,
+"score": 79.6,
+"reliable": true
+},
+{
+"firm": "Morgan Stanley",
+"date": "2026-11-30",
+"target": 200.0,
+"w": 1.115,
+"score": 80.7,
+"reliable": true
+},
+{
+"firm": "Citigroup",
+"date": "2026-11-19",
+"target": 260.0,
+"w": 0.952,
+"score": 81.6,
+"reliable": true
+},
+{
+"firm": "B of A Securities",
+"date": "2026-11-19",
+"target": 261.0,
+"w": 0.946,
+"score": 81.1,
+"reliable": true
+},
+{
+"firm": "Wells Fargo",
+"date": "2026-11-19",
+"target": 194.0,
+"w": 0.927,
+"score": 79.5,
+"reliable": true
+},
+{
+"firm": "Mizuho",
+"date": "2026-11-20",
+"target": 236.0,
+"w": 0.913,
+"score": 77.1,
+"reliable": true
+},
 {
 "firm": "Evercore ISI Group",
 "date": "2026-11-03",
 "target": 230.0,
 "w": 0.746,
 "score": 81.8,
-"reliable": true
-},
-{
-"firm": "Keefe, Bruyette & Woods",
-"date": "2026-10-15",
-"target": 246.0,
-"w": 0.575,
-"score": 84.5,
-"reliable": true
-},
-{
-"firm": "Wells Fargo",
-"date": "2026-10-15",
-"target": 196.0,
-"w": 0.541,
-"score": 79.5,
-"reliable": true
-},
-{
-"firm": "Barclays",
-"date": "2026-10-07",
-"target": 247.0,
-"w": 0.479,
-"score": 79.6,
 "reliable": true
 },
 {
@@ -9261,9 +11109,25 @@
 ]
 },
 "PLTR": {
-"w_target": 236.24,
-"n": 13,
+"w_target": 236.85,
+"n": 15,
 "firms": [
+{
+"firm": "Stifel",
+"date": "2026-12-01",
+"target": 205.0,
+"w": 1.11,
+"score": 79.1,
+"reliable": true
+},
+{
+"firm": "Bernstein",
+"date": "2026-11-30",
+"target": 274.0,
+"w": 1.097,
+"score": 79.4,
+"reliable": true
+},
 {
 "firm": "Truist Securities",
 "date": "2026-11-03",
@@ -9409,9 +11273,17 @@
 ]
 },
 "QCOM": {
-"w_target": 176.23,
-"n": 9,
+"w_target": 191.87,
+"n": 10,
 "firms": [
+{
+"firm": "Baird",
+"date": "2026-11-18",
+"target": 300.0,
+"w": 0.934,
+"score": 81.3,
+"reliable": true
+},
 {
 "firm": "TD Cowen",
 "date": "2026-11-05",
@@ -9487,14 +11359,54 @@
 ]
 },
 "RBLX": {
-"w_target": 47.15,
-"n": 11,
+"w_target": 55.64,
+"n": 15,
 "firms": [
 {
-"firm": "Citigroup",
-"date": "2026-11-02",
+"firm": "B of A Securities",
+"date": "2026-12-07",
+"target": 80.0,
+"w": 1.248,
+"score": 81.1,
+"reliable": true
+},
+{
+"firm": "Morgan Stanley",
+"date": "2026-12-07",
+"target": 68.0,
+"w": 1.242,
+"score": 80.7,
+"reliable": true
+},
+{
+"firm": "Stifel",
+"date": "2026-12-08",
+"target": 50.0,
+"w": 1.236,
+"score": 79.1,
+"reliable": true
+},
+{
+"firm": "DA Davidson",
+"date": "2026-11-30",
+"target": 70.0,
+"w": 1.083,
+"score": 78.4,
+"reliable": true
+},
+{
+"firm": "Oppenheimer",
+"date": "2026-11-23",
 "target": 55.0,
-"w": 0.733,
+"w": 1.009,
+"score": 81.3,
+"reliable": true
+},
+{
+"firm": "Citigroup",
+"date": "2026-11-13",
+"target": 55.0,
+"w": 0.868,
 "score": 81.6,
 "reliable": true
 },
@@ -9512,14 +11424,6 @@
 "target": 46.0,
 "w": 0.713,
 "score": 81.9,
-"reliable": true
-},
-{
-"firm": "DA Davidson",
-"date": "2026-11-02",
-"target": 48.0,
-"w": 0.704,
-"score": 78.4,
 "reliable": true
 },
 {
@@ -9581,9 +11485,25 @@
 ]
 },
 "RTX": {
-"w_target": 224.21,
-"n": 5,
+"w_target": 222.72,
+"n": 6,
 "firms": [
+{
+"firm": "Bernstein",
+"date": "2026-11-24",
+"target": 231.0,
+"w": 1.0,
+"score": 79.4,
+"reliable": true
+},
+{
+"firm": "Mizuho",
+"date": "2026-11-24",
+"target": 205.0,
+"w": 0.971,
+"score": 77.1,
+"reliable": true
+},
 {
 "firm": "UBS",
 "date": "2026-10-21",
@@ -9609,14 +11529,6 @@
 "reliable": true
 },
 {
-"firm": "Bernstein",
-"date": "2026-10-15",
-"target": 214.0,
-"w": 0.54,
-"score": 79.4,
-"reliable": true
-},
-{
 "firm": "TD Cowen",
 "date": "2026-10-09",
 "target": 225.0,
@@ -9627,9 +11539,17 @@
 ]
 },
 "SBUX": {
-"w_target": 110.66,
-"n": 9,
+"w_target": 113.28,
+"n": 10,
 "firms": [
+{
+"firm": "Tigress Financial",
+"date": "2026-12-01",
+"target": 127.0,
+"w": 1.113,
+"score": 79.3,
+"reliable": true
+},
 {
 "firm": "UBS",
 "date": "2026-11-06",
@@ -9971,23 +11891,199 @@
 ]
 },
 "SNOW": {
-"w_target": 450.0,
-"n": 1,
+"w_target": 424.03,
+"n": 18,
 "firms": [
 {
-"firm": "Needham",
-"date": "2026-10-12",
+"firm": "TD Cowen",
+"date": "2026-12-09",
 "target": 450.0,
-"w": 0.49,
+"w": 1.327,
+"score": 83.6,
+"reliable": true
+},
+{
+"firm": "Truist Securities",
+"date": "2026-12-03",
+"target": 450.0,
+"w": 1.207,
+"score": 83.4,
+"reliable": true
+},
+{
+"firm": "JP Morgan",
+"date": "2026-12-03",
+"target": 445.0,
+"w": 1.185,
+"score": 81.9,
+"reliable": true
+},
+{
+"firm": "Citigroup",
+"date": "2026-12-03",
+"target": 500.0,
+"w": 1.181,
+"score": 81.6,
+"reliable": true
+},
+{
+"firm": "Morgan Stanley",
+"date": "2026-12-03",
+"target": 435.0,
+"w": 1.168,
+"score": 80.7,
+"reliable": true
+},
+{
+"firm": "Barclays",
+"date": "2026-12-03",
+"target": 354.0,
+"w": 1.152,
+"score": 79.6,
+"reliable": true
+},
+{
+"firm": "Bernstein",
+"date": "2026-12-03",
+"target": 369.0,
+"w": 1.149,
+"score": 79.4,
+"reliable": true
+},
+{
+"firm": "Stifel",
+"date": "2026-12-03",
+"target": 425.0,
+"w": 1.145,
+"score": 79.1,
+"reliable": true
+},
+{
+"firm": "DA Davidson",
+"date": "2026-12-03",
+"target": 450.0,
+"w": 1.135,
+"score": 78.4,
+"reliable": true
+},
+{
+"firm": "Keybanc",
+"date": "2026-12-03",
+"target": 420.0,
+"w": 1.133,
+"score": 78.3,
+"reliable": true
+},
+{
+"firm": "Macquarie",
+"date": "2026-12-04",
+"target": 350.0,
+"w": 1.13,
+"score": 76.9,
+"reliable": true
+},
+{
+"firm": "Mizuho",
+"date": "2026-12-03",
+"target": 460.0,
+"w": 1.116,
+"score": 77.1,
+"reliable": true
+},
+{
+"firm": "Needham",
+"date": "2026-12-03",
+"target": 450.0,
+"w": 1.091,
 "score": 75.4,
+"reliable": true
+},
+{
+"firm": "Cantor Fitzgerald",
+"date": "2026-12-03",
+"target": 400.0,
+"w": 1.081,
+"score": 74.7,
+"reliable": true
+},
+{
+"firm": "Rosenblatt",
+"date": "2026-12-03",
+"target": 390.0,
+"w": 1.026,
+"score": 70.9,
+"reliable": true
+},
+{
+"firm": "B of A Securities",
+"date": "2026-11-20",
+"target": 400.0,
+"w": 0.961,
+"score": 81.1,
+"reliable": true
+},
+{
+"firm": "UBS",
+"date": "2026-11-18",
+"target": 450.0,
+"w": 0.924,
+"score": 80.4,
+"reliable": true
+},
+{
+"firm": "BTIG",
+"date": "2026-11-17",
+"target": 424.0,
+"w": 0.814,
+"score": 72.0,
 "reliable": true
 }
 ]
 },
 "SO": {
-"w_target": 91.74,
-"n": 8,
+"w_target": 96.97,
+"n": 9,
 "firms": [
+{
+"firm": "Citigroup",
+"date": "2026-12-08",
+"target": 111.0,
+"w": 1.276,
+"score": 81.6,
+"reliable": true
+},
+{
+"firm": "Keybanc",
+"date": "2026-12-09",
+"target": 80.0,
+"w": 1.243,
+"score": 78.3,
+"reliable": true
+},
+{
+"firm": "Barclays",
+"date": "2026-12-01",
+"target": 93.0,
+"w": 1.117,
+"score": 79.6,
+"reliable": true
+},
+{
+"firm": "Truist Securities",
+"date": "2026-11-25",
+"target": 98.0,
+"w": 1.067,
+"score": 83.4,
+"reliable": true
+},
+{
+"firm": "Evercore ISI Group",
+"date": "2026-11-16",
+"target": 114.0,
+"w": 0.911,
+"score": 81.8,
+"reliable": true
+},
 {
 "firm": "HSBC",
 "date": "2026-10-22",
@@ -10013,43 +12109,11 @@
 "reliable": true
 },
 {
-"firm": "Truist Securities",
-"date": "2026-10-15",
-"target": 93.0,
-"w": 0.567,
-"score": 83.4,
-"reliable": true
-},
-{
-"firm": "Barclays",
-"date": "2026-10-16",
-"target": 92.0,
-"w": 0.55,
-"score": 79.6,
-"reliable": true
-},
-{
 "firm": "JP Morgan",
 "date": "2026-10-13",
 "target": 94.0,
 "w": 0.54,
 "score": 81.9,
-"reliable": true
-},
-{
-"firm": "Keybanc",
-"date": "2026-10-13",
-"target": 74.0,
-"w": 0.517,
-"score": 78.3,
-"reliable": true
-},
-{
-"firm": "Citigroup",
-"date": "2026-09-25",
-"target": 104.0,
-"w": 0.408,
-"score": 81.6,
 "reliable": true
 }
 ]
@@ -10125,9 +12189,33 @@
 ]
 },
 "SPGI": {
-"w_target": 535.41,
-"n": 8,
+"w_target": 541.54,
+"n": 10,
 "firms": [
+{
+"firm": "RBC Capital",
+"date": "2026-12-08",
+"target": 562.0,
+"w": 1.285,
+"score": 82.2,
+"reliable": true
+},
+{
+"firm": "Truist Securities",
+"date": "2026-12-01",
+"target": 550.0,
+"w": 1.17,
+"score": 83.4,
+"reliable": true
+},
+{
+"firm": "Morgan Stanley",
+"date": "2026-12-03",
+"target": 522.0,
+"w": 1.168,
+"score": 80.7,
+"reliable": true
+},
 {
 "firm": "Barclays",
 "date": "2026-11-02",
@@ -10161,14 +12249,6 @@
 "reliable": true
 },
 {
-"firm": "Morgan Stanley",
-"date": "2026-10-28",
-"target": 515.0,
-"w": 0.671,
-"score": 80.7,
-"reliable": true
-},
-{
 "firm": "Wells Fargo",
 "date": "2026-10-28",
 "target": 545.0,
@@ -10195,9 +12275,25 @@
 ]
 },
 "SYK": {
-"w_target": 332.3,
+"w_target": 340.75,
 "n": 13,
 "firms": [
+{
+"firm": "Citigroup",
+"date": "2026-12-09",
+"target": 361.0,
+"w": 1.295,
+"score": 81.6,
+"reliable": true
+},
+{
+"firm": "BTIG",
+"date": "2026-11-18",
+"target": 345.0,
+"w": 0.827,
+"score": 72.0,
+"reliable": true
+},
 {
 "firm": "Piper Sandler",
 "date": "2026-11-09",
@@ -10213,6 +12309,14 @@
 "w": 0.749,
 "score": 83.4,
 "reliable": true
+},
+{
+"firm": "Citizens",
+"date": "2026-12-03",
+"target": 375.0,
+"w": 0.724,
+"score": null,
+"reliable": false
 },
 {
 "firm": "TD Cowen",
@@ -10255,14 +12359,6 @@
 "reliable": true
 },
 {
-"firm": "Citigroup",
-"date": "2026-10-30",
-"target": 315.0,
-"w": 0.7,
-"score": 81.6,
-"reliable": true
-},
-{
 "firm": "Barclays",
 "date": "2026-10-30",
 "target": 365.0,
@@ -10279,35 +12375,27 @@
 "reliable": true
 },
 {
-"firm": "BTIG",
-"date": "2026-10-30",
-"target": 304.0,
-"w": 0.617,
-"score": 72.0,
-"reliable": true
-},
-{
 "firm": "Canaccord Genuity",
 "date": "2026-10-30",
 "target": 300.0,
 "w": 0.612,
 "score": 71.4,
 "reliable": true
-},
-{
-"firm": "Citizens",
-"date": "2026-10-30",
-"target": 390.0,
-"w": 0.429,
-"score": null,
-"reliable": false
 }
 ]
 },
 "T": {
-"w_target": 28.04,
-"n": 8,
+"w_target": 27.09,
+"n": 9,
 "firms": [
+{
+"firm": "Wells Fargo",
+"date": "2026-12-03",
+"target": 23.0,
+"w": 1.151,
+"score": 79.5,
+"reliable": true
+},
 {
 "firm": "Evercore ISI Group",
 "date": "2026-11-02",
@@ -10375,9 +12463,49 @@
 ]
 },
 "TJX": {
-"w_target": 164.6,
-"n": 3,
+"w_target": 162.97,
+"n": 8,
 "firms": [
+{
+"firm": "Wells Fargo",
+"date": "2026-12-07",
+"target": 130.0,
+"w": 1.224,
+"score": 79.5,
+"reliable": true
+},
+{
+"firm": "Barclays",
+"date": "2026-11-19",
+"target": 186.0,
+"w": 0.929,
+"score": 79.6,
+"reliable": true
+},
+{
+"firm": "Guggenheim",
+"date": "2026-11-19",
+"target": 152.0,
+"w": 0.923,
+"score": 79.1,
+"reliable": true
+},
+{
+"firm": "Morgan Stanley",
+"date": "2026-11-16",
+"target": 166.0,
+"w": 0.899,
+"score": 80.7,
+"reliable": true
+},
+{
+"firm": "BTIG",
+"date": "2026-11-19",
+"target": 190.0,
+"w": 0.84,
+"score": 72.0,
+"reliable": true
+},
 {
 "firm": "UBS",
 "date": "2026-11-10",
@@ -10405,9 +12533,25 @@
 ]
 },
 "TMUS": {
-"w_target": 219.82,
-"n": 8,
+"w_target": 208.87,
+"n": 9,
 "firms": [
+{
+"firm": "Wells Fargo",
+"date": "2026-12-03",
+"target": 156.0,
+"w": 1.151,
+"score": 79.5,
+"reliable": true
+},
+{
+"firm": "Citigroup",
+"date": "2026-11-17",
+"target": 185.0,
+"w": 0.923,
+"score": 81.6,
+"reliable": true
+},
 {
 "firm": "TD Cowen",
 "date": "2026-10-29",
@@ -10430,14 +12574,6 @@
 "target": 235.0,
 "w": 0.691,
 "score": 81.9,
-"reliable": true
-},
-{
-"firm": "Citigroup",
-"date": "2026-10-29",
-"target": 165.0,
-"w": 0.689,
-"score": 81.6,
 "reliable": true
 },
 {
@@ -10475,9 +12611,81 @@
 ]
 },
 "TSLA": {
-"w_target": 428.18,
-"n": 16,
+"w_target": 414.93,
+"n": 18,
 "firms": [
+{
+"firm": "JP Morgan",
+"date": "2026-12-07",
+"target": 380.0,
+"w": 1.261,
+"score": 81.9,
+"reliable": true
+},
+{
+"firm": "Jefferies",
+"date": "2026-12-07",
+"target": 435.0,
+"w": 1.204,
+"score": 78.2,
+"reliable": true
+},
+{
+"firm": "Morgan Stanley",
+"date": "2026-12-04",
+"target": 440.0,
+"w": 1.186,
+"score": 80.7,
+"reliable": true
+},
+{
+"firm": "UBS",
+"date": "2026-11-24",
+"target": 430.0,
+"w": 1.013,
+"score": 80.4,
+"reliable": true
+},
+{
+"firm": "HSBC",
+"date": "2026-11-20",
+"target": 359.0,
+"w": 0.982,
+"score": 82.9,
+"reliable": true
+},
+{
+"firm": "Seaport Global",
+"date": "2026-11-24",
+"target": 475.0,
+"w": 0.818,
+"score": 64.9,
+"reliable": true
+},
+{
+"firm": "BNP Paribas",
+"date": "2026-12-08",
+"target": 268.0,
+"w": 0.782,
+"score": 88.1,
+"reliable": false
+},
+{
+"firm": "GLJ Research",
+"date": "2026-12-01",
+"target": 24.86,
+"w": 0.702,
+"score": null,
+"reliable": false
+},
+{
+"firm": "CLSA",
+"date": "2026-11-30",
+"target": 520.0,
+"w": 0.691,
+"score": 16.7,
+"reliable": false
+},
 {
 "firm": "Barclays",
 "date": "2026-10-26",
@@ -10500,30 +12708,6 @@
 "target": 480.0,
 "w": 0.623,
 "score": 82.2,
-"reliable": true
-},
-{
-"firm": "JP Morgan",
-"date": "2026-10-22",
-"target": 430.0,
-"w": 0.621,
-"score": 81.9,
-"reliable": true
-},
-{
-"firm": "Morgan Stanley",
-"date": "2026-10-22",
-"target": 410.0,
-"w": 0.612,
-"score": 80.7,
-"reliable": true
-},
-{
-"firm": "UBS",
-"date": "2026-10-22",
-"target": 425.0,
-"w": 0.609,
-"score": 80.4,
 "reliable": true
 },
 {
@@ -10559,44 +12743,12 @@
 "reliable": true
 },
 {
-"firm": "Jefferies",
-"date": "2026-10-12",
-"target": 400.0,
-"w": 0.508,
-"score": 78.2,
-"reliable": true
-},
-{
 "firm": "Tigress Financial",
 "date": "2026-10-08",
 "target": 550.0,
 "w": 0.484,
 "score": 79.3,
 "reliable": true
-},
-{
-"firm": "GLJ Research",
-"date": "2026-11-05",
-"target": 24.86,
-"w": 0.47,
-"score": null,
-"reliable": false
-},
-{
-"firm": "CLSA",
-"date": "2026-10-22",
-"target": 400.0,
-"w": 0.379,
-"score": 16.7,
-"reliable": false
-},
-{
-"firm": "BNP Paribas",
-"date": "2026-10-22",
-"target": 420.0,
-"w": 0.379,
-"score": 88.1,
-"reliable": false
 },
 {
 "firm": "StoneX",
@@ -10647,9 +12799,25 @@
 ]
 },
 "TXN": {
-"w_target": 323.59,
-"n": 11,
+"w_target": 330.6,
+"n": 13,
 "firms": [
+{
+"firm": "Goldman Sachs",
+"date": "2026-12-03",
+"target": 325.0,
+"w": 1.083,
+"score": 74.8,
+"reliable": true
+},
+{
+"firm": "Cantor Fitzgerald",
+"date": "2026-11-23",
+"target": 385.0,
+"w": 0.927,
+"score": 74.7,
+"reliable": true
+},
 {
 "firm": "JP Morgan",
 "date": "2026-10-22",
@@ -10741,9 +12909,25 @@
 ]
 },
 "UBER": {
-"w_target": 97.51,
-"n": 12,
+"w_target": 92.67,
+"n": 14,
 "firms": [
+{
+"firm": "Stifel",
+"date": "2026-12-08",
+"target": 70.0,
+"w": 1.236,
+"score": 79.1,
+"reliable": true
+},
+{
+"firm": "MoffettNathanson",
+"date": "2026-12-08",
+"target": 82.0,
+"w": 1.132,
+"score": 72.4,
+"reliable": true
+},
 {
 "firm": "UBS",
 "date": "2026-11-06",
@@ -10843,9 +13027,25 @@
 ]
 },
 "UNH": {
-"w_target": 482.57,
-"n": 10,
+"w_target": 479.95,
+"n": 11,
 "firms": [
+{
+"firm": "Raymond James",
+"date": "2026-12-03",
+"target": 450.0,
+"w": 1.162,
+"score": 80.3,
+"reliable": true
+},
+{
+"firm": "TD Cowen",
+"date": "2026-11-20",
+"target": 455.0,
+"w": 0.99,
+"score": 83.6,
+"reliable": true
+},
 {
 "firm": "Morgan Stanley",
 "date": "2026-10-27",
@@ -10876,14 +13076,6 @@
 "target": 500.0,
 "w": 0.584,
 "score": 77.1,
-"reliable": true
-},
-{
-"firm": "TD Cowen",
-"date": "2026-10-15",
-"target": 402.0,
-"w": 0.569,
-"score": 83.6,
 "reliable": true
 },
 {
@@ -10991,9 +13183,33 @@
 ]
 },
 "V": {
-"w_target": 461.37,
-"n": 17,
+"w_target": 466.34,
+"n": 20,
 "firms": [
+{
+"firm": "Keefe, Bruyette & Woods",
+"date": "2026-12-03",
+"target": 500.0,
+"w": 1.223,
+"score": 84.5,
+"reliable": true
+},
+{
+"firm": "Wedbush",
+"date": "2026-11-25",
+"target": 487.0,
+"w": 1.007,
+"score": 78.7,
+"reliable": true
+},
+{
+"firm": "Seaport Global",
+"date": "2026-12-03",
+"target": 462.0,
+"w": 0.939,
+"score": 64.9,
+"reliable": true
+},
 {
 "firm": "Citigroup",
 "date": "2026-11-10",
@@ -11133,9 +13349,17 @@
 ]
 },
 "VRTX": {
-"w_target": 625.43,
-"n": 11,
+"w_target": 632.17,
+"n": 12,
 "firms": [
+{
+"firm": "B of A Securities",
+"date": "2026-12-02",
+"target": 679.0,
+"w": 1.156,
+"score": 81.1,
+"reliable": true
+},
 {
 "firm": "TD Cowen",
 "date": "2026-11-03",
@@ -11281,9 +13505,17 @@
 ]
 },
 "WFC": {
-"w_target": 93.79,
-"n": 9,
+"w_target": 93.66,
+"n": 10,
 "firms": [
+{
+"firm": "Morgan Stanley",
+"date": "2026-12-04",
+"target": 105.0,
+"w": 1.186,
+"score": 80.7,
+"reliable": true
+},
 {
 "firm": "JP Morgan",
 "date": "2026-10-30",
@@ -11291,6 +13523,14 @@
 "w": 0.702,
 "score": 81.9,
 "reliable": true
+},
+{
+"firm": "Rothschild & Co",
+"date": "2026-11-30",
+"target": 79.0,
+"w": 0.691,
+"score": 47.3,
+"reliable": false
 },
 {
 "firm": "Keefe, Bruyette & Woods",
@@ -11314,14 +13554,6 @@
 "target": 88.0,
 "w": 0.547,
 "score": 81.6,
-"reliable": true
-},
-{
-"firm": "Morgan Stanley",
-"date": "2026-10-14",
-"target": 101.0,
-"w": 0.541,
-"score": 80.7,
 "reliable": true
 },
 {
@@ -11359,9 +13591,33 @@
 ]
 },
 "WM": {
-"w_target": 255.55,
-"n": 7,
+"w_target": 261.77,
+"n": 9,
 "firms": [
+{
+"firm": "Morgan Stanley",
+"date": "2026-12-09",
+"target": 240.0,
+"w": 1.281,
+"score": 80.7,
+"reliable": true
+},
+{
+"firm": "Stifel",
+"date": "2026-12-08",
+"target": 269.0,
+"w": 1.236,
+"score": 79.1,
+"reliable": true
+},
+{
+"firm": "Rothschild & Co",
+"date": "2026-12-07",
+"target": 290.0,
+"w": 0.77,
+"score": 47.3,
+"reliable": false
+},
 {
 "firm": "UBS",
 "date": "2026-10-31",
@@ -11395,14 +13651,6 @@
 "reliable": true
 },
 {
-"firm": "Morgan Stanley",
-"date": "2026-10-13",
-"target": 220.0,
-"w": 0.532,
-"score": 80.7,
-"reliable": true
-},
-{
 "firm": "BNP Paribas",
 "date": "2026-10-29",
 "target": 245.0,
@@ -11421,9 +13669,121 @@
 ]
 },
 "WMT": {
-"w_target": 139.83,
-"n": 6,
+"w_target": 139.82,
+"n": 18,
 "firms": [
+{
+"firm": "Telsey Advisory Group",
+"date": "2026-11-20",
+"target": 145.0,
+"w": 1.026,
+"score": 86.6,
+"reliable": true
+},
+{
+"firm": "TD Cowen",
+"date": "2026-11-20",
+"target": 147.0,
+"w": 0.99,
+"score": 83.6,
+"reliable": true
+},
+{
+"firm": "Truist Securities",
+"date": "2026-11-20",
+"target": 134.0,
+"w": 0.988,
+"score": 83.4,
+"reliable": true
+},
+{
+"firm": "Guggenheim",
+"date": "2026-11-23",
+"target": 140.0,
+"w": 0.981,
+"score": 79.1,
+"reliable": true
+},
+{
+"firm": "RBC Capital",
+"date": "2026-11-20",
+"target": 131.0,
+"w": 0.974,
+"score": 82.2,
+"reliable": true
+},
+{
+"firm": "Evercore ISI Group",
+"date": "2026-11-20",
+"target": 135.0,
+"w": 0.969,
+"score": 81.8,
+"reliable": true
+},
+{
+"firm": "B of A Securities",
+"date": "2026-11-20",
+"target": 141.0,
+"w": 0.961,
+"score": 81.1,
+"reliable": true
+},
+{
+"firm": "Morgan Stanley",
+"date": "2026-11-20",
+"target": 135.0,
+"w": 0.956,
+"score": 80.7,
+"reliable": true
+},
+{
+"firm": "Raymond James",
+"date": "2026-11-20",
+"target": 140.0,
+"w": 0.951,
+"score": 80.3,
+"reliable": true
+},
+{
+"firm": "Piper Sandler",
+"date": "2026-11-20",
+"target": 138.0,
+"w": 0.941,
+"score": 79.4,
+"reliable": true
+},
+{
+"firm": "Keybanc",
+"date": "2026-11-20",
+"target": 145.0,
+"w": 0.928,
+"score": 78.3,
+"reliable": true
+},
+{
+"firm": "Jefferies",
+"date": "2026-11-20",
+"target": 145.0,
+"w": 0.926,
+"score": 78.2,
+"reliable": true
+},
+{
+"firm": "BTIG",
+"date": "2026-11-20",
+"target": 140.0,
+"w": 0.853,
+"score": 72.0,
+"reliable": true
+},
+{
+"firm": "Wells Fargo",
+"date": "2026-11-13",
+"target": 135.0,
+"w": 0.846,
+"score": 79.5,
+"reliable": true
+},
 {
 "firm": "JP Morgan",
 "date": "2026-11-09",
@@ -11449,22 +13809,6 @@
 "reliable": true
 },
 {
-"firm": "BTIG",
-"date": "2026-11-12",
-"target": 140.0,
-"w": 0.754,
-"score": 72.0,
-"reliable": true
-},
-{
-"firm": "Evercore ISI Group",
-"date": "2026-10-20",
-"target": 130.0,
-"w": 0.601,
-"score": 81.8,
-"reliable": true
-},
-{
 "firm": "Deutsche Bank",
 "date": "2026-10-15",
 "target": 136.0,
@@ -11475,9 +13819,33 @@
 ]
 },
 "XOM": {
-"w_target": 190.14,
-"n": 9,
+"w_target": 191.42,
+"n": 10,
 "firms": [
+{
+"firm": "Wells Fargo",
+"date": "2026-12-04",
+"target": 188.0,
+"w": 1.168,
+"score": 79.5,
+"reliable": true
+},
+{
+"firm": "Piper Sandler",
+"date": "2026-12-03",
+"target": 194.0,
+"w": 1.149,
+"score": 79.4,
+"reliable": true
+},
+{
+"firm": "Barclays",
+"date": "2026-11-13",
+"target": 206.0,
+"w": 0.847,
+"score": 79.6,
+"reliable": true
+},
 {
 "firm": "Bernstein",
 "date": "2026-11-12",
@@ -11524,22 +13892,6 @@
 "target": 213.0,
 "w": 0.722,
 "score": 80.4,
-"reliable": true
-},
-{
-"firm": "Wells Fargo",
-"date": "2026-11-02",
-"target": 189.0,
-"w": 0.714,
-"score": 79.5,
-"reliable": true
-},
-{
-"firm": "Barclays",
-"date": "2026-10-19",
-"target": 200.0,
-"w": 0.576,
-"score": 79.6,
 "reliable": true
 },
 {
