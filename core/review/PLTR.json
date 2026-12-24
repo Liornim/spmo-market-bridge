@@ -10,11 +10,11 @@
  "capital_allocation": "עובדה: מניות מדוללות Q3/26 2,573.9M מול 2,571.1M (+0.1%), אבל מדד המסך ל-3 שנים נשאר +12.75%; רכישות עצמיות 9M/26 1.5M בלבד.",
  "cyclicality": "no — לא מחזורי קלאסי; US government ~41% מההכנסות ב-Q3 (953M מתוך 2,313M), חשיפה לתקציב ופוליטיקה.",
  "structural_risks": "תלות בממשל ארה\"ב, ריכוז גיאוגרפי (ארה\"ב ~81%), תחרות מענקי ענן/AI, התלות בהמשך צמיחה תלת-ספרתית כדי להצדיק את השווי.",
- "valuation": "UNJUSTIFIABLE — מחיר 175.41$, שווי שוק 451B (current_state 3.11.2026): P/E TTM 149.4 לפני הרבעון החדש; על נתוני ספטמבר ~123x, FCF yield ~0.9%, ~62x מכירות. גם צמיחה של 91% לא מצדיקה תשואת FCF מתחת ל-1% בלי שנים רבות של צמיחה דומה.",
+ "valuation": "UNJUSTIFIABLE — current_state 23.12: מחיר 207.82$, שווי 535B, P/E TTM 145.8, FCF yield 0.76%; גם צמיחה של ~90% לא מצדיקה תשואת FCF מתחת ל-1%. (D5 לא משנה תווית שכבר NON-CORE.)",
  "red_flags": "הערכת שווי קיצונית (→WATCH); אין דגל אדום עסקי.",
  "final_quality": "NON-CORE",
  "override": false,
- "reason": "ברירת מחדל NON-CORE נשמרת: שני הכשלים (רווח חיובי 3/5 שנים, דילול 12.75% ב-3 שנים) נותרו בלי קוד U תקף, והדוח המצוין (Q3 הכנסות +96%, רווח תפעולי +176%) אינו מתקן אותם.",
+ "reason": "NON-CORE נשמר: מכירת מניות ע\"י ARK אינה אירוע חברה; שני כשלי המסנן (רווח 3/5 שנים, דילול 12.75%/3 שנים) בלי קוד U.",
  "sources": [
   {
    "title": "Palantir FY2026 Q2 earnings analysis",
@@ -60,6 +60,11 @@
    "title": "Palantir Q3 2026 8-K Ex. 99.1 (SEC; located, could not be read)",
    "date": "2026-11-02",
    "url": "https://www.sec.gov/Archives/edgar/data/0001321655/000132165526000045/a2026q3ex991pressrelease.htm"
+  },
+  {
+   "title": "TipRanks: Here's why Cathie Wood walked away from PLTR and ACHR stocks",
+   "date": "2026-12",
+   "url": "https://www.tipranks.com/news/heres-why-cathie-wood-walked-away-from-pltr-and-achr-stocks"
   }
  ],
  "previous_final": "NON-CORE",
@@ -73,9 +78,9 @@
   "forward_note": "ב-FY26 צפוי רווח נקי חיובי (9M/26 3.06B), מה שעשוי לתקן את כלל הרווח אחרי סגירת השנה וריצת מסך חדשה; כלל הדילול ייבדק בנפרד. לא הופעל היום."
  },
  "trigger": [
-  "דוח 2026-11-02"
+  "חדשות מהותיות רעות: Cathie Wood’s ARK Buys Archer Aviation Again, Cuts Palantir Stake"
  ],
- "review_date": "2026-12-20",
+ "review_date": "2026-12-24",
  "review_round": "v2",
  "protocol": "v2",
  "checks": [
@@ -86,6 +91,7 @@
   "2026-11-29 weekly: nothing new — only price-move commentary (fool.com 16.11) and Form 4 insider sales; no 8-K/guidance change; no code.",
   "2026-12-06 weekly: nothing new — only contract news (reported ~$300M Poland defense software deal) and price commentary; no 8-K/guidance change; no code.",
   "2026-12-13 weekly: nothing new — no 8-K since 06.12 (EDGAR: only Form 4/144); only price commentary (software rebound 08.12); no guidance change; no code.",
-  "2026-12-20 weekly: nothing new - headline feed only (12 items, 18-19.12; commentary and analyst targets), EDGAR not checked, no web search; no guidance-change headline; NON-CORE stands."
+  "2026-12-20 weekly: nothing new - headline feed only (12 items, 18-19.12; commentary and analyst targets), EDGAR not checked, no web search; no guidance-change headline; NON-CORE stands.",
+  "2026-12-24 news re-review: trigger headline = ARK Invest (Cathie Wood) trimmed its Palantir stake while buying Archer Aviation — a fund's trading, not a company event (no 8-K, guidance change, or filing). Screen failures (positive NI 3/5 yrs, dilution 12.75%/3y) still without a valid U code; NON-CORE stands; no code."
  ]
 }

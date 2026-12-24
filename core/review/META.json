@@ -10,11 +10,11 @@
  "capital_allocation": "מניות מדוללות ירדו 2,859M → 2,574M (−10%) ב-5 שנים; דיבידנד מ-2024; SBC $20.4B (10% מההכנסות) — גבוה. העדיפות כעת עברה מבאיבק ל-capex AI.",
  "cyclicality": "partly — פרסום מחזורי (2022: רווח נקי −41%), אבל הרווחים כיום אינם בשיא מחזורי מנופח; הסיכון הוא capex ולא מחזור הכנסות.",
  "structural_risks": "הסדר נוער עד ~$16.7-18B (אוג' 2026) + אלפי תביעות נוספות; DMA/EU (WhatsApp AI צו ביניים); Ofcom; Reality Labs מפסיד ~$8.65B בחצי שנה; capex AI ללא ROI מוכח; מבנה מניות דו-סוגי.",
- "valuation": "FAIR — current_state 20.11: close 561.53$, P/E TTM 19.2, FCF yield 2.0%; ~665$ ב-10.12. סביר לצמיחת הכנסות 26%, יקר על בסיס FCF (capex 2026 135–145B).",
+ "valuation": "FAIR — current_state 23.12: מחיר 730.23$, P/E TTM 25.0, FCF yield 1.5% (שווי 1.88T); סביר לצמיחת הכנסות 26%, יקר על בסיס FCF (capex 2026 135–145B).",
  "red_flags": "none קשיח. דגלים צהובים: שחיקת FCF בגלל capex $130-145B, עלייה בחוב, חשיפה משפטית מתמשכת.",
  "final_quality": "WATCH",
  "override": true,
- "reason": "WATCH נשמר (D2 מ-Q2/Q3 2026): פסיקות ה-EU (09–10.12) מאשרות מגבלה שבתוקף מ-2023 ללא קנס, ו-CMA רק פתח חקירה — שום קוד חדש.",
+ "reason": "WATCH נשמר (D2 מ-Q2/Q3 2026): קנס ה-EU על TikTok (17.12) אינו נגד Meta; הקנס הצרפתי €275M (15.12) ≈0.1% מההכנסות, חד-פעמי — לא D4.",
  "sources": [
   {
    "title": "Meta Platforms Q2 2026 Earnings Call Transcript",
@@ -85,6 +85,16 @@
    "title": "GuruFocus/TradingView: Meta stocks rise 2.12% despite EU court defeat and new UK WhatsApp AI probe",
    "date": "2026-12-10",
    "url": "https://www.tradingview.com/news/gurufocus:1a43412ca094b:0-meta-stocks-rise-2-12-despite-eu-court-defeat-and-new-uk-whatsapp-ai-probe/"
+  },
+  {
+   "title": "Al Jazeera: EU announces record $2bn fine against TikTok for 'addictive design'",
+   "date": "2026-12-17",
+   "url": "https://aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design"
+  },
+  {
+   "title": "Free Malaysia Today: Meta fined €275mil by French competition watchdog",
+   "date": "2026-12-15",
+   "url": "https://freemalaysiatoday.com/category/business/2026/12/15/meta-fined-275mil-by-french-competition-watchdog"
   }
  ],
  "previous_final": "WATCH",
@@ -99,11 +109,11 @@
   "עדכון 22.10 (הבהרת D2: שני רבעונים מצטבר, בלי חיובים משפטיים): Q2+Q3 2026 רווח תפעולי בלי משפטי 21.18+22.88=44.06B על הכנסות ~60.8+64.6=125.4B → 35.1%; Q2+Q3 2025: 20.44+20.54=40.98B על ~47.5+51.2=98.7B → 41.5%. ירידה של 6.4 נק' ≥5 → D2 חל גם אחרי הנטרול (העלייה בהוצאות AI). הכנסות לפי מרווחים מדווחים; הערכה.",
   "2026-12-11: נבדקו חדשות 09–10.12.2026. (1) בית המשפט הכללי של האיחוד (09.12.2026) דחה את ערעור Meta על ההחלטה הדחופה של EDPB 01/2023 — פרסום התנהגותי ב-EEA רק בהסכמה. ההחלטה בתוקף מאז 2023 (Meta כבר עברה למודל הסכמה/מנוי), ניתנת לערעור ל-CJEU, ללא קנס או השפעה כמותית מדווחת — לא נוסף D4. (2) CJEU דחה טענות Meta נגד דרישות מסמכים של הנציבות (Marketplace/Facebook Data) — פרוצדורלי, ללא קנס. (3) CMA הבריטי פתח ב-09.12.2026 חקירה (Competition Act) על חסימת סוכני AI מתחרים ב-WhatsApp; אין ממצא/קנס, צעדי ביניים רק בשקילה — לא D4. התווית כבר WATCH דרך D2; אין שינוי."
  ],
- "review_date": "2026-12-20",
+ "review_date": "2026-12-24",
  "review_round": "v2",
  "protocol": "v2",
  "trigger": [
-  "חדשות מהותיות רעות: Meta Stocks Rise 2.12% Despite EU Court Defeat and New UK WhatsApp AI Probe"
+  "חדשות מהותיות רעות: Meta Stock: What the EU's TikTok Addictive-Design Fine Means for Meta Platforms"
  ],
  "checks": [
   "2026-11-01 weekly: nothing new since 22.10 — Q3/26 report (21.10: revenue 64.6B +26%; op. income 12.99B incl. 9.89B legal charge, ~22.88B ex-charge; Q4 guide 73-76B) and the non-voting Class C share distribution (1:1, effective 19.01.2027, voting power unchanged — a split, not dilution) were already known at the 22.10 review; no new 8-K/guidance change -> no code.",
@@ -113,6 +123,7 @@
   "2026-11-27 news re-review: India lawsuit over 5.4M content restrictions = filed suit, no ruling/enacted regulation (not D4); child-safety settlement up to $16.68B (reported 15.11.2026) is a one-time litigation item (excluded in D2 per protocol) — label already WATCH via GAAP D2 (Q2/Q3 2026 margin -12.1/-20.0 pts); no new 8-K/guidance change. No code, WATCH stays.",
   "2026-12-06 weekly: nothing new for the label — EDGAR 8-K 23.11.2026 (Item 8.01, not noted in the 27.11 check): Delaware Chancery Class C reclassification suit (trial 19.04.2027); Meta will not issue Class C shares (stock dividend deferred) and the ATM program will not launch until the dividend is paid. Pending shareholder litigation, no court finding -> not D3 governance abuse; no shares issued -> no dilution evidence; label already WATCH via D2; no code.",
   "2026-12-11 news re-review: EU General Court upheld 2023 EDPB behavioural-ads consent order (in force since 2023, appealable, no fine); CJEU info-request ruling procedural; UK CMA opened WhatsApp AI-agent probe 09.12 (no finding). No new code; WATCH via D2 stays.",
-  "2026-12-20 weekly: no code - headline 18.12.2026 'Court Rejects Meta's Attempt to Dismiss Consumer Fraud Case': 2 web searches did not locate the ruling itself, so court and amount are unverified; as headlined it is a denied motion to dismiss (case proceeds), not a liability ruling -> not D4. Otherwise headline feed only (shows 18.12 only); EDGAR not checked; WATCH via D2 stays."
+  "2026-12-20 weekly: no code - headline 18.12.2026 'Court Rejects Meta's Attempt to Dismiss Consumer Fraud Case': 2 web searches did not locate the ruling itself, so court and amount are unverified; as headlined it is a denied motion to dismiss (case proceeds), not a liability ruling -> not D4. Otherwise headline feed only (shows 18.12 only); EDGAR not checked; WATCH via D2 stays.",
+  "2026-12-24 news re-review: trigger headline = commentary on the EU's record ~$2B DSA fine on TikTok for addictive design (17.12.2026) — a fine on a competitor, no proceeding finding against Meta; also found: French Autorité de la concurrence fined Meta €275M (15.12.2026) over ad-verification access (Adloox) — ~0.1% of TTM revenue, a one-time penalty, not a regulation hitting a core segment -> not D4. Q4/26 not yet reported; D2 from Q2+Q3/26 still the last two quarters; WATCH stays; no new code."
  ]
 }
