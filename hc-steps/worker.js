@@ -73,8 +73,11 @@ export class StepsStore {
           const rday = localDate(start);
           if (!rday) continue;
           const key = new Date(start).toISOString() + '|' + new Date(end).toISOString() + '|' + origin;
-          this.sql.exec(`INSERT INTO steps (start, end, day, count, whole, received) VALUES (?, ?, ?, ?, 0, ?)
-            ON CONFLICT(start) DO UPDATE SET count = excluded.count, received = excluded.received`, key, end, rday, count, now);
+          // Samsung Health writes one record per day (00:00 -> 23:59:59) holding the day's total
+          const wholeDay = (new Date(end) - new Date(start)) >= 23 * 3600e3 ? 1 : 0;
+          this.sql.exec(`INSERT INTO steps (start, end, day, count, whole, received) VALUES (?, ?, ?, ?, ?, ?)
+            ON CONFLICT(start) DO UPDATE SET count = excluded.count, whole = excluded.whole, received = excluded.received`,
+            key, end, rday, count, wholeDay, now);
           n++;
           continue;
         }
@@ -102,8 +105,11 @@ export class StepsStore {
       const days = {};
       for (const row of this.sql.exec(`SELECT day, count, end_ms FROM daytotals ORDER BY day`)) days[row.day] = row.count;
       // raw Samsung records, summed per day; a day shows the larger of the two totals
-      for (const row of this.sql.exec(`SELECT day, SUM(count) AS c FROM steps GROUP BY day`)) {
-        if (!(days[row.day] >= row.c)) days[row.day] = row.c;
+      // a whole-day Samsung record is the day's total; shorter records are summed only for days without one
+      for (const row of this.sql.exec(`SELECT day, MAX(CASE WHEN whole = 1 THEN count END) AS w,
+          SUM(CASE WHEN whole = 0 THEN count ELSE 0 END) AS p FROM steps GROUP BY day`)) {
+        const c = row.w !== null && row.w !== undefined ? row.w : row.p;
+        if (!(days[row.day] >= c)) days[row.day] = c;
       }
       const ends = {};
       for (const row of this.sql.exec(`SELECT day, end_ms FROM daytotals ORDER BY day`)) ends[row.day] = new Date(row.end_ms).toISOString();
