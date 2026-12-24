@@ -7,10 +7,8 @@
 // GET  /steps     {"tz":"Asia/Jerusalem","days":{"2026-12-24":8421,...},"updated":"..."}
 // GET  /last      the steps part of the newest payload, for debugging
 //
-// Storage: one Durable Object with SQLite. Each record is keyed by its start time,
-// so a resent or edited record replaces the old one instead of adding to it.
-// A day's total is its whole-day record when the app sent one, else the sum of
-// the shorter records of that day.
+// Storage: one Durable Object with SQLite, one row per day: the newest
+// midnight-to-now total the app has sent for that day.
 
 const TZ = 'Asia/Jerusalem';
 
@@ -18,6 +16,12 @@ function localDate(iso) {
   const d = new Date(iso);
   if (isNaN(d)) return null;
   return new Intl.DateTimeFormat('en-CA', { timeZone: TZ, year: 'numeric', month: '2-digit', day: '2-digit' }).format(d);
+}
+
+function localTime(iso) {
+  const d = new Date(iso);
+  if (isNaN(d)) return null;
+  return new Intl.DateTimeFormat('en-GB', { timeZone: TZ, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(d);
 }
 
 async function sha256hex(s) {
@@ -44,6 +48,7 @@ export class StepsStore {
     this.sql.exec(`CREATE TABLE IF NOT EXISTS steps (
       start TEXT PRIMARY KEY, end TEXT, day TEXT, count INTEGER, whole INTEGER, received TEXT)`);
     this.sql.exec(`CREATE TABLE IF NOT EXISTS meta (k TEXT PRIMARY KEY, v TEXT)`);
+    this.sql.exec(`CREATE TABLE IF NOT EXISTS daytotals (day TEXT PRIMARY KEY, count INTEGER, end_ms INTEGER, received TEXT)`);
   }
 
   async fetch(request) {
@@ -53,23 +58,21 @@ export class StepsStore {
       const now = new Date().toISOString();
       let n = 0;
       for (const r of Array.isArray(body.steps) ? body.steps : []) {
-        // only Samsung Health's own records (or records with no origin, such as aggregates);
-        // the app's "Test Webhook" sends made-up Google Fit / Pixel Watch rows, which must not count
-        const origin = r && r.metadata && r.metadata.data_origin;
-        if (origin && !/^com\.sec\.android/.test(origin)) continue;
-        const count = Math.round(Number(r.count));
-        const start = r.start_time, end = r.end_time;
+        // The app sends aggregates over a rolling window: [yesterday hh:mm -> midnight] and
+        // [today 00:00 -> now]. Only a record that starts at local midnight is a day's total
+        // (so far); the one with the latest end wins. Everything else is a partial tail and
+        // is ignored, as are raw records from other apps (the "Test Webhook" rows).
+        if (r && r.metadata) continue;
+        const count = Math.round(Number(r && r.count));
+        const start = r && r.start_time, end = r && r.end_time;
         if (!start || !end || !Number.isFinite(count) || count < 0) continue;
-        const ms = new Date(end) - new Date(start);
-        if (!(ms > 0)) continue;
-        const whole = ms >= 23 * 3600e3 ? 1 : 0;
-        // a whole-day record belongs to the day it starts in; a short one to its own start
+        if (localTime(start) !== '00:00') continue;
         const day = localDate(start);
-        if (!day) continue;
-        const key = new Date(start).toISOString() + (whole ? '|day' : '');
-        this.sql.exec(`INSERT INTO steps (start, end, day, count, whole, received) VALUES (?, ?, ?, ?, ?, ?)
-          ON CONFLICT(start) DO UPDATE SET end = excluded.end, day = excluded.day, count = excluded.count,
-          whole = excluded.whole, received = excluded.received`, key, end, day, count, whole, now);
+        const endMs = new Date(end).getTime();
+        if (!day || !(endMs > new Date(start).getTime())) continue;
+        this.sql.exec(`INSERT INTO daytotals (day, count, end_ms, received) VALUES (?, ?, ?, ?)
+          ON CONFLICT(day) DO UPDATE SET count = excluded.count, end_ms = excluded.end_ms, received = excluded.received
+          WHERE excluded.end_ms >= daytotals.end_ms`, day, count, endMs, now);
         n++;
       }
       const last = JSON.stringify({ received: now, timestamp: body.timestamp, timezone: body.timezone,
@@ -80,20 +83,16 @@ export class StepsStore {
     }
     if (url.pathname === '/reset') {
       this.sql.exec(`DELETE FROM steps`);
+      this.sql.exec(`DELETE FROM daytotals`);
       return json({ ok: true, reset: true });
     }
     if (url.pathname === '/steps') {
       const days = {};
-      const whole = {};
-      for (const row of this.sql.exec(`SELECT day, count, whole FROM steps`)) {
-        if (row.whole) whole[row.day] = Math.max(whole[row.day] || 0, row.count);
-        else days[row.day] = (days[row.day] || 0) + row.count;
-      }
-      for (const d in whole) days[d] = whole[d];
-      const sorted = {};
-      for (const d of Object.keys(days).sort()) sorted[d] = days[d];
+      for (const row of this.sql.exec(`SELECT day, count, end_ms FROM daytotals ORDER BY day`)) days[row.day] = row.count;
+      const ends = {};
+      for (const row of this.sql.exec(`SELECT day, end_ms FROM daytotals ORDER BY day`)) ends[row.day] = new Date(row.end_ms).toISOString();
       const upd = [...this.sql.exec(`SELECT v FROM meta WHERE k = 'updated'`)][0];
-      return json({ tz: TZ, updated: upd ? upd.v : null, days: sorted });
+      return json({ tz: TZ, updated: upd ? upd.v : null, days, until: ends });
     }
     if (url.pathname === '/last') {
       const row = [...this.sql.exec(`SELECT v FROM meta WHERE k = 'last'`)][0];
