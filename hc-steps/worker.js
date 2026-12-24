@@ -88,8 +88,8 @@ export class StepsStore {
         n++;
       }
       const last = JSON.stringify({ received: now, timestamp: body.timestamp, timezone: body.timezone,
-        app_version: body.app_version, steps: (body.steps || []).slice(0, 200) });
-      this.sql.exec(`INSERT INTO meta (k, v) VALUES ('last', ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v`, last.slice(0, 60000));
+        app_version: body.app_version, steps_total: (body.steps || []).length, steps: (body.steps || []).slice(0, 40) });
+      this.sql.exec(`INSERT INTO meta (k, v) VALUES ('last', ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v`, last);
       this.sql.exec(`INSERT INTO meta (k, v) VALUES ('updated', ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v`, now);
       return json({ ok: true, records: n });
     }
