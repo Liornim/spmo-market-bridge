@@ -1,4 +1,4 @@
-ext sync (Alpaca SIP): 131 symbols, 2026-12-18T01:11:11.000Z .. 2026-12-23T00:55:11.000Z
+ext sync (Alpaca SIP): 131 symbols, 2026-12-19T01:17:17.000Z .. 2026-12-24T01:01:17.000Z
 alpaca AAPL..BAC: 4 page(s)
 alpaca BITX..DDOG: 4 page(s)
 alpaca DE..JNJ: 4 page(s)
@@ -6,21 +6,21 @@ alpaca JPM..MSTR: 4 page(s)
 alpaca MU..SHOP: 5 page(s)
 alpaca SMCI..V: 5 page(s)
 alpaca VOO..XOM: 2 page(s)
-[20/131] compared · pending writes 8
-[40/131] compared · pending writes 8
-[60/131] compared · pending writes 8
-[80/131] compared · pending writes 8
-[100/131] compared · pending writes 8
-[120/131] compared · pending writes 8
-[131/131] compared · pending writes 7
+[20/131] compared · pending writes 5
+[40/131] compared · pending writes 5
+[60/131] compared · pending writes 5
+[80/131] compared · pending writes 5
+[100/131] compared · pending writes 5
+[120/131] compared · pending writes 5
+[131/131] compared · pending writes 8
 
 ## pre/after-market sync (Alpaca SIP)
-extended minutes from Alpaca: 59352
-inserted: 19954
-prices corrected: 3
-deleted (not in Alpaca): 0
-rows in archive_ext_bars: 362947
+extended minutes from Alpaca: 56533
+inserted: 16830
+prices corrected: 7
+deleted (not in Alpaca): 1
+rows in archive_ext_bars: 379776
 not on Alpaca: none
 symbols failed: 0
 EXT_VERDICT: PASS
-EGRESS ext_sync.mjs: 2.9 MB in 274 Supabase requests
+EGRESS ext_sync.mjs: 3.0 MB in 276 Supabase requests

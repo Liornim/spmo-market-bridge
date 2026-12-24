@@ -1,4 +1,4 @@
-auditing 131 symbols x 4 sessions (2026-12-17 .. 2026-12-22)
+auditing 131 symbols x 4 sessions (2026-12-18 .. 2026-12-23)
 [1/131] AAPL: 4/4 sessions complete
 [2/131] ABBV: 4/4 sessions complete
 [3/131] ABNB: 4/4 sessions complete
@@ -136,10 +136,10 @@ rows read: 204360; symbol-sessions: 524; complete: 524; not complete: 0; invalid
 
 | date | symbols complete | bars | expected |
 |---|---|---|---|
-| 2026-12-17 | 131/131 | 51090 | 51090 |
 | 2026-12-18 | 131/131 | 51090 | 51090 |
 | 2026-12-21 | 131/131 | 51090 | 51090 |
 | 2026-12-22 | 131/131 | 51090 | 51090 |
+| 2026-12-23 | 131/131 | 51090 | 51090 |
 
 not complete: 0 (fillable from Alpaca: 0; not fillable: 0)
 EGRESS archive_audit.mjs: 15.5 MB in 263 Supabase requests
