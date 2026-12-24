@@ -1,0 +1,58 @@
+# Deploy the small hc-steps Worker (Lior's step counts for Weight_App).
+# Uses the same Cloudflare secrets as deploy.yml. A failure reports itself as an issue.
+name: deploy-hc
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'hc-steps/**'
+      - '.github/workflows/deploy-hc.yml'
+
+concurrency:
+  group: deploy-hc
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '22' }
+      - name: Deploy
+        id: deploy
+        continue-on-error: true
+        working-directory: hc-steps
+        run: |
+          set -o pipefail
+          npx -y wrangler@4 deploy 2>&1 | tee /tmp/deploy.log
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      - name: Smoke test
+        if: steps.deploy.outcome == 'success'
+        run: |
+          sleep 10
+          curl -s https://hc-steps.noamharelnim.workers.dev/steps | tee /tmp/smoke.txt
+      - name: Report the result as an issue
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OUTCOME: ${{ steps.deploy.outcome }}
+        run: |
+          BODY=$( { tail -c 2500 /tmp/deploy.log; echo; echo '--- smoke'; cat /tmp/smoke.txt 2>/dev/null; } | sed -E 's/[A-Za-z0-9_-]{30,}/[redacted]/g')
+          python3 - "$BODY" <<'PY'
+          import json, os, sys, urllib.request
+          body = "```\n" + sys.argv[1] + "\n```"
+          req = urllib.request.Request(
+              f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}/issues",
+              data=json.dumps({"title": f"deploy-hc {os.environ['OUTCOME']}: {os.environ['GITHUB_SHA'][:7]}", "body": body}).encode(),
+              headers={"Authorization": "Bearer " + os.environ["GH_TOKEN"], "Accept": "application/vnd.github+json"})
+          print(urllib.request.urlopen(req, timeout=30).status)
+          PY

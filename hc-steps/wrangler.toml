@@ -1,0 +1,19 @@
+# hc-steps — a small separate Worker for Lior's step counts (Weight_App).
+# Not part of the market bridge; it only shares this repository's deploy secrets.
+# Deployed by .github/workflows/deploy-hc.yml.
+
+name = "hc-steps"
+main = "worker.js"
+compatibility_date = "2026-08-01"
+
+[vars]
+# SHA-256 of the webhook secret (the secret itself is only in the phone app's header)
+HC_SECRET_SHA256 = "7de249668fe96023d98f6590b75cfcecb87ae14806b1c2b3425dcdc74a0535f6"
+
+[[durable_objects.bindings]]
+name = "STEPS"
+class_name = "StepsStore"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["StepsStore"]
