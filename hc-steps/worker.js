@@ -112,7 +112,9 @@ export class StepsStore {
     }
     if (url.pathname === '/last') {
       const row = [...this.sql.exec(`SELECT v FROM meta WHERE k = 'last'`)][0];
-      return json(row ? JSON.parse(row.v) : null);
+      let v = null;
+      try { v = row ? JSON.parse(row.v) : null; } catch { v = { broken: true }; }
+      return json(v);
     }
     return json({ error: 'not found' }, 404);
   }
