@@ -62,10 +62,22 @@ export class StepsStore {
         // [today 00:00 -> now]. Only a record that starts at local midnight is a day's total
         // (so far); the one with the latest end wins. Everything else is a partial tail and
         // is ignored, as are raw records from other apps (the "Test Webhook" rows).
-        if (r && r.metadata) continue;
         const count = Math.round(Number(r && r.count));
         const start = r && r.start_time, end = r && r.end_time;
         if (!start || !end || !Number.isFinite(count) || count < 0) continue;
+        if (r.metadata) {
+          // a raw record: kept only if Samsung Health wrote it, keyed by its own interval so a
+          // resend replaces it; the day's raw total is the sum of these
+          const origin = r.metadata.data_origin || '';
+          if (!/^com\.sec\.android/.test(origin)) continue;
+          const rday = localDate(start);
+          if (!rday) continue;
+          const key = new Date(start).toISOString() + '|' + new Date(end).toISOString() + '|' + origin;
+          this.sql.exec(`INSERT INTO steps (start, end, day, count, whole, received) VALUES (?, ?, ?, ?, 0, ?)
+            ON CONFLICT(start) DO UPDATE SET count = excluded.count, received = excluded.received`, key, end, rday, count, now);
+          n++;
+          continue;
+        }
         if (localTime(start) !== '00:00') continue;
         const day = localDate(start);
         const endMs = new Date(end).getTime();
@@ -89,6 +101,10 @@ export class StepsStore {
     if (url.pathname === '/steps') {
       const days = {};
       for (const row of this.sql.exec(`SELECT day, count, end_ms FROM daytotals ORDER BY day`)) days[row.day] = row.count;
+      // raw Samsung records, summed per day; a day shows the larger of the two totals
+      for (const row of this.sql.exec(`SELECT day, SUM(count) AS c FROM steps GROUP BY day`)) {
+        if (!(days[row.day] >= row.c)) days[row.day] = row.c;
+      }
       const ends = {};
       for (const row of this.sql.exec(`SELECT day, end_ms FROM daytotals ORDER BY day`)) ends[row.day] = new Date(row.end_ms).toISOString();
       const upd = [...this.sql.exec(`SELECT v FROM meta WHERE k = 'updated'`)][0];
