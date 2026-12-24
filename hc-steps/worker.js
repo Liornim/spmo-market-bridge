@@ -53,6 +53,10 @@ export class StepsStore {
       const now = new Date().toISOString();
       let n = 0;
       for (const r of Array.isArray(body.steps) ? body.steps : []) {
+        // only Samsung Health's own records (or records with no origin, such as aggregates);
+        // the app's "Test Webhook" sends made-up Google Fit / Pixel Watch rows, which must not count
+        const origin = r && r.metadata && r.metadata.data_origin;
+        if (origin && !/^com\.sec\.android/.test(origin)) continue;
         const count = Math.round(Number(r.count));
         const start = r.start_time, end = r.end_time;
         if (!start || !end || !Number.isFinite(count) || count < 0) continue;
@@ -73,6 +77,10 @@ export class StepsStore {
       this.sql.exec(`INSERT INTO meta (k, v) VALUES ('last', ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v`, last.slice(0, 60000));
       this.sql.exec(`INSERT INTO meta (k, v) VALUES ('updated', ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v`, now);
       return json({ ok: true, records: n });
+    }
+    if (url.pathname === '/reset') {
+      this.sql.exec(`DELETE FROM steps`);
+      return json({ ok: true, reset: true });
     }
     if (url.pathname === '/steps') {
       const days = {};
@@ -101,10 +109,11 @@ export default {
     if (request.method === 'OPTIONS') return new Response(null, { headers: CORS });
     const stub = env.STEPS.get(env.STEPS.idFromName('lior'));
 
-    if (url.pathname === '/hc' && request.method === 'POST') {
+    if ((url.pathname === '/hc' || url.pathname === '/hc/reset') && request.method === 'POST') {
       const auth = request.headers.get('Authorization') || '';
       const token = auth.replace(/^Bearer\s+/i, '').trim() || url.searchParams.get('k') || '';
       if (!token || (await sha256hex(token)) !== env.HC_SECRET_SHA256) return json({ error: 'unauthorized' }, 401);
+      if (url.pathname === '/hc/reset') return stub.fetch('https://do/reset', { method: 'POST' });
       let body;
       try { body = await request.json(); } catch { return json({ error: 'bad json' }, 400); }
       return stub.fetch('https://do/ingest', { method: 'POST', body: JSON.stringify(body) });
