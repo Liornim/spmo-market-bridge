@@ -446,7 +446,8 @@ export function makeArchiveRoutes(deps) {
         if (k.status !== 200 || !crumb || crumb.length > 40) throw new Error('crumb ' + k.status);
         return { cookie, crumb };
       };
-      const OK = ['financialData', 'earningsTrend', 'recommendationTrend', 'upgradeDowngradeHistory', 'price'];
+      // calendarEvents: the next report date, used by tools/core/earnings.py when Nasdaq's calendar is unreachable from GitHub's runners (20.12.2026)
+      const OK = ['financialData', 'earningsTrend', 'recommendationTrend', 'upgradeDowngradeHistory', 'price', 'calendarEvents'];
       const want = String(sp.get('modules') || '').split(',').filter(m => OK.includes(m));
       const mods = want.length ? want.join(',') : 'financialData,earningsTrend,recommendationTrend';
       let last = null;
