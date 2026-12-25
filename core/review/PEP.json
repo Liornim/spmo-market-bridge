@@ -10,11 +10,11 @@
  "capital_allocation": "דיבידנד 7.6B ≈ 99% מה-FCF של 2025; רכישות זניחות (1.0B); המינוף עולה כדי לממן תשואה לבעלי מניות.",
  "cyclicality": "no — מוצרי צריכה בסיסיים; הרווחים אינם בשיא, אלא בלחץ (הורדת תחזית אוק' 2026).",
  "structural_risks": "GLP-1 מפחית ביקוש לחטיפים/משקאות ממותקים, צרכן רגיש למחיר, לחץ אקטיביסטי (Elliott) ויעדי מרווח שלא מושגים, מכסים ועלויות תשומה.",
- "valuation": "ATTRACTIVE — מחיר 134.69$ (current_state 21.10): P/E TTM 16.9, FCF yield 5.7%; ~16x core EPS 2026 (קונצנזוס ~8.42, הערכה) מול P/E 22–31 ב-2021–25.",
+ "valuation": "ATTRACTIVE — current_state 24.12.2026: מחיר 141.93$, P/E TTM 17.8, FCF yield 5.4%.",
  "red_flags": "none (אבל דיבידנד כמעט 100% מה-FCF וחוב עולה)",
  "final_quality": "CORE",
  "override": false,
- "reason": "ברירת המחדל המדורגת היא CORE (כשל צמיחה כמעט-החטאה בלבד) ואין קוד הורדה מבוסס-מספר; ה-WATCH של v1 נשען על הערכה ש'התפנית לא הוכחה', שאינה סיבה מותרת ב-v2.",
+ "reason": "הטריגר הוא כתבת תיק השקעות/תשואת דיבידנד, לא עובדה על PepsiCo; אין 8-K או שינוי הנחיה מאז 20.12 — אין קוד, CORE נשאר.",
  "sources": [
   {
    "title": "PepsiCo Inc: Q3 2026 Earnings Call - Transcript",
@@ -50,14 +50,26 @@
    "title": "SEC EDGAR companyfacts PEP (core/sec/PEP.json, fetched 2026-10-17) — quarterly series used for D2/D3",
    "date": "2026-10-17",
    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000077476.json"
+  },
+  {
+   "title": "SEC EDGAR submissions PEP (no 8-K 14–25.12.2026)",
+   "date": "2026-12-25",
+   "url": "https://data.sec.gov/submissions/CIK0000077476.json"
+  },
+  {
+   "title": "PepsiCo announces timing of Q4 and FY2026 results",
+   "date": "2026-12",
+   "url": "https://www.pepsico.com/newsroom/press-releases/2026/pepsico-announces-timing-and-availability-of-fourth-quarter-full-year-2026-financial-results"
   }
  ],
- "previous_final": "WATCH",
+ "previous_final": "CORE",
  "default_label": "CORE",
  "override_code": [],
- "override_evidence": "ברירת מחדל CORE: הכשל היחיד הוא צמיחה כמעט-החטאה (CAGR3 2.35% מול 3%, חומרה 1). אין קוד הורדה: D2 — Q2/Q3 2026 הכנסות +6.4%/+5.6%, רווח תפעולי +124.9%/+19.4%, מרווח 16.6%/16.9% (עלה) (EDGAR); D3 — FCF TTM 10.5B חיובי, ND/EBITDA 2.37, מניות -1.2% ב-3 שנים; D4 — הורדת תחזית core EPS ב-8.10.2026 מיוחסת להשקעה בצפון אמריקה ולעליית תשומות, לא לגורם מבני קבוע מסוג פסיקה/רגולציה/אובדן לקוח, והיא קדמה לסקירה הקודמת; D5 — לא (16x). טריגר התור (2 הורדות המלצה) אינו קוד מותר.",
- "trigger": "בדיקה שבועית",
- "review_date": "2026-12-20",
+ "override_evidence": "אין קוד. הכותרת בתור ('A $400,000 Portfolio in PepsiCo... Yields 4%') היא פרשנות השקעות, לא אירוע. EDGAR submissions (נבדק 25.12): אין 8-K מ-14.12; החדשות היחידות — הודעת מועד דוח Q4/FY26. הנחיית FY26 (core EPS +2.5–3.5%, 8.10) ללא שינוי. D2/D3 כמו קודם (Q2/Q3 2026 הכנסות +6.4%/+5.6%, מרווח עלה); D5 לא (P/E 17.8).",
+ "trigger": [
+  "חדשות מהותיות רעות: A $400,000 Portfolio in PepsiCo, Franklin Templeton and STAG Industrial Yields 4"
+ ],
+ "review_date": "2026-12-25",
  "review_round": "v2",
  "protocol": "v2",
  "checks": [
@@ -68,6 +80,7 @@
   "2026-11-29 weekly: nothing new (deforestation-sourcing PR already noted 22.11; FY26 guide unchanged; no code)",
   "2026-12-06 weekly: nothing new — no 8-K/guidance change since 29.11; FY26 guide unchanged; no code.",
   "2026-12-13 weekly: nothing new — U.S. leadership reshuffle + One North America delivery-integration pilot halted (CNBC/RTTNews 09.12.2026) — organizational, no guidance change or charge; Q4 report date announced only; no code.",
-  "2026-12-20 weekly: nothing new - headline feed only (12 items, all 18.12), EDGAR not checked, no web search; only commentary incl. a 'rising Elliott pressure' opinion headline and an analyst target; no guidance-change headline; no code."
+  "2026-12-20 weekly: nothing new - headline feed only (12 items, all 18.12), EDGAR not checked, no web search; only commentary incl. a 'rising Elliott pressure' opinion headline and an analyst target; no guidance-change headline; no code.",
+  "2026-12-25 news (dividend-portfolio article, not a company event): EDGAR no 8-K since 14.12; only Q4 report-date PR; FY26 guide unchanged; no code"
  ]
 }

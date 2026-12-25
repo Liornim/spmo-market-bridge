@@ -10,11 +10,11 @@
  "capital_allocation": "אין דילול (מניות ~25.93B יציבות); אין באיבק; דיבידנד עולה — TWD 18 (2025) → 24 (2026, +33%). השקעה נוספת של $100B באריזונה.",
  "cyclicality": "partly — יציקה מחזורית (2023: הכנסות −4.5%, רווח נקי −15.6%); מרווחים כיום בשיא היסטורי ומונעי AI, אך הביקוש עולה על ההיצע עד 2027+ לפי ההנהלה.",
  "structural_risks": "גיאופוליטיקה סין-טייוואן (סיכון זנב קיומי); מכסי Section 232; ריכוזיות לקוחות — שני לקוחות 19% ו-17% מהכנסות 2025; דילול מרווחים מפאבים בחו\"ל; שער TWD.",
- "valuation": "FAIR — current_state 19.11: מחיר 352.0$, שווי 1.83T$; על קצב EPS Q3-26 (~18.5$ שנתי ל-ADR) ≈19x מול צמיחת EPS +69%.",
+ "valuation": "FAIR — current_state 24.12.2026: מחיר 348.22$, שווי 1.81T$; ~14x רווח צפוי (TIKR 16.12) מול צמיחת הכנסות 2026 ~44% (USD).",
  "red_flags": "none קשיח. דגל צהוב: סיכון גיאופוליטי טייוואן שאינו ניתן לגידור.",
  "final_quality": "CORE",
  "override": false,
- "reason": "ירידת מחיר מגזרית ללא עובדה חדשה של TSMC — אין קוד, נשאר CORE.",
+ "reason": "הטריגר (ARK קנתה TSM) אינו עובדה של החברה; 6-K מ-16–23.12 שגרתיים (פאב טקסס 22.6B$, דירקטורים באריזונה, דיווח בעלי עניין) — אין קוד, CORE נשאר.",
  "sources": [
   {
    "title": "TSMC Q2 2026 Earnings Call Transcript",
@@ -90,6 +90,36 @@
    "title": "TSMC November 2026 Revenue Report",
    "date": "2026-12-10",
    "url": "https://pr.tsmc.com/english/news/3361"
+  },
+  {
+   "title": "TSMC 6-K: plan to build advanced fab in Texas",
+   "date": "2026-12-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm"
+  },
+  {
+   "title": "TSMC 6-K: month-end insider/asset report (Nov 2026)",
+   "date": "2026-12-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm"
+  },
+  {
+   "title": "TrendForce: New U.S. curbs hit Taiwan ASIC design houses; TSMC reportedly pauses Chinese shipments",
+   "date": "2026-12-08",
+   "url": "https://www.trendforce.com/news/2026/12/08/news-new-u-s-curbs-hit-taiwans-asic-design-houses-as-tsmc-reportedly-pauses-chinese-shipments-wafer-starts-at-risk-in-1q27/"
+  },
+  {
+   "title": "Focus Taiwan: TSMC November revenue; BIS rules impact expected limited",
+   "date": "2026-12-10",
+   "url": "https://focustaiwan.tw/business/202612100011"
+  },
+  {
+   "title": "TSMC secures one-year US export license for Nanjing (Benzinga via AOL)",
+   "date": "2026-12",
+   "url": "https://www.aol.com/finance/tsmc-secures-one-us-export-043117044.html"
+  },
+  {
+   "title": "TIKR: Cathie Wood just bought $11 million of Taiwan Semiconductor",
+   "date": "2026-12-16",
+   "url": "https://www.tikr.com/blog/cathie-wood-just-bought-11-million-of-taiwan-semiconductor"
   }
  ],
  "previous_final": "CORE",
@@ -98,13 +128,14 @@
  "override_evidence": {
   "D-checks": "D2: Q2-26 ו-Q3-26 הכנסות +40%+ — לא. D3: מזומן נטו, מניות יציבות 25.93B — לא. D1: יציקת שבבים (foundry) אינה ברשימה הסגורה (commodities, semicap/memory, autos, housing, industrials, energy) ולכן לא הופעל. לתיעוד בלבד: EPS 2024 NT$44.67 מול ממוצע 2020–2023 ‏NT$28.4 = 1.57x; ו-EPS Q3-26 מתוקנן שנתי (117.7) מול ממוצע 2020–2024 (31.7) ≈ 3.7x (הערכה גסה). אם נועם יחליט שיציקה נחשבת מחזורית — D1 יתקיים ו-TSM תעבור ל-WATCH. D4: אין אירוע מכסים חדש מתועד מאז 13.10.",
   "D-checks-2026-11-13": "טריגר תזוזה +10% — מחיר לבדו אינו קוד. עובדה חדשה: הכנסות אוקטובר 2026 NT$586.9B (+14.7% חודשי, +59.7% שנתי); ינואר–אוקטובר NT$4,485.6B (+43.3%) (TSMC 6-K, 10.11.2026). D2 לא; D3 לא; D4 לא — אין רגולציה שנחקקה. D1 כמו קודם: foundry אינה ברשימה הסגורה (שאלה פתוחה לנועם).",
-  "D-checks-2026-11-21": "אין קוד. ירידה של ~12% מאז 13.11: 5.11 ‏-10.8% בירידה מגזרית (TIKR: 'no news of its own'), 12.11 ‏-1.9% סביב התפטרות מנכ\"ל Nvidia (אירוע צד לקוח), 17.11 ‏-3.4% מסיבות מאקרו כלליות. אין קיצוץ הנחיה (Q4 ‏52.3–54.3B$), הכנסות אוקטובר +59.7% YoY, אין רגולציה/מכס שנחקק, אין אובדן לקוח ≥10%. D1 לא חל (foundry לא ברשימה). D2/D3 ללא שינוי."
+  "D-checks-2026-11-21": "אין קוד. ירידה של ~12% מאז 13.11: 5.11 ‏-10.8% בירידה מגזרית (TIKR: 'no news of its own'), 12.11 ‏-1.9% סביב התפטרות מנכ\"ל Nvidia (אירוע צד לקוח), 17.11 ‏-3.4% מסיבות מאקרו כלליות. אין קיצוץ הנחיה (Q4 ‏52.3–54.3B$), הכנסות אוקטובר +59.7% YoY, אין רגולציה/מכס שנחקק, אין אובדן לקוח ≥10%. D1 לא חל (foundry לא ברשימה). D2/D3 ללא שינוי.",
+  "D-checks-2026-12-25": "אין קוד. עובדות חדשות: 6-K 17.12.2026 — פאב 2nm בטקסס, capex ~22.6B$ (השקעה, לא שינוי הנחיה); 6-K 16.12 (דירקטורים TSMC Arizona) ו-23.12 (דיווח חודשי בעלי עניין) שגרתיים. ARK קנתה 33,515 מניות (TIKR 16.12) — לא קוד. D4 נבדק: כללי BIS מ-19.11.2026 נחקקו, ודווח (Commercial Times דרך TrendForce 8.12) שהשילוח ללקוחות סיניים מסוימים הושהה עד לרישיונות — ללא כימות השפעה, הנחיית Q4 52.3–54.3B$ ו-~44% ל-2026 לא שונתה (Focus Taiwan 10.12); Nanjing (~2.4% מההכנסות, דוח שנתי 2024) קיבלה רישיון שנתי. לא 'פגיעה בסגמנט ליבה' — אין D4. D2/D3 כמו קודם (נובמבר +63.5% YoY)."
  },
- "review_date": "2026-12-20",
+ "review_date": "2026-12-25",
  "review_round": "v2",
  "protocol": "v2",
  "trigger": [
-  "תזוזה -12% מאז הסקירה"
+  "חדשות מהותיות רעות: Cathie Wood Loads Up on TSMC Stock, Cuts Anthropic Stake"
  ],
  "checks": [
   "2026-11-01 weekly: no 8-K-equivalent/guidance change since 22.10. News 16.10.2026: Taiwan's economy minister said the government 'plans to add' AI servers/advanced chips to its export control list — not enacted, no timeline, so no D4; no code.",
@@ -114,6 +145,7 @@
   "2026-11-29 weekly: nothing new — November revenue not yet out (due ~10.12); no guidance change; no code",
   "2026-12-06 weekly: nothing new — November revenue not yet out (~10.12); no guidance change/enacted export rule; no code",
   "2026-12-13 weekly: nothing new — November 2026 revenue (6-K 10.12.2026, pr.tsmc.com/english/news/3361): NT$561.9B, +63.5% YoY, -4.3% MoM; Jan-Nov +45.3% YoY; no guidance change/enacted export rule; no code.",
-  "2026-12-20 weekly: new fact, no code - TSMC picked Brazos County, Texas for a $22.6B chip campus, Texas state grant $261M (reported 16.12.2026, thestar.com.my/tech/tech-news/2026/12/16/tsmc-picks-texas-for-new-226-billion-chip-campus-governor-says; fourweekmba.com; search results, pages not opened); investment, no guidance change/ruling. Headline feed (capped, 18.12 only) + 1 search; 6-K not checked; CORE stands."
+  "2026-12-20 weekly: new fact, no code - TSMC picked Brazos County, Texas for a $22.6B chip campus, Texas state grant $261M (reported 16.12.2026, thestar.com.my/tech/tech-news/2026/12/16/tsmc-picks-texas-for-new-226-billion-chip-campus-governor-says; fourweekmba.com; search results, pages not opened); investment, no guidance change/ruling. Headline feed (capped, 18.12 only) + 1 search; 6-K not checked; CORE stands.",
+  "2026-12-25 news (ARK buys TSM): not a company fact; 6-Ks 16/17/23.12 routine (Texas 2nm fab ~US$22.6B capex); BIS rules of 19.11 + reported China-customer shipment pause unquantified, guidance unchanged, Nanjing (~2.4% rev) got annual license -> no D4; no code"
  ]
 }

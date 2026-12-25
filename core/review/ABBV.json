@@ -10,11 +10,11 @@
  "capital_allocation": "עובדה (EDGAR): דיבידנד 11.7B (FY25), רכישות קטנות (~1B); share_chg3 0.0%, SBC 1.5% — אין דילול. BD אגרסיבי (Apogee). | 30.10.2026: דיבידנד רבעוני הועלה 5.2% ל-1.82$ (מפב' 2027).",
  "cyclicality": "no — ביקוש תרופתי לא מחזורי; הסיכון הוא מחזור פטנטים (LOE), לא מחזור כלכלי.",
  "structural_risks": "ריכוזיות (Skyrizi+Rinvoq ~47% מההכנסות), לחץ מחירים (IRA/Medicare), תלות ב-pipeline ו-M&A לפני LOE של Skyrizi/Rinvoq בעשור הבא, מינוף עולה.",
- "valuation": "FAIR — current_state 18.12.2026: מחיר 285.23$, P/E TTM 48.9 (מעוות ע\"י הפחתות/IPR&D), ≈20.4x אמצע הנחיית adj EPS 2026 (13.97); FCF yield 3.7%.",
+ "valuation": "FAIR — current_state 24.12.2026: מחיר 292.84$, P/E TTM 50.2 (מעוות ע\"י הפחתות/IPR&D), ≈21x אמצע הנחיית adj EPS 2026 (13.97); FCF yield 3.6%.",
  "red_flags": "אין דגל אדום קשה. צהובים: כיסוי ריבית קרוב לרף ויורד עם Apogee, ריכוזיות בשני מוצרים, פער GAAP/adjusted גדול.",
  "final_quality": "CORE",
  "override": false,
- "reason": "רישיון תרופת השמנה בהיקף עד 2.2B$ (מקדמה 150M$) הוא עסקה זניחה ולא אירוע רע ל-AbbVie — אין קוד, CORE נשאר.",
+ "reason": "הטריגר (ירידות VKTX/GPCR/MBX בעקבות עסקת Raynovent) הוא אירוע של מתחרים, ועסקת RAY1225 כבר נבדקה ב-22.12 — אין עובדה חדשה, אין קוד, CORE נשאר.",
  "sources": [
   {
    "title": "AbbVie Q2 2026 earnings call highlights (MarketBeat via Nasdaq)",
@@ -60,17 +60,27 @@
    "title": "Viking Therapeutics plunges after AbbVie inks obesity pact with Raynovent (Seeking Alpha)",
    "date": "2026-12-21",
    "url": "https://seekingalpha.com/news/4685089-viking-therapeutics-plunges-after-abbvie-inks-obesity-pact-with-raynovent"
+  },
+  {
+   "title": "SEC EDGAR submissions ABBV (no 8-K 14–25.12.2026)",
+   "date": "2026-12-25",
+   "url": "https://data.sec.gov/submissions/CIK0001551152.json"
+  },
+  {
+   "title": "AbbVie Enters into Exclusive Licensing Agreement with Raynovent (PR Newswire via Morningstar)",
+   "date": "2026-12-21",
+   "url": "https://www.morningstar.com/news/pr-newswire/20261221cg24141/abbvie-enters-into-exclusive-licensing-agreement-with-raynovent-expanding-obesity-pipeline"
   }
  ],
- "review_date": "2026-12-22",
+ "review_date": "2026-12-25",
  "review_round": "v2",
  "default_source": "SEC EDGAR screen",
  "previous_final": "CORE",
  "default_label": "CORE",
  "override_code": [],
- "override_evidence": "אין קוד חדש. העובדה החדשה: רישיון RAY1225 (GLP-1/GIP) מ-Guangdong Raynovent, 21.12.2026 — 150M$ מקדמה + עד 2.05B$ אבני דרך (עד ~2.2B$) + תמלוגים. זניח מול הכנסות ~60B$/שנה; לא רכישה, אין דילול, אין שינוי הנחיה. הירידה היא של Viking (VKTX −27.7%), לא של AbbVie (+0.7%). D1–D5 לא מתקיימים (D2 כבר נבדק על Q2+Q3/26: הכנסות +10.2%).",
+ "override_evidence": "אין קוד. אין עובדה חדשה מאז 22.12: EDGAR submissions (נבדק 25.12) — אין 8-K/10-Q מ-14.12; הכותרת בתור עוסקת בירידת מניות מתחרות (VKTX/GPCR/MBX) בשל עסקת Raynovent מ-21.12 (150M$ מקדמה, עד ~2.2B$) שכבר תועדה כזניחה. D1–D5 לא מתקיימים; D2 כמו קודם (Q2+Q3/26 הכנסות +10.2%).",
  "trigger": [
-  "חדשות מהותיות רעות: Viking Therapeutics Sinks 26% as AbbVie’s $2.2 Billion Obesity Deal Dents Takeov"
+  "חדשות מהותיות רעות: VKTX, GPCR, MBX Stocks Drop This Christmas Week As AbbVie-Raynovent Obesity Drug"
  ],
  "checks": [
   "2026-10-25 weekly: nothing new",
@@ -82,7 +92,8 @@
   "2026-12-06 weekly: nothing new — no new 8-K/guidance change since 29.11; no code.",
   "2026-12-13 weekly: nothing new — EDGAR submissions checked 13.12: no 8-K/10-Q filed 05-13.12.2026; web news search: no guidance change or material news since 06.12; no code.",
   "2026-12-20 weekly: no code - fact missing from earlier checks: 04.12.2026 AbbVie/Genmab said the U.S. filing of epcoritamab + R-CHOP (1L DLBCL) is delayed after FDA feedback on Phase 3 EPCORE DLBCL-2; independent re-assessment of existing data, no new date, no financial guidance effect mentioned (https://news.abbvie.com/2026-12-04-AbbVie-and-Genmab-Provide-Update-on-Epcoritamab-Regulatory-Timeline). Pipeline timing, not D4. Headline only: positive Phase 3 in hidradenitis suppurativa (18.12). Checked: Yahoo headline feed (12 newest headlines, dated 16-18.12 only), one web search, that page; EDGAR not checked.",
-  "2026-12-22 news (Raynovent RAY1225 license 21.12, 150M$ upfront / up to ~2.2B$): immaterial, no guidance change — no code"
+  "2026-12-22 news (Raynovent RAY1225 license 21.12, 150M$ upfront / up to ~2.2B$): immaterial, no guidance change — no code",
+  "2026-12-25 news (competitors VKTX/GPCR/MBX drop on the Raynovent deal): same 21.12 deal already reviewed 22.12; EDGAR: no 8-K since 14.12; no guidance change; no code"
  ],
  "protocol": "v2"
 }
