@@ -1,17 +1,17 @@
-# Nightly 2026-12-25: FAIL
+# Nightly 2026-12-26: FAIL
 
-- archive sync with Alpaca: PASS — source: Alpaca SIP (all US exchanges), 2026-12-19..2026-12-24; minutes from Alpaca: 179731 (+ 1049 no-trade minutes carried flat); minutes inserted: 27510; minutes with prices corrected to Alpaca: 4; minutes with volume corrected to Alpaca: 150; rows deleted (not a session minute): 0; not on Alpaca (archive untouched): none; symbols failed: 0
+- archive sync with Alpaca: PASS — source: Alpaca SIP (all US exchanges), 2026-12-20..2026-12-25; minutes from Alpaca: 179731 (+ 1049 no-trade minutes carried flat); minutes inserted: 0; minutes with prices corrected to Alpaca: 1; minutes with volume corrected to Alpaca: 147; rows deleted (not a session minute): 0; not on Alpaca (archive untouched): none; symbols failed: 0
 - archive audit: 524 symbol-sessions, 524 complete, 0 before the symbol's first data day (not gaps), 0 known-unfillable (in the old baseline), 0 NEW problems
 - independent count check: 524 symbol-sessions, 524 OK, 0 before the symbol's first data day, 0 known-unfillable, 0 NEW problems
 - audit vs count-check agreement: 524/524
 - accuracy vs Alpaca: 131 sampled symbol-days, 44218 minutes compared — missing 1686, extra 0, price mismatches 0, volume mismatches 0, no source 0
 - main table: FAIL — sessions 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24
-- main table <- archive: PASS — symbol-sessions read: 258, skipped (unchanged, counts equal): 659; minutes inserted: 27510; minutes corrected to the archive: 154; symbols failed: 0
+- main table <- archive: PASS — symbol-sessions read: 131, skipped (unchanged, counts equal): 786; minutes inserted: 0; minutes corrected to the archive: 148; symbols failed: 0
 - history files (R2): PASS — range: 2021-12..2026-11; files written: 0 (regular minutes 0, pre/after minutes 0, 0.0 MB); already there (skipped): 7793; symbol-months without trades (not listed yet): 67; files in the bucket: 8047, 966.6 MB; failed: 0
-- database prune: PASS — cutoff: days before 2026-11-29 (keep 25 days); symbol-days deleted (identical to their history file): 0 (0 rows); kept because the month has no file yet: 0; kept because the file differs: 0
-- pre/after-market: PASS — inserted 9828, prices corrected 0, rows in archive_ext_bars 375465
+- database prune: PASS — cutoff: days before 2026-11-30 (keep 25 days); symbol-days deleted (identical to their history file): 0 (0 rows); kept because the month has no file yet: 0; kept because the file differs: 0
+- pre/after-market: PASS — inserted 0, prices corrected 2, rows in archive_ext_bars 375465
 - database size: 471 MB of 500 MB (free plan)
-- Supabase egress this run: 43 MB — archive_audit 13.7, archive_sync 11.6, bars_from_archive 10.3, ext_sync 4.2, qa_accuracy_check 3.4, names_sync 0.0, hist_build 0.0, archive_from_bars 0.0, bars_trim 0.0, db_prune 0.0, qa_count_check 0.0
+- Supabase egress this run: 40 MB — archive_sync 13.7, archive_audit 13.7, ext_sync 5.0, bars_from_archive 4.5, qa_accuracy_check 3.4, names_sync 0.0, hist_build 0.0, archive_from_bars 0.0, bars_trim 0.0, db_prune 0.0, qa_count_check 0.0
 
 ## Failures
 - accuracy: AAPL 2026-12-24 missing=141 price_mismatch=0

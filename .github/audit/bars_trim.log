@@ -2,7 +2,7 @@ keep in bars: 2026-12-16 2026-12-17 2026-12-18 2026-12-21 2026-12-22 2026-12-23 
 
 ## main table (bars)
 sessions kept: 2026-12-16, 2026-12-17, 2026-12-18, 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24
-rows deleted: 51090; symbols skipped for safety: 0
+rows deleted: 0; symbols skipped for safety: 0
 rows older than 2026-12-16 left in bars: 0
 symbol-sessions complete (390/390): 786/917
   INCOMPLETE AAPL 2026-12-24: 210/390
@@ -137,4 +137,4 @@ symbol-sessions complete (390/390): 786/917
   INCOMPLETE XLY 2026-12-24: 210/390
   INCOMPLETE XOM 2026-12-24: 210/390
 BARS_VERDICT: FAIL
-EGRESS bars_trim.mjs: 0.0 MB in 1705 Supabase requests
+EGRESS bars_trim.mjs: 0.0 MB in 1050 Supabase requests
