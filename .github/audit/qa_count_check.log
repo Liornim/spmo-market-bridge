@@ -1,15 +1,25 @@
-QA count check — 131 symbols × 4 sessions (2026-12-20 → 2026-12-24), method: exact server-side COUNT per symbol-day
-Requests: 1049 (retries 0), 36.0s. CSV: /home/runner/work/spmo-market-bridge/spmo-market-bridge/.github/audit/qa_count.csv
+QA count check — 131 symbols × 14 sessions (2026-12-05 → 2026-12-24), method: exact server-side COUNT per symbol-day
+Requests: 3669 (retries 0), 95.2s. CSV: /home/runner/work/spmo-market-bridge/spmo-market-bridge/.github/audit/qa_count.csv
 
-Symbol-days checked: 524
-  OK    524
+Symbol-days checked: 1834
+  OK    1834
   SHORT 0
   OVER  0
   EMPTY 0
-  Bars: session 180780 / expected 180780 (100.00%); outside-session 0
+  Bars: session 691680 / expected 691680 (100.00%); outside-session 0
 
 Per date:
 date         OK/total   session bars / expected     outside-session
+2026-12-07   131/131     51090 / 51090   100.00%   0
+2026-12-08   131/131     51090 / 51090   100.00%   0
+2026-12-09   131/131     51090 / 51090   100.00%   0
+2026-12-10   131/131     51090 / 51090   100.00%   0
+2026-12-11   131/131     51090 / 51090   100.00%   0
+2026-12-14   131/131     51090 / 51090   100.00%   0
+2026-12-15   131/131     51090 / 51090   100.00%   0
+2026-12-16   131/131     51090 / 51090   100.00%   0
+2026-12-17   131/131     51090 / 51090   100.00%   0
+2026-12-18   131/131     51090 / 51090   100.00%   0
 2026-12-21   131/131     51090 / 51090   100.00%   0
 2026-12-22   131/131     51090 / 51090   100.00%   0
 2026-12-23   131/131     51090 / 51090   100.00%   0
@@ -18,5 +28,5 @@ date         OK/total   session bars / expected     outside-session
 Non-OK symbol-days: 0
 symbol   date         status  session  day  expected  note
 
-Symbols whose first data day is after 2026-12-21: 0
-EGRESS qa_count_check.mjs: 0.0 MB in 1049 Supabase requests
+Symbols whose first data day is after 2026-12-07: 0
+EGRESS qa_count_check.mjs: 0.0 MB in 3669 Supabase requests
