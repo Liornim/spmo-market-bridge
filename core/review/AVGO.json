@@ -55,6 +55,11 @@
    "title": "Broadcom Q4 & FY2026 financial results and quarterly dividend (press release)",
    "date": "2026-12-09",
    "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026"
+  },
+  {
+   "title": "Broadcom FY2026 Form 10-K (EDGAR)",
+   "date": "2026-12-16",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm"
   }
  ],
  "previous_final": "CORE",
@@ -65,9 +70,10 @@
  "override_evidence": "U2 (דילול מרכישה במימון מניות): VMware נסגרה 22.11.2023 והונפקו ~544M מניות (מותאם split 10:1) — זה ה-share_chg3 14.5% (EDGAR FY). מאז הסגירה: מניות מדוללות 4,799M (Q2 FY24, 5.5.2024, הרבעון המלא הראשון אחרי הסגירה) → 4,887M (Q3 FY26, 2.8.2026) = +1.8% ב-2.25 שנים ≈ +0.8%/שנה (≤2%), SBC 9.5% מההכנסות (≤15%). מקור: EDGAR companyfacts quarterly shares_diluted. אחרי התיקון אין כשלים → CORE. D2: הכנסות +47.9%/+85.5% ורווח תפעולי +85%/+171% ב-Q2/Q3 FY26 — לא. D3: FCF חיובי, ND/EBITDA 0.72 — לא. D5: לא. | 2026-11-11: אין קוד חדש. תזוזת מחיר בלבד (+13% מאז 8.11); אין 8-K/שינוי הנחיה חדש; דוח Q4 FY26 צפוי בדצמבר. U2 (דילול VMware, +0.8%/שנה מאז הסגירה) נשאר בתוקף. | 2026-12-13: Q4 FY26 (09.12.2026) — rev 35.44B (+97%), GAAP OI 19.44B (+159%), FCF 13.34B, diluted shares 4,882M (+~0.7%/yr since Q2 FY24) -> U2 stands, no D2/D3.",
  "trigger": [
   "תזוזה +13% מאז הסקירה",
-  "דוח Q4 FY26 (09.12.2026) + weekly"
+  "דוח Q4 FY26 (09.12.2026) + weekly",
+  "חדשות מהותיות רעות: Michael Burry Warns Netflix Could Make A 'Big Dumb Deal' After Warner Bros Disco"
  ],
- "review_date": "2026-12-20",
+ "review_date": "2026-12-27",
  "review_round": "v2",
  "protocol": "v2",
  "checks": [
@@ -78,6 +84,7 @@
   "2026-11-29 weekly: nothing new (no 8-K/guidance change; Q4 FY26 report still set for 09.12.2026; U2 stands; no code)",
   "2026-12-06 weekly: nothing new — no 8-K/guidance change; Q4 FY26 report set for 09.12.2026 (Broadcom IR); U2 stands; no code",
   "2026-12-13 weekly + report (Q4 FY26, 09.12.2026): no code. Q4 rev 35,442M vs 18,015M (+97%), GAAP OI 19,436M vs 7,508M (+159%); Q3+Q4 FY26 rev 65.0B vs ~34.0B (+91%) -> no D2. FCF Q4 13,344M (positive 4/4) -> no D3. Diluted shares 4,882M (Q4 FY26) vs 4,799M (Q2 FY24) = ~+0.7%/yr since VMware close -> U2 stands. Guide Q1 FY27 rev ~38.7B (+~100%); dividend +11% to 0.72$; new 20B buyback. CORE stands.",
-  "2026-12-20 weekly: nothing new - headline feed 18-19.12 only (capped at 12 items, EDGAR not checked): Musk denial of a reported SpaceX-Broadcom chip deal (18.12, headline only) is not a lost customer; U2 unchanged; no code."
+  "2026-12-20 weekly: nothing new - headline feed 18-19.12 only (capped at 12 items, EDGAR not checked): Musk denial of a reported SpaceX-Broadcom chip deal (18.12, headline only) is not a lost customer; U2 unchanged; no code.",
+  "2026-12-27 news re-review: trigger headline (Burry warns Netflix could make a 'big dumb deal' after Warner Bros Discovery) is about Netflix/WBD, not Broadcom — mis-attributed, no AVGO fact. Also read FY26 10-K (EDGAR 16.12.2026, 0001730168-26-000094): clean ICFR opinion, disclosure controls effective, no restatement; FY26 OCF 47,239M - capex 1,958M = FCF ~45.3B; one distributor 49% of revenue (28%/32% prior yrs; distributor, not a lost end customer) -> no D3/D4; no new quarter beyond Q4 FY26 already reviewed 13.12; no code, CORE stands."
  ]
 }
