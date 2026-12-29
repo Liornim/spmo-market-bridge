@@ -1,4 +1,4 @@
-qa_accuracy vs alpaca: 131 symbols, 2 trading days in 2026-12-23..2026-12-27, 1/symbol
+qa_accuracy vs alpaca: 131 symbols, 2 trading days in 2026-12-24..2026-12-28, 1/symbol
   ...10/131 symbols
   ...20/131 symbols
   ...30/131 symbols
@@ -14,113 +14,114 @@ qa_accuracy vs alpaca: 131 symbols, 2 trading days in 2026-12-23..2026-12-27, 1/
   ...130/131 symbols
 
 === TOTALS ===
-symbol-days sampled : 131  (OK 66, ISSUES 65, NO_SOURCE 0)
-minutes compared    : 39047
-MISSING             : 2813
+symbol-days sampled : 131  (OK 65, ISSUES 66, NO_SOURCE 0)
+minutes compared    : 38820
+MISSING             : 3034
 EXTRA               : 0  (of which flat v=0 bars where Yahoo has no row: 0)
 PRICE_MISMATCH (min): 0
 YAHOO_UNSTABLE (min): 0  (Yahoo answered these minutes differently on a second read; not counted against the archive)
 VOLUME_MISMATCH     : 0
-carried-forward OK  : 343  (Yahoo null OHLC, archive flat v=0)
+carried-forward OK  : 390  (Yahoo null OHLC, archive flat v=0)
 
-=== SYMBOL-DAYS WITH ISSUES / NO SOURCE (65) ===
-  AAPL 2026-12-24 ISSUES compared=210 missing=141 extra=0(flat 0) price=0 volume=0
-  ABBV 2026-12-24 ISSUES compared=210 missing=19 extra=0(flat 0) price=0 volume=0
-  ABT 2026-12-24 ISSUES compared=210 missing=5 extra=0(flat 0) price=0 volume=0
-  ADI 2026-12-24 ISSUES compared=210 missing=5 extra=0(flat 0) price=0 volume=0
-  AMD 2026-12-24 ISSUES compared=210 missing=167 extra=0(flat 0) price=0 volume=0
-  ASML 2026-12-24 ISSUES compared=210 missing=77 extra=0(flat 0) price=0 volume=0
-  AVGO 2026-12-24 ISSUES compared=210 missing=145 extra=0(flat 0) price=0 volume=0
-  AXP 2026-12-24 ISSUES compared=210 missing=17 extra=0(flat 0) price=0 volume=0
-  BAC 2026-12-24 ISSUES compared=210 missing=62 extra=0(flat 0) price=0 volume=0
-  BITX 2026-12-24 ISSUES compared=210 missing=160 extra=0(flat 0) price=0 volume=0
-  BKNG 2026-12-24 ISSUES compared=209 missing=3 extra=0(flat 0) price=0 volume=0
-  BLK 2026-12-24 ISSUES compared=210 missing=5 extra=0(flat 0) price=0 volume=0
-  BMY 2026-12-24 ISSUES compared=210 missing=16 extra=0(flat 0) price=0 volume=0
-  BRK-B 2026-12-24 ISSUES compared=210 missing=38 extra=0(flat 0) price=0 volume=0
-  BSX 2026-12-24 ISSUES compared=210 missing=16 extra=0(flat 0) price=0 volume=0
-  CB 2026-12-24 ISSUES compared=205 missing=2 extra=0(flat 0) price=0 volume=0
-  COIN 2026-12-24 ISSUES compared=210 missing=94 extra=0(flat 0) price=0 volume=0
-  COP 2026-12-24 ISSUES compared=210 missing=4 extra=0(flat 0) price=0 volume=0
-  CRM 2026-12-24 ISSUES compared=210 missing=31 extra=0(flat 0) price=0 volume=0
-  CVX 2026-12-24 ISSUES compared=210 missing=15 extra=0(flat 0) price=0 volume=0
-  DELL 2026-12-24 ISSUES compared=210 missing=72 extra=0(flat 0) price=0 volume=0
-  DIS 2026-12-24 ISSUES compared=210 missing=21 extra=0(flat 0) price=0 volume=0
-  ELV 2026-12-24 ISSUES compared=210 missing=2 extra=0(flat 0) price=0 volume=0
-  FISV 2026-12-24 ISSUES compared=210 missing=9 extra=0(flat 0) price=0 volume=0
-  GOOGL 2026-12-24 ISSUES compared=210 missing=151 extra=0(flat 0) price=0 volume=0
-  GS 2026-12-24 ISSUES compared=208 missing=11 extra=0(flat 0) price=0 volume=0
-  HOOD 2026-12-24 ISSUES compared=210 missing=139 extra=0(flat 0) price=0 volume=0
-  IBM 2026-12-24 ISSUES compared=210 missing=11 extra=0(flat 0) price=0 volume=0
-  ICE 2026-12-24 ISSUES compared=199 missing=5 extra=0(flat 0) price=0 volume=0
-  INTU 2026-12-24 ISSUES compared=210 missing=5 extra=0(flat 0) price=0 volume=0
-  ISRG 2026-12-24 ISSUES compared=207 missing=8 extra=0(flat 0) price=0 volume=0
-  KKR 2026-12-24 ISSUES compared=209 missing=2 extra=0(flat 0) price=0 volume=0
-  LMT 2026-12-24 ISSUES compared=200 missing=9 extra=0(flat 0) price=0 volume=0
-  MA 2026-12-24 ISSUES compared=210 missing=18 extra=0(flat 0) price=0 volume=0
-  MCD 2026-12-24 ISSUES compared=208 missing=4 extra=0(flat 0) price=0 volume=0
-  MDLZ 2026-12-24 ISSUES compared=210 missing=2 extra=0(flat 0) price=0 volume=0
-  META 2026-12-24 ISSUES compared=210 missing=103 extra=0(flat 0) price=0 volume=0
-  MRSH 2026-12-24 ISSUES compared=202 missing=1 extra=0(flat 0) price=0 volume=0
-  MRVL 2026-12-24 ISSUES compared=210 missing=147 extra=0(flat 0) price=0 volume=0
-  NFLX 2026-12-24 ISSUES compared=210 missing=119 extra=0(flat 0) price=0 volume=0
-  PANW 2026-12-24 ISSUES compared=210 missing=71 extra=0(flat 0) price=0 volume=0
-  PEP 2026-12-24 ISSUES compared=210 missing=16 extra=0(flat 0) price=0 volume=0
-  PG 2026-12-24 ISSUES compared=210 missing=19 extra=0(flat 0) price=0 volume=0
-  PGR 2026-12-24 ISSUES compared=181 missing=3 extra=0(flat 0) price=0 volume=0
-  PLD 2026-12-24 ISSUES compared=203 missing=5 extra=0(flat 0) price=0 volume=0
-  QCOM 2026-12-24 ISSUES compared=210 missing=9 extra=0(flat 0) price=0 volume=0
-  RTX 2026-12-24 ISSUES compared=210 missing=4 extra=0(flat 0) price=0 volume=0
-  SCHW 2026-12-24 ISSUES compared=210 missing=5 extra=0(flat 0) price=0 volume=0
-  SHOP 2026-12-24 ISSUES compared=210 missing=23 extra=0(flat 0) price=0 volume=0
-  SMCI 2026-12-24 ISSUES compared=210 missing=117 extra=0(flat 0) price=0 volume=0
-  SNOW 2026-12-24 ISSUES compared=210 missing=21 extra=0(flat 0) price=0 volume=0
-  SO 2026-12-24 ISSUES compared=210 missing=7 extra=0(flat 0) price=0 volume=0
-  SOFI 2026-12-24 ISSUES compared=210 missing=129 extra=0(flat 0) price=0 volume=0
-  SPY 2026-12-24 ISSUES compared=210 missing=154 extra=0(flat 0) price=0 volume=0
-  UBER 2026-12-24 ISSUES compared=210 missing=49 extra=0(flat 0) price=0 volume=0
-  UNH 2026-12-24 ISSUES compared=210 missing=31 extra=0(flat 0) price=0 volume=0
-  V 2026-12-24 ISSUES compared=210 missing=28 extra=0(flat 0) price=0 volume=0
-  VOO 2026-12-24 ISSUES compared=210 missing=100 extra=0(flat 0) price=0 volume=0
-  VRTX 2026-12-24 ISSUES compared=186 missing=2 extra=0(flat 0) price=0 volume=0
-  VZ 2026-12-24 ISSUES compared=210 missing=44 extra=0(flat 0) price=0 volume=0
-  WFC 2026-12-24 ISSUES compared=210 missing=11 extra=0(flat 0) price=0 volume=0
-  XLF 2026-12-24 ISSUES compared=210 missing=35 extra=0(flat 0) price=0 volume=0
-  XLK 2026-12-24 ISSUES compared=210 missing=33 extra=0(flat 0) price=0 volume=0
-  XLY 2026-12-24 ISSUES compared=210 missing=3 extra=0(flat 0) price=0 volume=0
-  XOM 2026-12-24 ISSUES compared=210 missing=33 extra=0(flat 0) price=0 volume=0
+=== SYMBOL-DAYS WITH ISSUES / NO SOURCE (66) ===
+  ABNB 2026-12-24 ISSUES compared=206 missing=4 extra=0(flat 0) price=0 volume=0
+  ADBE 2026-12-24 ISSUES compared=210 missing=23 extra=0(flat 0) price=0 volume=0
+  ADP 2026-12-24 ISSUES compared=208 missing=4 extra=0(flat 0) price=0 volume=0
+  ALAB 2026-12-24 ISSUES compared=210 missing=83 extra=0(flat 0) price=0 volume=0
+  AMGN 2026-12-24 ISSUES compared=210 missing=7 extra=0(flat 0) price=0 volume=0
+  AMT 2026-12-24 ISSUES compared=201 missing=4 extra=0(flat 0) price=0 volume=0
+  AMZN 2026-12-24 ISSUES compared=210 missing=146 extra=0(flat 0) price=0 volume=0
+  ANET 2026-12-24 ISSUES compared=210 missing=17 extra=0(flat 0) price=0 volume=0
+  APH 2026-12-24 ISSUES compared=210 missing=14 extra=0(flat 0) price=0 volume=0
+  APP 2026-12-24 ISSUES compared=210 missing=23 extra=0(flat 0) price=0 volume=0
+  ARM 2026-12-24 ISSUES compared=210 missing=61 extra=0(flat 0) price=0 volume=0
+  BX 2026-12-24 ISSUES compared=210 missing=5 extra=0(flat 0) price=0 volume=0
+  C 2026-12-24 ISSUES compared=210 missing=4 extra=0(flat 0) price=0 volume=0
+  CAT 2026-12-24 ISSUES compared=210 missing=13 extra=0(flat 0) price=0 volume=0
+  CME 2026-12-24 ISSUES compared=207 missing=3 extra=0(flat 0) price=0 volume=0
+  COST 2026-12-24 ISSUES compared=206 missing=11 extra=0(flat 0) price=0 volume=0
+  CRDO 2026-12-24 ISSUES compared=210 missing=80 extra=0(flat 0) price=0 volume=0
+  CRWD 2026-12-24 ISSUES compared=210 missing=43 extra=0(flat 0) price=0 volume=0
+  CSCO 2026-12-24 ISSUES compared=210 missing=25 extra=0(flat 0) price=0 volume=0
+  DDOG 2026-12-24 ISSUES compared=208 missing=9 extra=0(flat 0) price=0 volume=0
+  DE 2026-12-24 ISSUES compared=188 missing=5 extra=0(flat 0) price=0 volume=0
+  DUK 2026-12-24 ISSUES compared=210 missing=6 extra=0(flat 0) price=0 volume=0
+  ETN 2026-12-24 ISSUES compared=210 missing=7 extra=0(flat 0) price=0 volume=0
+  GE 2026-12-24 ISSUES compared=210 missing=25 extra=0(flat 0) price=0 volume=0
+  GILD 2026-12-24 ISSUES compared=210 missing=6 extra=0(flat 0) price=0 volume=0
+  HD 2026-12-24 ISSUES compared=210 missing=12 extra=0(flat 0) price=0 volume=0
+  HON 2026-12-24 ISSUES compared=193 missing=2 extra=0(flat 0) price=0 volume=0
+  INTC 2026-12-24 ISSUES compared=210 missing=173 extra=0(flat 0) price=0 volume=0
+  JNJ 2026-12-24 ISSUES compared=210 missing=35 extra=0(flat 0) price=0 volume=0
+  JPM 2026-12-24 ISSUES compared=210 missing=40 extra=0(flat 0) price=0 volume=0
+  KLAC 2026-12-24 ISSUES compared=210 missing=23 extra=0(flat 0) price=0 volume=0
+  KO 2026-12-24 ISSUES compared=210 missing=28 extra=0(flat 0) price=0 volume=0
+  LIN 2026-12-24 ISSUES compared=207 missing=3 extra=0(flat 0) price=0 volume=0
+  LLY 2026-12-24 ISSUES compared=210 missing=67 extra=0(flat 0) price=0 volume=0
+  LOW 2026-12-24 ISSUES compared=203 missing=2 extra=0(flat 0) price=0 volume=0
+  LRCX 2026-12-24 ISSUES compared=210 missing=86 extra=0(flat 0) price=0 volume=0
+  MDT 2026-12-24 ISSUES compared=210 missing=3 extra=0(flat 0) price=0 volume=0
+  MRK 2026-12-24 ISSUES compared=210 missing=21 extra=0(flat 0) price=0 volume=0
+  MS 2026-12-24 ISSUES compared=210 missing=13 extra=0(flat 0) price=0 volume=0
+  MSFT 2026-12-24 ISSUES compared=210 missing=132 extra=0(flat 0) price=0 volume=0
+  MSTR 2026-12-24 ISSUES compared=210 missing=171 extra=0(flat 0) price=0 volume=0
+  MU 2026-12-24 ISSUES compared=210 missing=180 extra=0(flat 0) price=0 volume=0
+  NEE 2026-12-24 ISSUES compared=210 missing=14 extra=0(flat 0) price=0 volume=0
+  NOW 2026-12-24 ISSUES compared=210 missing=80 extra=0(flat 0) price=0 volume=0
+  NVDA 2026-12-24 ISSUES compared=210 missing=180 extra=0(flat 0) price=0 volume=0
+  ORCL 2026-12-24 ISSUES compared=210 missing=121 extra=0(flat 0) price=0 volume=0
+  PLTR 2026-12-24 ISSUES compared=210 missing=78 extra=0(flat 0) price=0 volume=0
+  PM 2026-12-24 ISSUES compared=208 missing=9 extra=0(flat 0) price=0 volume=0
+  QQQ 2026-12-24 ISSUES compared=210 missing=168 extra=0(flat 0) price=0 volume=0
+  RBLX 2026-12-24 ISSUES compared=210 missing=22 extra=0(flat 0) price=0 volume=0
+  SBUX 2026-12-24 ISSUES compared=210 missing=12 extra=0(flat 0) price=0 volume=0
+  SMH 2026-12-24 ISSUES compared=210 missing=92 extra=0(flat 0) price=0 volume=0
+  SPGI 2026-12-24 ISSUES compared=200 missing=4 extra=0(flat 0) price=0 volume=0
+  SPMO 2026-12-24 ISSUES compared=210 missing=15 extra=0(flat 0) price=0 volume=0
+  SYK 2026-12-24 ISSUES compared=210 missing=2 extra=0(flat 0) price=0 volume=0
+  T 2026-12-24 ISSUES compared=210 missing=52 extra=0(flat 0) price=0 volume=0
+  TJX 2026-12-24 ISSUES compared=210 missing=9 extra=0(flat 0) price=0 volume=0
+  TMUS 2026-12-24 ISSUES compared=210 missing=2 extra=0(flat 0) price=0 volume=0
+  TQQQ 2026-12-24 ISSUES compared=210 missing=177 extra=0(flat 0) price=0 volume=0
+  TSLA 2026-12-24 ISSUES compared=210 missing=157 extra=0(flat 0) price=0 volume=0
+  TSM 2026-12-24 ISSUES compared=210 missing=138 extra=0(flat 0) price=0 volume=0
+  TXN 2026-12-24 ISSUES compared=210 missing=20 extra=0(flat 0) price=0 volume=0
+  UNP 2026-12-24 ISSUES compared=210 missing=9 extra=0(flat 0) price=0 volume=0
+  WM 2026-12-24 ISSUES compared=181 missing=3 extra=0(flat 0) price=0 volume=0
+  WMT 2026-12-24 ISSUES compared=210 missing=45 extra=0(flat 0) price=0 volume=0
+  XLC 2026-12-24 ISSUES compared=210 missing=6 extra=0(flat 0) price=0 volume=0
 
-=== EXAMPLE MISMATCHES (30 of 2813) ===
-  AAPL 2026-12-24 13:00 ET  MISSING  field=bar  archive=null  alpaca=c=345.79 v=2800171
-  AAPL 2026-12-24 13:01 ET  MISSING  field=bar  archive=null  alpaca=c=345.7 v=6078
-  AAPL 2026-12-24 13:02 ET  MISSING  field=bar  archive=null  alpaca=c=345.74 v=1223
-  AAPL 2026-12-24 13:03 ET  MISSING  field=bar  archive=null  alpaca=c=345.6143 v=2859
-  AAPL 2026-12-24 13:04 ET  MISSING  field=bar  archive=null  alpaca=c=345.62 v=3827
-  AAPL 2026-12-24 13:05 ET  MISSING  field=bar  archive=null  alpaca=c=345.4 v=1113987
-  AAPL 2026-12-24 13:06 ET  MISSING  field=bar  archive=null  alpaca=c=345.42 v=1393
-  AAPL 2026-12-24 13:07 ET  MISSING  field=bar  archive=null  alpaca=c=345.41 v=1818
-  AAPL 2026-12-24 13:08 ET  MISSING  field=bar  archive=null  alpaca=c=345.43 v=1676
-  AAPL 2026-12-24 13:09 ET  MISSING  field=bar  archive=null  alpaca=c=345.35 v=2548
-  AAPL 2026-12-24 13:10 ET  MISSING  field=bar  archive=null  alpaca=c=345.36 v=659
-  AAPL 2026-12-24 13:11 ET  MISSING  field=bar  archive=null  alpaca=c=345.34 v=1271
-  AAPL 2026-12-24 13:12 ET  MISSING  field=bar  archive=null  alpaca=c=345.25 v=416
-  AAPL 2026-12-24 13:13 ET  MISSING  field=bar  archive=null  alpaca=c=345.2986 v=254
-  AAPL 2026-12-24 13:14 ET  MISSING  field=bar  archive=null  alpaca=c=345.2248 v=788
-  AAPL 2026-12-24 13:15 ET  MISSING  field=bar  archive=null  alpaca=c=345.2 v=12776
-  AAPL 2026-12-24 13:16 ET  MISSING  field=bar  archive=null  alpaca=c=345.1658 v=249
-  AAPL 2026-12-24 13:17 ET  MISSING  field=bar  archive=null  alpaca=c=345.19 v=591
-  AAPL 2026-12-24 13:18 ET  MISSING  field=bar  archive=null  alpaca=c=345.3538 v=339
-  AAPL 2026-12-24 13:19 ET  MISSING  field=bar  archive=null  alpaca=c=345.191 v=391
-  AAPL 2026-12-24 13:20 ET  MISSING  field=bar  archive=null  alpaca=c=345.12 v=182
-  AAPL 2026-12-24 13:21 ET  MISSING  field=bar  archive=null  alpaca=c=345.14 v=250
-  AAPL 2026-12-24 13:22 ET  MISSING  field=bar  archive=null  alpaca=c=345.1333 v=4086
-  AAPL 2026-12-24 13:23 ET  MISSING  field=bar  archive=null  alpaca=c=345.21 v=924
-  AAPL 2026-12-24 13:24 ET  MISSING  field=bar  archive=null  alpaca=c=345.18 v=631
-  AAPL 2026-12-24 13:25 ET  MISSING  field=bar  archive=null  alpaca=c=345.1309 v=447
-  AAPL 2026-12-24 13:26 ET  MISSING  field=bar  archive=null  alpaca=c=345.175 v=120
-  AAPL 2026-12-24 13:27 ET  MISSING  field=bar  archive=null  alpaca=c=345.15 v=178
-  AAPL 2026-12-24 13:28 ET  MISSING  field=bar  archive=null  alpaca=c=345.17 v=197
-  AAPL 2026-12-24 13:29 ET  MISSING  field=bar  archive=null  alpaca=c=345.13 v=1570
+=== EXAMPLE MISMATCHES (30 of 3034) ===
+  ABNB 2026-12-24 13:00 ET  MISSING  field=bar  archive=null  alpaca=c=184.62 v=202526
+  ABNB 2026-12-24 13:20 ET  MISSING  field=bar  archive=null  alpaca=c=184.7 v=300
+  ABNB 2026-12-24 15:37 ET  MISSING  field=bar  archive=null  alpaca=c=184.77 v=300
+  ABNB 2026-12-24 15:38 ET  MISSING  field=bar  archive=null  alpaca=c=184.77 v=200
+  ADBE 2026-12-24 13:00 ET  MISSING  field=bar  archive=null  alpaca=c=209.3 v=282551
+  ADBE 2026-12-24 13:02 ET  MISSING  field=bar  archive=null  alpaca=c=209.09 v=446
+  ADBE 2026-12-24 13:03 ET  MISSING  field=bar  archive=null  alpaca=c=209.3 v=69409
+  ADBE 2026-12-24 13:04 ET  MISSING  field=bar  archive=null  alpaca=c=209.3 v=57
+  ADBE 2026-12-24 13:05 ET  MISSING  field=bar  archive=null  alpaca=c=209 v=47
+  ADBE 2026-12-24 13:06 ET  MISSING  field=bar  archive=null  alpaca=c=209.0495 v=155
+  ADBE 2026-12-24 13:09 ET  MISSING  field=bar  archive=null  alpaca=c=209.11 v=121
+  ADBE 2026-12-24 13:12 ET  MISSING  field=bar  archive=null  alpaca=c=209.3 v=104
+  ADBE 2026-12-24 13:22 ET  MISSING  field=bar  archive=null  alpaca=c=209.2 v=678
+  ADBE 2026-12-24 13:25 ET  MISSING  field=bar  archive=null  alpaca=c=209.0495 v=306
+  ADBE 2026-12-24 13:35 ET  MISSING  field=bar  archive=null  alpaca=c=209.78 v=100
+  ADBE 2026-12-24 13:44 ET  MISSING  field=bar  archive=null  alpaca=c=209.1 v=106
+  ADBE 2026-12-24 14:00 ET  MISSING  field=bar  archive=null  alpaca=c=209.1 v=104
+  ADBE 2026-12-24 14:03 ET  MISSING  field=bar  archive=null  alpaca=c=209.1 v=284
+  ADBE 2026-12-24 14:13 ET  MISSING  field=bar  archive=null  alpaca=c=209 v=538
+  ADBE 2026-12-24 14:17 ET  MISSING  field=bar  archive=null  alpaca=c=209.0495 v=185
+  ADBE 2026-12-24 14:24 ET  MISSING  field=bar  archive=null  alpaca=c=209 v=107
+  ADBE 2026-12-24 14:25 ET  MISSING  field=bar  archive=null  alpaca=c=209 v=347
+  ADBE 2026-12-24 14:26 ET  MISSING  field=bar  archive=null  alpaca=c=208.8 v=89
+  ADBE 2026-12-24 14:38 ET  MISSING  field=bar  archive=null  alpaca=c=208.7999 v=126
+  ADBE 2026-12-24 14:39 ET  MISSING  field=bar  archive=null  alpaca=c=208.6 v=78
+  ADBE 2026-12-24 15:35 ET  MISSING  field=bar  archive=null  alpaca=c=208.91 v=50
+  ADBE 2026-12-24 15:50 ET  MISSING  field=bar  archive=null  alpaca=c=208.9 v=350
+  ADP 2026-12-24 13:00 ET  MISSING  field=bar  archive=null  alpaca=c=317.59 v=261485
+  ADP 2026-12-24 14:23 ET  MISSING  field=bar  archive=null  alpaca=c=317.98 v=200
+  ADP 2026-12-24 14:56 ET  MISSING  field=bar  archive=null  alpaca=c=317.6 v=200
 
 CSV: /home/runner/work/spmo-market-bridge/spmo-market-bridge/.github/audit/qa_accuracy.csv
 EGRESS qa_accuracy_check.mjs: 3.0 MB in 132 Supabase requests
