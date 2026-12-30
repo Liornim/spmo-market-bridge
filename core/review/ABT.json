@@ -9,12 +9,12 @@
  "balance_sheet": "עובדה (EDGAR, 31.3.2026): ND/EBITDA 2.06, כיסוי ריבית 14.4 — עובר. רכישת Exact (~21B הון) מומנה בעיקר בהלוואות; המינוף מתון אבל הגמישות ירדה.",
  "capital_allocation": "עובדה (EDGAR): דיבידנד 4.1B ורכישות 0.9B ב-FY25; share_chg3 -0.3%, SBC 1.5%. M&A גדול ב-2026 (Exact) שעוד צריך להוכיח תשואה.",
  "cyclicality": "no — בריאות אינה מחזורית; ה'שיא' בנתונים היה 2021–2022 (COVID), כך שהרווחים הנוכחיים לא מנופחים. חולשת 2026 בבדיקות נשימה נובעת מעונת שפעת קלה.",
- "structural_risks": "VBP בסין, חולשה בתזונה, תחרות ב-CGM/EP, אינטגרציית Exact (הפחתות הוכפלו ל-841M ברבעון), תביעות NEC — הסדרים ~670M ב-Q3 ו-~400M נוספים (DOJ/qui tam) ב-2026. הנחיית adj EPS 2026 צומצמה ל-5.50–5.55 (אמצע אושרר) ב-21.10.",
- "valuation": "ATTRACTIVE — מחיר 100.56$ (current_state 21.10): ~18.2x על adj EPS 2026 (אמצע 5.525, הנחיה), P/E TTM GAAP 28.0, FCF yield 4.2%.",
+ "structural_risks": "VBP בסין, חולשה בתזונה, תחרות ב-CGM/EP, אינטגרציית Exact (הפחתות הוכפלו ל-841M ברבעון), תביעות NEC — הסדרים ~670M ב-Q3 ו-~400M נוספים (DOJ/qui tam) ב-2026. הנחיית adj EPS 2026 צומצמה ל-5.50–5.55 (אמצע אושרר) ב-21.10. | 23.12.2026: ריקול וולונטרי של 52 אצוות קרטונים 8oz (16 מוצרי תזונה טיפולית — Ensure/Glucerna/Osmolite/Nepro/Vital ועוד) בגלל חשש לקלקול; בעיקר ערוץ בתי חולים/מוסדות בארה\"ב; בקבוקים לצרכן ופורמולת תינוקות לא נכללו; לא דווחו נפגעים, עלות או שינוי הנחיה.",
+ "valuation": "FAIR — current_state 28.12.2026: מחיר 107.54$, P/E TTM GAAP 39.8 (מנופח בפריטים מיוחדים), ~19.5x על adj EPS 2026 (אמצע 5.525), FCF yield 3.6%; לא UNJUSTIFIABLE.",
  "red_flags": "none — FCF חיובי, ND/EBITDA 2.06, אין דילול; ירידת רווח GAAP מוסברת בפריטים מיוחדים (ראה profitability).",
  "final_quality": "WATCH",
  "override": false,
- "reason": "ברירת המחדל WATCH נשארת: הצמיחה מתוקנת (U2, CAGR3 6.5%/5.0% בלי Exact) אבל ROIC 8.1% נכשל באמת, והירידה ברווח GAAP ב-Q3 נובעת מהסדרים משפטיים, עלויות רכישה והפחתות Exact ולא מהידרדרות עסקית (adj EBT +7%).",
+ "reason": "WATCH נשאר: ריקול 52 אצוות תזונה (23.12.2026) ללא עלות/הנחיה מדווחת אינו מפעיל קוד; ROIC 8.1% עדיין נכשל.",
  "sources": [
   {
    "title": "Abbott Laboratories (ABT) — Q3 2026 Earnings Preview (Hudson Labs)",
@@ -50,9 +50,24 @@
    "title": "SEC EDGAR companyfacts ABT (core/sec/ABT.json, fetched 2026-10-17) — quarterly series used for D2/D3",
    "date": "2026-10-17",
    "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000001800.json"
+  },
+  {
+   "title": "OpenClassActions: Abbott Ensure, Glucerna, Nepro carton recall (52 lots)",
+   "date": "2026-12-27",
+   "url": "https://openclassactions.com/recalls/abbott-ensure-glucerna-nepro-carton-recall.php"
+  },
+  {
+   "title": "Karmactive: Abbott therapeutic nutrition recall covers 52 lots",
+   "date": "2026-12-27",
+   "url": "https://www.karmactive.com/abbott-therapeutic-nutrition-recall-52-lots-ensure-surgery-nepro/"
+  },
+  {
+   "title": "FOX 11 LA: Ensure, Glucerna drinks recalled over spoilage concerns",
+   "date": "2026-12-26",
+   "url": "https://foxla.com/news/ensure-glucerna-drinks-recalled-over-spoilage-concerns-hospitals-nursing-homes-affected"
   }
  ],
- "review_date": "2026-12-27",
+ "review_date": "2026-12-30",
  "review_round": "v2",
  "default_source": "SEC EDGAR screen",
  "previous_final": "WATCH",
@@ -61,7 +76,9 @@
   "U2"
  ],
  "override_evidence": "U2 (צמיחה, נתוני EDGAR מעופשים — TTM עד 31.3.2026): לפי 10-Q Q2 ו-8-K Q3 2026, TTM לספט' 2026 48.23B מול 39.96B (ספט' 2023) → CAGR3 6.5%, בניכוי Exact 5.0% (≥3%); YoY +10.0% (≥-5%). כשל התשואה נשאר ללא קוד: ROIC 8.1% (EDGAR TTM 3/2026) → חומרה 2 → WATCH. D2 נבדק: GAAP Q3 רווח תפעולי -34% ומרווח -7.7pp (8-K 21.10.2026) עובר את הסף מכנית, אבל בנטרול פריטים חד-פעמיים שהפרוטוקול עצמו מסווג כ-U2 (הסדרים משפטיים ~1.07B ב-9M, עלויות רכישה 604M, ארגון מחדש 113M) רווח 9M +2.7% ומרווח 17.1% מול 17.8% → D2 לא הופעל (שיקול לאישור נועם; אם מחילים D2 על GAAP — התווית יורדת). D1/D3/D4/D5: לא.",
- "trigger": "בדיקה שבועית",
+ "trigger": [
+  "חדשות מהותיות רעות: Abbott Laboratories (ABT) Recall News Leaves Its Undervalued Narrative Intact"
+ ],
  "protocol": "v2",
  "checks": [
   "2026-11-01 weekly: nothing new (no report since Q3 8-K 21.10; no new 8-K/guidance change/FDA action found since 22.10).",
@@ -72,6 +89,7 @@
   "2026-12-06 weekly: nothing new — 03.12 -3.75% move is price only; the cited ~6% 2026 comparable-growth outlook and Nutrition spin-off plan date from the Q3 release 21.10 (not new; spin-off not yet effective); Medicare CGM coverage is a proposal, not enacted -> not D4; no new 8-K; no code.",
   "2026-12-13 weekly: nothing new — no new 8-K/guidance change since 06.12; only SABCS breast-cancer research PR (Dec 2026, finviz); Nutrition spin-off still not effective; no code.",
   "2026-12-20 weekly: nothing new - Yahoo headline feed (12 newest headlines, dated 15-18.12 only) + one web search (FDA/recall/dividend/guidance/lawsuit): only a dividend increase (55th consecutive year, finviz headline, page not opened) and an FDA device approval headline; no guidance change found; EDGAR not checked; no code.",
-  "2026-12-27 weekly: nothing new — EDGAR submissions (non-Form-4) checked 27.12 for filings since 14.12: none; web search: only SABCS research PR (already noted) — no guidance change/recall/ruling; no code."
+  "2026-12-27 weekly: nothing new — EDGAR submissions (non-Form-4) checked 27.12 for filings since 14.12: none; web search: only SABCS research PR (already noted) — no guidance change/recall/ruling; no code.",
+  "2026-12-30 news re-review: ריקול 52 אצוות קרטון (Abbott 23.12, FDA 26.12.2026) — ערוץ מוסדי, ללא נפגעים/עלות/שינוי הנחיה מדווחים; לא פסיקה/רגולציה/אובדן לקוח/הורדת הנחיה -> לא D4; לא D3; אין דוח חדש מאז Q3 (21.10) -> D2 ללא שינוי; WATCH נשאר."
  ]
 }

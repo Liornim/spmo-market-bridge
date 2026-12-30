@@ -10,7 +10,7 @@
  "capital_allocation": "Fact: no buybacks in Q3 2026 (vs 584M); FY26 diluted shares guided 1.04B (~flat); sbc_rev TTM 14.8%, Q3 15.4%.",
  "cyclicality": "no — הכנסות מנויים חוזרות; אין רווח שיא מחזורי.",
  "structural_risks": "חשש ש-AI agentic יקטין מושבים/יחליף workflows (המניה -27% מהשיא ב-252 ימים); אינטגרציה של Armis; האטת צמיחה; SBC שעלול להכשיל גם את מבחן הדילול. | 16.12: תביעה ייצוגית ני\"ע (N.D. Cal., תקופה 22.7–28.10.2026) על אי-גילוי הקדמת חידושים שתרמה כמחצית מההפתעה ב-cRPO של Q3; מועד lead plaintiff 9.2.2027 לפי שתי הודעות (הודעה מתקנת של משרד אחר: 11.2.2027).",
- "valuation": "EXPENSIVE — current_state 15.12: close 77.27, P/E GAAP TTM 55.8, FCF yield TTM 5.89% (SBC is 15.1% of revenue); not UNJUSTIFIABLE.",
+ "valuation": "EXPENSIVE — current_state 28.12.2026: close 79.60, P/E GAAP TTM 57.5, FCF yield TTM 5.72% (SBC ~15% of revenue); not UNJUSTIFIABLE.",
  "red_flags": "D2 triggered: GAAP operating income on the last 2 quarters -41%, margin -7.3pp (acquisition amortization, SBC, severance — none is a U2-recognised one-time item).",
  "final_quality": "WATCH",
  "override": true,
@@ -70,18 +70,23 @@
    "title": "GlobeNewswire (Pomerantz) — ServiceNow class action reminder",
    "date": "2026-12-15",
    "url": "https://www.globenewswire.com/news-release/2026/12/15/3422236/1087/en/investor-alert-pomerantz-law-firm-reminds-investors-with-losses-on-their-investment-in-servicenow-inc-of-class-action-lawsuit-and-upcoming-deadlines-now.html"
+  },
+  {
+   "title": "D&O Diary: Cloud-based AI platform hit with AI risk-related securities suit",
+   "date": "2026-12",
+   "url": "https://www.dandodiary.com/2026/12/articles/securities-litigation/cloud-based-ai-platform-hit-with-ai-risk-related-securities-suit/"
   }
  ],
- "review_date": "2026-12-27",
+ "review_date": "2026-12-30",
  "review_round": "v2",
  "default_source": "SEC EDGAR screen",
  "previous_final": "WATCH",
  "override_code": [
   "D2"
  ],
- "override_evidence": "D2 (last 2 reported quarters Q2+Q3 2026 vs Q2+Q3 2025, combined, GAAP): revenue 8,093M vs 6,622M (+22.2%); operating income 547M (162+385) vs 930M (358+572) = -41.2% (threshold -20%); op margin 6.8% vs 14.0% = -7.3pp (threshold 5pp). U2-type adjustments: no litigation, impairment or acquired IPR&D in Q2/Q3 2026 (9M 2026 impairment = 0); 9M 2025 impairment 30M (not in Q3 2025; even adding it to Q2 2025: 547M vs 960M = -43%). Excluded items in the gap are amortization of purchased intangibles (198M vs 33M in Q3), SBC, severance and business-combination costs — not on the U2 list, so they stay. Sources: ServiceNow Q3 2026 release 28.10.2026 (reconciliation table); Q2 from EDGAR quarterly series (core/sec/NOW.json). D3: FCF positive all quarters, diluted shares ~flat — none. D4: guidance raised, not cut — none. D5: EXPENSIVE, not UNJUSTIFIABLE. The -30% price move by itself is not a reason. || 2026-12-16: D2 still stands (Q2+Q3 2026 GAAP operating income 547M vs 930M, -41.2%); no new quarter. New fact: private securities class action (N.D. Cal., class period 22.7-28.10.2026) over early renewals / cRPO disclosure - the law-firm releases allege no restatement, material weakness, auditor issue or regulator accounting probe, so not D3; no ruling, so not D4. NOTE: the graded default has moved from CORE (30.10 review) to NON-CORE (severity 4) because Q3 data entered the TTM: op margin 9.68% (<10%), ROIC 7.37% (<10%), SBC 15.05% (>15%), with no U code available. Re-review rule: the previous final stands without a new fact that triggers a code, so WATCH is kept; the default/final conflict needs a decision.",
+ "override_evidence": "D2 (last 2 reported quarters Q2+Q3 2026 vs Q2+Q3 2025, combined, GAAP): revenue 8,093M vs 6,622M (+22.2%); operating income 547M (162+385) vs 930M (358+572) = -41.2% (threshold -20%); op margin 6.8% vs 14.0% = -7.3pp (threshold 5pp). U2-type adjustments: no litigation, impairment or acquired IPR&D in Q2/Q3 2026 (9M 2026 impairment = 0); 9M 2025 impairment 30M (not in Q3 2025; even adding it to Q2 2025: 547M vs 960M = -43%). Excluded items in the gap are amortization of purchased intangibles (198M vs 33M in Q3), SBC, severance and business-combination costs — not on the U2 list, so they stay. Sources: ServiceNow Q3 2026 release 28.10.2026 (reconciliation table); Q2 from EDGAR quarterly series (core/sec/NOW.json). D3: FCF positive all quarters, diluted shares ~flat — none. D4: guidance raised, not cut — none. D5: EXPENSIVE, not UNJUSTIFIABLE. The -30% price move by itself is not a reason. || 2026-12-16: D2 still stands (Q2+Q3 2026 GAAP operating income 547M vs 930M, -41.2%); no new quarter. New fact: private securities class action (N.D. Cal., class period 22.7-28.10.2026) over early renewals / cRPO disclosure - the law-firm releases allege no restatement, material weakness, auditor issue or regulator accounting probe, so not D3; no ruling, so not D4. NOTE: the graded default has moved from CORE (30.10 review) to NON-CORE (severity 4) because Q3 data entered the TTM: op margin 9.68% (<10%), ROIC 7.37% (<10%), SBC 15.05% (>15%), with no U code available. Re-review rule: the previous final stands without a new fact that triggers a code, so WATCH is kept; the default/final conflict needs a decision. || 2026-12-30: no new fact — same class action; D2 stands.",
  "trigger": [
-  "חדשות מהותיות רעות: Class Action Lawsuit Could Be A Big Test For ServiceNow Stock (NOW)"
+  "חדשות מהותיות רעות: ServiceNow (NOW) Stock May Be Overvalued On AI Lawsuit Claims"
  ],
  "default_v2": "NON-CORE (severity 4, EDGAR TTM 9/2026; was CORE at the 30.10 review)",
  "protocol": "v2",
@@ -94,6 +99,7 @@
   "2026-12-06 weekly: nothing new — no 8-K/guidance cut or new acquisition since 29.11 (product PRs only); D2 code stands; no new code.",
   "2026-12-13 weekly: nothing new — no 8-K since 29.11 (EDGAR); product/open-source PRs only (Craft Sharing Protocol, Dec 2026); no guidance cut or new acquisition; D2 code stands; no new code",
   "2026-12-16 news re-review: securities class action (N.D. Cal.) over Q3 early renewals/cRPO - private suit, no restatement/regulator probe/ruling -> not D3/D4; D2 stands; WATCH stays. Conflict flagged: graded default now NON-CORE (sev 4: margin 9.68%, ROIC 7.37%, SBC 15.05%).",
-  "2026-12-27 weekly: nothing new — EDGAR: no 8-K since 14.12; web (247wallst 22.12.2026): only price commentary (-49% YTD) and analyst PT cuts — price/analysts alone are not codes; no guidance change, acquisition or ruling in the class action; Q4 report due ~27.01.2027; D2 stands; graded-default conflict (NON-CORE sev 4) still flagged; no new code."
+  "2026-12-27 weekly: nothing new — EDGAR: no 8-K since 14.12; web (247wallst 22.12.2026): only price commentary (-49% YTD) and analyst PT cuts — price/analysts alone are not codes; no guidance change, acquisition or ruling in the class action; Q4 report due ~27.01.2027; D2 stands; graded-default conflict (NON-CORE sev 4) still flagged; no new code.",
+  "2026-12-30 news re-review: headline 'May Be Overvalued On AI Lawsuit Claims' and D&O Diary (12.2026) cover the SAME N.D. Cal. securities class action already reviewed 16.12 (AI-risk / early-renewal cRPO disclosure, class period 22.7-28.10.2026) — no ruling, restatement, material weakness or regulator probe -> not D3/D4; valuation commentary is not a code; no new quarter; D2 stands; WATCH stays; graded-default conflict (NON-CORE sev 4) still flagged."
  ]
 }
