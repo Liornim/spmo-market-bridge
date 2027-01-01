@@ -14,7 +14,7 @@
  "red_flags": "FCF שלילי כרוני; דילול מתמשך (מניות + בכורה + המירות); בעיות ממשל/ציות יצוא; רווח בשיא מחזורי",
  "final_quality": "NON-CORE",
  "override": false,
- "reason": "עדות NVIDIA וחקירת טייוואן (12.2026) הן סיכון ציות ללא כימות ואינן מתקנות את כשלי FCF/דילול — NON-CORE ללא קוד.",
+ "reason": "NON-CORE נשאר: התביעה הייצוגית המתוקנת (22.12.2026) היא טענה פרטית שלא נבחנה, לא פסיקה או חקירת רגולטור — אין קוד; כשלי FCF/דילול נשארים.",
  "sources": [
   {
    "title": "Supermicro Q4 & FY2026 results press release",
@@ -90,6 +90,21 @@
    "title": "Super Micro Computer DEF 14A (2027 annual meeting proxy)",
    "date": "2026-12-23",
    "url": "https://www.sec.gov/Archives/edgar/data/1375365/000137536526000029/smci-20261223.htm"
+  },
+  {
+   "title": "MLQ: Amended Supermicro suit cites ex-staffer saying Nvidia inspector was paid off",
+   "date": "2026-12-31",
+   "url": "https://mlq.ai/news/amended-supermicro-suit-cites-ex-staffer-saying-nvidia-inspector-was-paid-off/"
+  },
+  {
+   "title": "Techbuzz: Nvidia inspector was paid off in China server smuggling, suit says",
+   "date": "2026-12-30",
+   "url": "https://www.techbuzz.ai/articles/nvidia-inspector-was-paid-off-in-china-server-smuggling-suit-says"
+  },
+  {
+   "title": "Chip Dispatch: Super Micro suit alleges Nvidia inspector was paid off in China",
+   "date": "2026-12-31",
+   "url": "https://chipdispatch.com/articles/super-micro-suit-alleges-nvidia-inspector-was-paid-off-in-china"
   }
  ],
  "previous_final": "NON-CORE",
@@ -100,13 +115,14 @@
   "D-checks-2026-11-13": "חדשות 12.11.2026 (Yahoo Finance/Bloomberg; Semafor): פרקליטות מנהטן (DOJ) בודקת אם גורמים הקשורים ל-Alice Huang ול-Megaspeed הסיטו שרתי Supermicro לסין — חקירת ציות יצוא, לא חשבונאות; אף אחד לא הואשם, החברה משתפת פעולה. לכן אינו D3 (רגולטור לחשבונאות) ואינו D4 (לא פסק דין/רגולציה/אובדן לקוח/קיצוץ הנחיה). המניה ‎-11.3% ל-26.99$ — מחיר לבדו אינו קוד. הכשלים הקיימים (FCF שלילי 3/4, מניות +13%) נשארים בלי U.",
   "D-checks-2026-12-02": "כתבת הטריגר היא פרשנות על חקירת SEC ב-Nvidia (לא ב-SMCI) ומשתמשת ב-SMCI כדוגמה היסטורית — אין עובדה חדשה על SMCI. אין 8-K/שינוי הנחיה/התפתחות בחקירת ה-DOJ מאז 29.11; עדכון חקירת הדירקטורים העצמאיים הוא מ-7.4.2026 וכבר מוכר. הכשלים (FCF שלילי 3/4, מניות +13%) נשארים בלי U — NON-CORE.",
   "D-checks-2026-12-09": "הודעת החברה 8.12.2026: כתב אישום מתוקן (superseding) של ה-DOJ נגד שלושה אנשים שהיו קשורים בעבר ל-Supermicro (Megaspeed); החברה 'not charged with any wrongdoing and has never been a target'. אין קנס, אובדן לקוח, שינוי הנחיה, עניין חשבונאי או אובדן רישיון יצוא — לא D3/D4. זו עובדה מקלה, אבל אינה מתקנת אף כשל כמותי (FCF שלילי 3/4: -45/-6,696/+719/-476M; מניות מדוללות +13%), ולכן אין U. NON-CORE נשאר.",
-  "D-checks-2026-12-12": "2026-12-12: אין קוד. חדשות 6–11.12.2026 (24/7 Wall St. 11.12): תמליל שפורסם 7.12 של עדות היועמ\"ש של NVIDIA (חסמה 'כמה הזדמנויות של Super Micro' ללא סכומים/לקוחות) וחקירת טייוואן (6.12) על העברת שרתי AI לסין — חקירות ציות יצוא שאינן מכוונות לחברה ואינן חשבונאיות -> לא D3; אין אובדן לקוח >=10% מכומת -> לא D4. ברירת המחדל NON-CORE (FCF שלילי 3/4, דילול +13%) עומדת ממילא; אין U."
+  "D-checks-2026-12-12": "2026-12-12: אין קוד. חדשות 6–11.12.2026 (24/7 Wall St. 11.12): תמליל שפורסם 7.12 של עדות היועמ\"ש של NVIDIA (חסמה 'כמה הזדמנויות של Super Micro' ללא סכומים/לקוחות) וחקירת טייוואן (6.12) על העברת שרתי AI לסין — חקירות ציות יצוא שאינן מכוונות לחברה ואינן חשבונאיות -> לא D3; אין אובדן לקוח >=10% מכומת -> לא D4. ברירת המחדל NON-CORE (FCF שלילי 3/4, דילול +13%) עומדת ממילא; אין U.",
+  "D-checks-2027-01-01": "2027-01-01: אין קוד. ידיעות 30–31.12.2026: כתב תביעה ייצוגית מתוקן (First Amended Consolidated Complaint, הוגש 22.12.2026, N.D. Cal., In re Super Micro Computer Securities Litigation, 3:26-cv-02606-JSC; תובעים מובילים: Mississippi PERS, Handelsbanken, Storebrand) מצטט עובד לשעבר (FE-4) שלפיו מפקח של Nvidia 'was being paid off' כדי לאשר בדיקות; הסכום $2.5B הוא מכתב האישום הפלילי נגד Liaw ושניים (כבר נסקר 8.12), לא מהתביעה. זו טענה של תובעים פרטיים שלא נבחנה, לא פסק דין/רגולציה (לא D4), לא חקירת רגולטור לחשבונאות/הצהרה מחדש (לא D3); החברה אינה נאשמת בתיק הפלילי ומכחישה. אין אובדן לקוח מכומת. ברירת המחדל NON-CORE (FCF שלילי 3/4, דילול +13%) נשארת ללא U."
  },
- "review_date": "2026-12-27",
+ "review_date": "2027-01-01",
  "review_round": "v2",
  "protocol": "v2",
  "trigger": [
-  "חדשות מהותיות רעות: Super Micro Is Down 22% in a Month as Dell Sinks 8% Today and AI Server Stocks R"
+  "חדשות מהותיות רעות: Super Micro Lawsuit Claims an Nvidia Inspector Was Paid Off to Pass Data Centers"
  ],
  "checks": [
   "2026-10-25 weekly + initial-v2: new 8-K/PR 2026-10-20 (Q1 FY27 preliminary revenue 18.5-19.5B, GM 12.0-12.5%, above guidance) — no U-code fixes any failure; D2/D3 checked — no change",
@@ -119,6 +135,7 @@
   "2026-12-09 news re-review: 8.12.2026 company statement on DOJ superseding indictment of 3 former associates (Megaspeed) — SMCI not charged, not a target; no fine/customer loss/guidance/accounting issue -> no D code; no U code fixes FCF/dilution failures. NON-CORE stays.",
   "2026-12-12: אין קוד. חדשות 6–11.12.2026 (24/7 Wall St. 11.12): תמליל שפורסם 7.12 של עדות היועמ\"ש של NVIDIA (חסמה 'כמה הזדמנויות של Super Micro' ללא סכומים/לקוחות) וחקירת טייוואן (6.12) על העברת שרתי AI לסין — חקירות ציות יצוא שאינן מכוונות לחברה ואינן חשבונאיות -> לא D3; אין אובדן לקוח >=10% מכומת -> לא D4. ברירת המחדל NON-CORE (FCF שלילי 3/4, דילול +13%) עומדת ממילא; אין U.",
   "2026-12-20 weekly: new fact, no code - Commerce Secretary Lutnick, Senate Banking hearing 17.12.2026: chips that reached Megaspeed 'likely... went to someone who packaged them like Dell or Supermicro', and answered 'No, no' when asked if Dell/Supermicro was the smuggler (sold on via another company) https://techpolicy.press/transcript-of-commerce-secretary-howard-lutnicks-testimony-to-the-senate-banking-committee (auto-generated transcript, first ~100K of 219K characters read). No action against SMCI stated there; no fine, customer loss or accounting probe found -> no D3/D4; no U code for the FCF/dilution failures. headline feed 17-18.12 (12 items, capped); EDGAR not checked.",
-  "2026-12-27 weekly: new filing, no code — DEF 14A 23.12.2026 for annual meeting 04.02.2027: proposals incl. 2020 equity plan amendment and raising AUTHORIZED common shares 1.0B -> 1.75B (authorization, not issuance; dilution already a failing rule); auditor BDO ratification (no auditor change). No 8-K since 03.11; DOJ case status unchanged since 08.12 (company not charged). No D3/D4, no U. NON-CORE stands."
+  "2026-12-27 weekly: new filing, no code — DEF 14A 23.12.2026 for annual meeting 04.02.2027: proposals incl. 2020 equity plan amendment and raising AUTHORIZED common shares 1.0B -> 1.75B (authorization, not issuance; dilution already a failing rule); auditor BDO ratification (no auditor change). No 8-K since 03.11; DOJ case status unchanged since 08.12 (company not charged). No D3/D4, no U. NON-CORE stands.",
+  "2027-01-01: אין קוד. ידיעות 30–31.12.2026: כתב תביעה ייצוגית מתוקן (First Amended Consolidated Complaint, הוגש 22.12.2026, N.D. Cal., In re Super Micro Computer Securities Litigation, 3:26-cv-02606-JSC; תובעים מובילים: Mississippi PERS, Handelsbanken, Storebrand) מצטט עובד לשעבר (FE-4) שלפיו מפקח של Nvidia 'was being paid off' כדי לאשר בדיקות; הסכום $2.5B הוא מכתב האישום הפלילי נגד Liaw ושניים (כבר נסקר 8.12), לא מהתביעה. זו טענה של תובעים פרטיים שלא נבחנה, לא פסק דין/רגולציה (לא D4), לא חקירת רגולטור לחשבונאות/הצהרה מחדש (לא D3); החברה אינה נאשמת בתיק הפלילי ומכחישה. אין אובדן לקוח מכומת. ברירת המחדל NON-CORE (FCF שלילי 3/4, דילול +13%) נשארת ללא U."
  ]
 }
