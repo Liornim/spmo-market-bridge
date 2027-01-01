@@ -1,9 +1,9 @@
-keep in bars: 2026-12-21 2026-12-22 2026-12-23 2026-12-24 2026-12-28 2026-12-29 2026-12-30 (cutoff: delete date < 2026-12-21)
+keep in bars: 2026-12-22 2026-12-23 2026-12-24 2026-12-28 2026-12-29 2026-12-30 2026-12-31 (cutoff: delete date < 2026-12-22)
 
 ## main table (bars)
-sessions kept: 2026-12-21, 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-28, 2026-12-29, 2026-12-30
+sessions kept: 2026-12-22, 2026-12-23, 2026-12-24, 2026-12-28, 2026-12-29, 2026-12-30, 2026-12-31
 rows deleted: 51090; symbols skipped for safety: 0
-rows older than 2026-12-21 left in bars: 0
+rows older than 2026-12-22 left in bars: 0
 symbol-sessions complete (390/390): 786/917
   INCOMPLETE AAPL 2026-12-24: 210/390
   INCOMPLETE ABBV 2026-12-24: 210/390
