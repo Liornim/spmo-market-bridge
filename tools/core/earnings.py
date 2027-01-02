@@ -48,13 +48,60 @@ for k in range(-100, 76):
     time.sleep(0.35)
 
 n_days = 176
+source = 'api.nasdaq.com earnings calendar'
+WORKER = 'https://spmo-market-bridge.noamharelnim.workers.dev'
+
+
+def yahoo_next(sym):
+    """Next report date from Yahoo's calendarEvents, read through the Worker (/xa/yahoo_qs, the same route analysts.py
+    uses). Yahoo gives no time of day, so the time is 'unknown' unless the previous calendar already had that date."""
+    for i in range(2):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(f'{WORKER}/xa/yahoo_qs/{sym}?modules=calendarEvents', headers={'User-Agent': UA['User-Agent']}), timeout=30) as r:
+                j = json.loads(r.read())
+            res = ((j.get('quoteSummary') or {}).get('result') or [None])[0]
+            if not res: return None
+            ds = ((res.get('calendarEvents') or {}).get('earnings') or {}).get('earningsDate') or []
+            out = []
+            for x in ds:
+                f = x.get('fmt') if isinstance(x, dict) else None
+                if not f and isinstance(x, dict) and x.get('raw'):
+                    f = datetime.datetime.fromtimestamp(int(x['raw']), ZoneInfo('America/New_York')).date().isoformat()
+                if f: out.append(f)
+            return min(out) if out else None
+        except Exception:
+            time.sleep(2 * (i + 1))
+    return None
+
+
 if len(fails) > 45:
-    # a blocked or broken source must not wipe the calendar: keep the previous file and fail the step loudly
-    sys.exit(f'earnings: {len(fails)} of {n_days} days failed, previous earnings.json kept')
+    # Nasdaq is blocked or broken (from 16.12.2026 every day fails from GitHub's runners): instead of freezing the
+    # calendar, keep the previous file's past reports and take each symbol's next report date from Yahoo.
+    prev_syms = prev.get('symbols') or {}
+    seen, y_missing = {}, []
+    for s in sorted(set(ours.values())):
+        old = prev_syms.get(s) or {}
+        old_ev = [tuple(e[:2]) for e in (old.get('events') or [])]
+        past = [e for e in old_ev if e[0] < today.isoformat()]
+        nx = yahoo_next(s)
+        time.sleep(0.3)
+        if nx and nx >= today.isoformat():
+            t = next((e[1] for e in old_ev if e[0] == nx), 'unknown')
+            fut = [(nx, t)]
+        else:
+            # Yahoo has nothing ahead (ETFs, or the call failed): keep what the previous calendar listed ahead
+            fut = [e for e in old_ev if e[0] >= today.isoformat()]
+            if not nx: y_missing.append(s)
+        if past or fut: seen[s] = past + fut
+    print(f'earnings: Nasdaq failed {len(fails)} of {n_days} days; Yahoo fallback: {len(seen)} symbols, no Yahoo date for {len(y_missing)}')
+    if len(ours) - len(y_missing) < 60:
+        # the fallback is broken too: keep the previous file and fail the step loudly
+        sys.exit(f'earnings: {len(fails)} of {n_days} days failed and the Yahoo fallback answered for only {len(ours) - len(y_missing)} symbols, previous earnings.json kept')
+    source = 'Yahoo calendarEvents via the Worker (Nasdaq unreachable); past reports kept from the last Nasdaq calendar'
 if len(seen) < 60:
     # a source that answers but lists (almost) nobody is broken too
     sys.exit(f'earnings: only {len(seen)} of {len(ours)} symbols found, previous earnings.json kept')
-out = {'built': datetime.datetime.utcnow().strftime('%Y-%m-%d %H:%MZ'), 'source': 'api.nasdaq.com earnings calendar',
+out = {'built': datetime.datetime.utcnow().strftime('%Y-%m-%d %H:%MZ'), 'source': source,
        'ny_date': today.isoformat(),
        'window': [(today - datetime.timedelta(days=100)).isoformat(), (today + datetime.timedelta(days=75)).isoformat()],
        'failed_days': fails, 'not_found': sorted(set(ours.values()) - set(seen)), 'symbols': {}}
